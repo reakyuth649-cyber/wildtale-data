@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:20:03.516Z",
+  "updatedAt": "2026-11-29T14:20:10.818Z",
   "siteContent": {
     "adsEnabled": true,
     "globalAdsKeeperSiteId": "1121737",
@@ -9,7 +9,8 @@
     "deletedBuiltInIds": [
       2641,
       2631,
-      2639
+      2639,
+      2637
     ],
     "customCategories": [],
     "whosAmungUsEnabled": true,
