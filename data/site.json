@@ -1,12 +1,14 @@
 {
-  "updatedAt": "2026-11-29T12:02:34.640Z",
+  "updatedAt": "2026-11-29T14:19:03.891Z",
   "siteContent": {
     "adsEnabled": true,
     "globalAdsKeeperSiteId": "1121737",
     "tagline": "Real Stories About Real Lives",
     "announcementText": "",
     "hiddenBuiltInIds": [],
-    "deletedBuiltInIds": [],
+    "deletedBuiltInIds": [
+      2641
+    ],
     "customCategories": [],
     "whosAmungUsEnabled": true,
     "whosAmungUsSiteKey": "wtdaily2026",
