@@ -1,10 +1,12 @@
 {
-  "updatedAt": "2026-11-28T08:34:01.421Z",
+  "updatedAt": "2026-11-29T12:02:34.640Z",
   "siteContent": {
     "adsEnabled": true,
     "globalAdsKeeperSiteId": "1121737",
     "tagline": "Real Stories About Real Lives",
     "announcementText": "",
+    "hiddenBuiltInIds": [],
+    "deletedBuiltInIds": [],
     "customCategories": [],
     "whosAmungUsEnabled": true,
     "whosAmungUsSiteKey": "wtdaily2026",
@@ -12,6 +14,26 @@
     "whosAmungUsColor": "e74c3cffffff"
   },
   "sponsorAds": [
+    {
+      "id": "ad_1795953753549_mp0f3s",
+      "adType": "adskeeper",
+      "title": "AdsKeeper Native Widget #2138658",
+      "sponsorName": "AdsKeeper",
+      "description": "Native content recommendations served by adskeeper.com.",
+      "ctaText": "Sponsored",
+      "targetUrl": "https://www.adskeeper.com",
+      "imageUrl": "",
+      "adskeeperSiteId": "1121737",
+      "adskeeperWidgetId": "2138658",
+      "adskeeperScriptUrl": "https://jsc.adskeeper.com/site/1121737.js",
+      "placement": "story_inline_3",
+      "pageTarget": "story_only",
+      "status": "active",
+      "priority": 50,
+      "createdBy": "",
+      "createdAtMs": 1795953753549,
+      "updatedAtMs": 1795953753549
+    },
     {
       "id": "ad_1795354299684_7y4w39",
       "adType": "adskeeper",
@@ -28,7 +50,7 @@
       "pageTarget": "story_only",
       "status": "active",
       "priority": 50,
-      "createdBy": "lRmR18Fn5MQWSxfa9RpPoO3FZ082",
+      "createdBy": "",
       "createdAtMs": 1795354299619,
       "updatedAtMs": 1795854751658
     },
@@ -48,7 +70,7 @@
       "pageTarget": "story_only",
       "status": "active",
       "priority": 50,
-      "createdBy": "lRmR18Fn5MQWSxfa9RpPoO3FZ082",
+      "createdBy": "",
       "createdAtMs": 1795354228707,
       "updatedAtMs": 1795854740383
     },
@@ -68,7 +90,7 @@
       "pageTarget": "story_only",
       "status": "active",
       "priority": 50,
-      "createdBy": "lRmR18Fn5MQWSxfa9RpPoO3FZ082",
+      "createdBy": "",
       "createdAtMs": 1795745110457,
       "updatedAtMs": 1795745110457
     },
@@ -88,7 +110,7 @@
       "pageTarget": "story_only",
       "status": "active",
       "priority": 50,
-      "createdBy": "lRmR18Fn5MQWSxfa9RpPoO3FZ082",
+      "createdBy": "",
       "createdAtMs": 1795703945941,
       "updatedAtMs": 1795703945941
     },
@@ -108,7 +130,7 @@
       "pageTarget": "story_only",
       "status": "active",
       "priority": 50,
-      "createdBy": "lRmR18Fn5MQWSxfa9RpPoO3FZ082",
+      "createdBy": "",
       "createdAtMs": 1795356099133,
       "updatedAtMs": 1795356099133
     },
@@ -128,7 +150,7 @@
       "pageTarget": "story_only",
       "status": "active",
       "priority": 50,
-      "createdBy": "lRmR18Fn5MQWSxfa9RpPoO3FZ082",
+      "createdBy": "",
       "createdAtMs": 1795354422488,
       "updatedAtMs": 1795354422488
     },
@@ -148,7 +170,7 @@
       "pageTarget": "story_only",
       "status": "active",
       "priority": 50,
-      "createdBy": "lRmR18Fn5MQWSxfa9RpPoO3FZ082",
+      "createdBy": "",
       "createdAtMs": 1795354189966,
       "updatedAtMs": 1795354189966
     }
