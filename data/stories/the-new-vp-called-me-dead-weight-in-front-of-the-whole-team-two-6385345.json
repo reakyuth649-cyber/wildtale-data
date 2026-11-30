@@ -1,0 +1,56 @@
+{
+  "id": "story_6385345",
+  "numericId": 6385345,
+  "slug": "the-new-vp-called-me-dead-weight-in-front-of-the-whole-team-two-6385345",
+  "title": "The new VP called me \"dead weight\" in front of the whole team. Two hours later, he begged me to save his $4M launch (PART 2)",
+  "excerpt": "…a rollback plan.\"He didn't. He admitted it in a whisper. After I'd rolled back his untested patch that morning, he'd noticed at lunch and pushed it liv...",
+  "summary": "…a rollback plan.\"He didn't. He admitted it in a whisper. After I'd rolled back his untested patch that morning, he'd noticed at lunch and pushed it liv...",
+  "author": "admin",
+  "category": "Full Story",
+  "image": "/src/assets/images/Gemini_Generated_Image_i7vf67i7vf67i7vf.jpg",
+  "thumbnail": "/src/assets/images/Gemini_Generated_Image_i7vf67i7vf67i7vf.jpg",
+  "readTime": "2 min read",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "He didn't. He admitted it in a whisper. After I'd rolled back his untested patch that morning, he'd noticed at lunch and pushed it live again himself, over my rollback, without telling anyone. His patch changed how the system assigned routes. It worked fine on the twelve test shipments he'd tried. On three hundred real pallets, it sent them into a loop the routing engine couldn't resolve."
+    },
+    {
+      "type": "paragraph",
+      "text": "I could have let him sweat. But somewhere in that frozen batch were refrigerated trucks carrying medicine and fresh food, and drivers sitting at loading docks who don't get paid to wait. That was never his problem. It was mine."
+    },
+    {
+      "type": "paragraph",
+      "text": "So I put down my coffee and got to work. I froze new deployments, reverted his patch properly this time, and replayed the West Coast batch through the old routing logic. It took me forty minutes."
+    },
+    {
+      "type": "paragraph",
+      "text": "At 4:05 PM, the first truck pulled out of the Sacramento depot. By five, every pallet was moving again."
+    },
+    {
+      "type": "paragraph",
+      "text": "Then I did the thing I'd done after every incident for eleven years: I wrote an incident report. It listed exactly what happened, when, and who pushed what. It linked to my documentation, including the page titled \"Why you must never skip testing on the routing engine,\" which I'd written in 2019."
+    },
+    {
+      "type": "paragraph",
+      "text": "The CEO read it the next morning. So did the head of HR, who asked why the person who'd just prevented a four-million-dollar disaster had been told to clear his desk by Friday."
+    },
+    {
+      "type": "paragraph",
+      "text": "The VP's \"vision\" didn't survive the week. He was moved to a role with no access to production systems, and he resigned a month later."
+    },
+    {
+      "type": "paragraph",
+      "text": "I wasn't fired. I was promoted to principal engineer and given two junior developers to train. On their first day, I handed each of them a printed copy of my documentation."
+    }
+  ],
+  "status": "published",
+  "publishedDateLabel": "November 30, 2026",
+  "isoDate": "2026-11-30T02:39:30",
+  "publishedAt": "2026-11-30T02:39:30",
+  "createdBy": "admin",
+  "createdAt": "2026-11-30T02:39:34.497Z",
+  "updatedAt": "2026-11-30T02:39:35.739Z",
+  "createdAtMs": 1796006375739,
+  "updatedAtMs": 1796006375739
+}
