@@ -244,13 +244,13 @@
       "text": "I went to my office and made three phone calls."
     }
   ],
-  "status": "draft",
+  "status": "published",
   "publishedDateLabel": "December 2, 2026",
   "isoDate": "2026-12-02T07:59:43",
   "publishedAt": "2026-12-02T07:59:43",
   "createdBy": "admin",
   "createdAt": "2026-12-02T07:59:49.300Z",
-  "updatedAt": "2026-12-02T07:59:51.051Z",
+  "updatedAt": "2026-12-02T08:00:01.848Z",
   "createdAtMs": 1796198391051,
-  "updatedAtMs": 1796198391051
+  "updatedAtMs": 1796198401848
 }
