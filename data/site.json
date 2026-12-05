@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:26:45.662Z",
+  "updatedAt": "2026-12-05T17:12:50.538Z",
   "siteContent": {
     "adsEnabled": true,
     "globalAdsKeeperSiteId": "1121737",
@@ -49,11 +49,11 @@
       "adsterraHeight": 250,
       "placement": "popunder",
       "pageTarget": "all",
-      "status": "paused",
+      "status": "active",
       "priority": 50,
       "createdBy": "",
       "createdAtMs": 1796377265722,
-      "updatedAtMs": 1796405204121
+      "updatedAtMs": 1796490770373
     },
     {
       "id": "ad_1795953753549_mp0f3s",
