@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T14:28:44.496Z",
+  "updatedAt": "2026-12-06T14:31:33.827Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -33,6 +33,39 @@
           "uniqueVisitors": 1,
           "referrers": {
             "lm.facebook.com": 1
+          }
+        }
+      },
+      "i-overheard-my-husband-bragging-that-he-married-me-for-my-parent-559411357": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "my-parents-abandoned-me-at-eight-then-returned-to-claim-my-teach-559211058": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "doctors-gave-my-husband-weeks-to-live-but-a-stranger-outside-the-560143429": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
