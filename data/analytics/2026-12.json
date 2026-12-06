@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T16:59:34.153Z",
+  "updatedAt": "2026-12-06T17:04:34.355Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -161,12 +161,13 @@
       },
       "the-day-i-lost-my-job-after-13-years-i-came-home-expecting-my-fa-568914097": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 16,
-          "uniqueVisitors": 1,
+          "preview": 18,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 19,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -636,7 +637,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 35,
+      "humanUniqueVisitors": 36,
       "botUniqueVisitors": 0
     }
   }
