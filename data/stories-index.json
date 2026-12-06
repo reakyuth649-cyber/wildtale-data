@@ -1,5 +1,24 @@
 [
   {
+    "id": "story_569797209",
+    "numericId": 569797209,
+    "slug": "the-house-they-tried-to-take-from-me-569797209",
+    "title": "The House They Tried to Take From Me",
+    "summary": "My mom screamed at me when I told her I had bought a house after saving for ten years to make it happen.",
+    "excerpt": "My mom screamed at me when I told her I had bought a house after saving for ten years to make it happen.",
+    "thumbnail": "/assets/covers/the-house-they-tried-to-take-from-me-1796569773608.png",
+    "image": "/assets/covers/the-house-they-tried-to-take-from-me-1796569773608.png",
+    "category": "Full Story",
+    "author": "admin",
+    "date": "December 6, 2026",
+    "readTime": "3 min read",
+    "publishedAt": "2026-12-06T15:09:40",
+    "updatedAt": "2026-12-06T15:09:47.273Z",
+    "isoDate": "2026-12-06T15:09:40",
+    "status": "published",
+    "sourceUrlHash": "c5bc77ee92c6ba0f"
+  },
+  {
     "id": "story_569658097",
     "numericId": 569658097,
     "slug": "the-secret-hidden-in-my-vacation-home-569658097",
