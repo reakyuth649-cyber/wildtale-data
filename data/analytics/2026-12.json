@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T20:39:34.853Z",
+  "updatedAt": "2026-12-06T20:44:35.409Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -561,10 +561,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 22,
+            "facebook.com": 23,
             "lm.facebook.com": 2
           }
         }
@@ -742,12 +742,24 @@
             "facebook.com": 1
           }
         }
+      },
+      "my-husband-moved-his-mother-and-pregnant-sister-into-our-home-wi-550896564": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 1,
+            "lm.facebook.com": 1
+          }
+        }
       }
     }
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 54,
+      "humanUniqueVisitors": 55,
       "botUniqueVisitors": 0
     }
   }
