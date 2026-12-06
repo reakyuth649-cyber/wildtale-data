@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T14:51:34.596Z",
+  "updatedAt": "2026-12-06T14:54:34.354Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -106,11 +106,34 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 1,
+          "preview": 2,
           "uniqueVisitors": 1,
           "referrers": {
             "l.facebook.com": 1,
-            "facebook.com": 1
+            "facebook.com": 2
+          }
+        }
+      },
+      "my-husband-blocked-the-door-to-force-me-to-apologize-to-his-moth-559645802": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 1,
+            "l.facebook.com": 1
+          }
+        }
+      },
+      "my-five-year-old-son-suddenly-started-568704421": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -118,7 +141,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 3,
+      "humanUniqueVisitors": 5,
       "botUniqueVisitors": 0
     }
   }
