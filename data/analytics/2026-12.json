@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T17:44:34.054Z",
+  "updatedAt": "2026-12-06T17:49:34.653Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -665,12 +665,23 @@
             "facebook.com": 1
           }
         }
+      },
+      "the-empty-crib-envelope-and-why-my-arrogance-cost-me-my-entire-l-579106846": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
       }
     }
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 37,
+      "humanUniqueVisitors": 38,
       "botUniqueVisitors": 0
     }
   }
