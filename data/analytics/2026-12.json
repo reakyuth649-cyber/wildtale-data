@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T22:49:35.612Z",
+  "updatedAt": "2026-12-06T22:54:35.354Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -161,13 +161,13 @@
       },
       "the-day-i-lost-my-job-after-13-years-i-came-home-expecting-my-fa-568914097": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 23,
-          "uniqueVisitors": 2,
+          "preview": 25,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 24,
-            "lm.facebook.com": 1
+            "facebook.com": 26,
+            "lm.facebook.com": 2
           }
         }
       },
@@ -449,13 +449,13 @@
       },
       "there-s-something-inside-you-that-should-not-be-there-572899250": {
         "facebook": {
-          "human": 32,
+          "human": 34,
           "bot": 0,
-          "preview": 50,
-          "uniqueVisitors": 30,
+          "preview": 51,
+          "uniqueVisitors": 32,
           "referrers": {
-            "facebook.com": 67,
-            "lm.facebook.com": 13,
+            "facebook.com": 68,
+            "lm.facebook.com": 15,
             "l.facebook.com": 2
           }
         },
@@ -803,7 +803,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 77,
+      "humanUniqueVisitors": 80,
       "botUniqueVisitors": 0
     }
   }
