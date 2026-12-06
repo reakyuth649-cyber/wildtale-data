@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T23:09:34.955Z",
+  "updatedAt": "2026-12-06T23:19:35.154Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -195,12 +195,13 @@
       },
       "they-walked-into-my-house-thinking-it-was-theirs-569240675": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 19,
-          "uniqueVisitors": 2,
+          "preview": 21,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 23,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -383,12 +384,12 @@
       },
       "he-served-me-divorce-papers-in-my-hospital-bed-and-bragged-that-571722237": {
         "facebook": {
-          "human": 1,
+          "human": 3,
           "bot": 0,
-          "preview": 18,
-          "uniqueVisitors": 1,
+          "preview": 19,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 22
           }
         }
       },
@@ -814,7 +815,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 83,
+      "humanUniqueVisitors": 86,
       "botUniqueVisitors": 0
     }
   }
