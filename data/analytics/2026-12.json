@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T14:54:34.354Z",
+  "updatedAt": "2026-12-06T14:59:33.754Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -130,10 +130,44 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 17
+          }
+        }
+      },
+      "my-best-friend-lied-about-infertility-to-make-my-husband-believe-550286629": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 2,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 2,
+            "l.facebook.com": 1
+          }
+        }
+      },
+      "the-day-i-lost-my-job-after-13-years-i-came-home-expecting-my-fa-568914097": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 15
+          }
+        }
+      },
+      "my-parents-emptied-the-92-000-education-trust-my-late-husband-cr-569073355": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
@@ -141,7 +175,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 5,
+      "humanUniqueVisitors": 7,
       "botUniqueVisitors": 0
     }
   }
