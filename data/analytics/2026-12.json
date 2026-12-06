@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T16:09:34.062Z",
+  "updatedAt": "2026-12-06T16:14:34.137Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -461,10 +461,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 20
           }
         }
       },
@@ -472,10 +472,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-parents-abandoned-me-at-16-and-disappeared-for-18-years-then-573410348": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "for-12-years-i-believed-my-husband-never-cried-because-he-didn-t-573549322": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -483,7 +505,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 25,
+      "humanUniqueVisitors": 26,
       "botUniqueVisitors": 0
     }
   }
