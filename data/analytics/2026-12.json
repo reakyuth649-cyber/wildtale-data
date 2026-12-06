@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T17:34:34.265Z",
+  "updatedAt": "2026-12-06T17:39:33.354Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -506,10 +506,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -528,10 +528,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -634,6 +634,28 @@
         }
       },
       "i-thought-my-wife-had-betrayed-me-when-she-became-pregnant-after-560488216": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-archived-2011-hotel-folio-and-why-my-twenty-five-year-marria-578636816": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "a-pop-up-froze-my-78-year-old-grandfather-s-computer-and-told-hi-546308507": {
         "facebook": {
           "human": 0,
           "bot": 0,
