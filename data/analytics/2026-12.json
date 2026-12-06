@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T15:19:33.942Z",
+  "updatedAt": "2026-12-06T15:24:33.161Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -250,15 +250,37 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 2,
+          "preview": 3,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 2,
+            "facebook.com": 3,
             "lm.facebook.com": 1
           }
         }
       },
       "the-necklace-the-billionaire-recognized-570067865": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "he-lost-ten-years-with-his-daughter-because-he-accused-the-wrong-570197520": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 17,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 18
+          }
+        }
+      },
+      "they-said-christmas-was-only-for-parents-so-i-spent-it-somewhere-570342431": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -269,14 +291,25 @@
           }
         }
       },
-      "he-lost-ten-years-with-his-daughter-because-he-accused-the-wrong-570197520": {
+      "the-key-under-my-pillow-570501848": {
         "facebook": {
-          "human": 1,
+          "human": 0,
           "bot": 0,
-          "preview": 15,
-          "uniqueVisitors": 1,
+          "preview": 14,
+          "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 14
+          }
+        }
+      },
+      "after-32-years-of-marriage-i-asked-my-husband-for-a-divorce-he-r-560249447": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
@@ -284,7 +317,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 15,
+      "humanUniqueVisitors": 16,
       "botUniqueVisitors": 0
     }
   }
