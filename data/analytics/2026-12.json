@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T22:54:35.354Z",
+  "updatedAt": "2026-12-06T22:59:35.953Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -798,12 +798,23 @@
             "facebook.com": 2
           }
         }
+      },
+      "my-mother-in-law-gave-her-biological-grandchildren-expensive-chr-560949756": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 2
+          }
+        }
       }
     }
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 80,
+      "humanUniqueVisitors": 81,
       "botUniqueVisitors": 0
     }
   }
