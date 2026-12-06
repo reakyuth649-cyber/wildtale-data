@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T20:49:40.654Z",
+  "updatedAt": "2026-12-06T20:54:35.553Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -559,13 +559,13 @@
       },
       "my-husband-claimed-he-was-working-all-weekend-until-his-boss-cal-574142962": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 23,
-          "uniqueVisitors": 2,
+          "preview": 24,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 23,
-            "lm.facebook.com": 2
+            "facebook.com": 24,
+            "lm.facebook.com": 3
           }
         }
       },
@@ -770,7 +770,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 55,
+      "humanUniqueVisitors": 56,
       "botUniqueVisitors": 0
     }
   }
