@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T15:14:34.137Z",
+  "updatedAt": "2026-12-06T15:19:33.942Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -14,12 +14,12 @@
           }
         },
         "direct": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
           "preview": 0,
-          "uniqueVisitors": 1,
+          "uniqueVisitors": 2,
           "referrers": {
-            "(direct)": 1
+            "(direct)": 2
           }
         }
       },
@@ -228,10 +228,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 17,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 20
           }
         }
       },
@@ -239,10 +239,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 22
           }
         }
       },
@@ -257,12 +257,34 @@
             "lm.facebook.com": 1
           }
         }
+      },
+      "the-necklace-the-billionaire-recognized-570067865": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "he-lost-ten-years-with-his-daughter-because-he-accused-the-wrong-570197520": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
       }
     }
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 12,
+      "humanUniqueVisitors": 15,
       "botUniqueVisitors": 0
     }
   }
