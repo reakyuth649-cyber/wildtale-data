@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T19:34:34.653Z",
+  "updatedAt": "2026-12-06T19:39:35.354Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -394,12 +394,12 @@
       },
       "my-family-expected-me-to-pay-my-brother-s-van-loan-then-i-found-572139851": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 1,
+          "preview": 23,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 25
           }
         }
       },
@@ -736,7 +736,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 48,
+      "humanUniqueVisitors": 49,
       "botUniqueVisitors": 0
     }
   }
