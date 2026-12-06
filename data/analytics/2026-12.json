@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T15:24:33.161Z",
+  "updatedAt": "2026-12-06T15:29:33.954Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -217,10 +217,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 2,
+          "preview": 3,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 2
+            "facebook.com": 3
           }
         }
       },
@@ -284,21 +284,21 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
       "the-key-under-my-pillow-570501848": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 14,
-          "uniqueVisitors": 0,
+          "preview": 16,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 17
           }
         }
       },
@@ -312,12 +312,23 @@
             "facebook.com": 1
           }
         }
+      },
+      "at-her-rehearsal-dinner-her-future-mother-in-law-mocked-her-unti-570746038": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 26,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 26
+          }
+        }
       }
     }
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 16,
+      "humanUniqueVisitors": 17,
       "botUniqueVisitors": 0
     }
   }
