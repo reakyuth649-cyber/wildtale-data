@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T18:09:34.337Z",
+  "updatedAt": "2026-12-06T18:14:33.586Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -615,10 +615,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 1,
+          "preview": 2,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 1
+            "facebook.com": 2
           }
         }
       },
@@ -703,10 +703,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-business-class-boarding-pass-and-why-my-husband-s-deception-580588382": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -714,7 +725,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 38,
+      "humanUniqueVisitors": 39,
       "botUniqueVisitors": 0
     }
   }
