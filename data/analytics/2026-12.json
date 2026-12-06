@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T15:49:34.153Z",
+  "updatedAt": "2026-12-06T15:54:34.127Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -384,6 +384,28 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "my-family-expected-me-to-pay-my-brother-s-van-loan-then-i-found-572139851": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "a-kid-rolled-an-old-harley-into-my-repair-shop-and-i-recognized-572282091": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
@@ -395,7 +417,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 21,
+      "humanUniqueVisitors": 23,
       "botUniqueVisitors": 0
     }
   }
