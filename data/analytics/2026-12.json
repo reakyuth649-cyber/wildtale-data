@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T17:24:34.353Z",
+  "updatedAt": "2026-12-06T17:29:33.954Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -163,10 +163,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 20,
+            "facebook.com": 21,
             "lm.facebook.com": 1
           }
         }
@@ -195,12 +195,12 @@
       },
       "they-walked-into-my-house-thinking-it-was-theirs-569240675": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 17,
-          "uniqueVisitors": 1,
+          "preview": 18,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 20
           }
         }
       },
@@ -632,12 +632,23 @@
             "facebook.com": 21
           }
         }
+      },
+      "i-thought-my-wife-had-betrayed-me-when-she-became-pregnant-after-560488216": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
       }
     }
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 36,
+      "humanUniqueVisitors": 37,
       "botUniqueVisitors": 0
     }
   }
