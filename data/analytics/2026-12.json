@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T14:19:32.783Z",
+  "updatedAt": "2026-12-06T14:26:33.677Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -13,12 +13,34 @@
             "aistudio.google.com": 4
           }
         }
+      },
+      "my-husband-mocked-my-weight-when-he-asked-me-to-bring-him-a-drin-558996436": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "my-husband-told-me-to-watch-your-mouth-in-the-home-i-helped-buil-532669860": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "lm.facebook.com": 1
+          }
+        }
       }
     }
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 1,
+      "humanUniqueVisitors": 2,
       "botUniqueVisitors": 0
     }
   }
