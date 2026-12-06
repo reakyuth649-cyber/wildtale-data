@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T14:59:33.754Z",
+  "updatedAt": "2026-12-06T15:04:33.858Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -153,6 +153,17 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 17
+          }
+        }
+      },
+      "my-parents-emptied-the-92-000-education-trust-my-late-husband-cr-569073355": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
@@ -160,14 +171,25 @@
           }
         }
       },
-      "my-parents-emptied-the-92-000-education-trust-my-late-husband-cr-569073355": {
+      "the-poor-man-my-father-mocked-564530913": {
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 1,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 1
+          }
+        }
+      },
+      "they-walked-into-my-house-thinking-it-was-theirs-569240675": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -175,7 +197,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 7,
+      "humanUniqueVisitors": 9,
       "botUniqueVisitors": 0
     }
   }
