@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T15:44:33.853Z",
+  "updatedAt": "2026-12-06T15:49:34.153Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -60,10 +60,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 1,
+          "preview": 2,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 1
+            "facebook.com": 2
           }
         }
       },
@@ -148,13 +148,14 @@
       },
       "my-best-friend-lied-about-infertility-to-make-my-husband-believe-550286629": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
           "preview": 3,
-          "uniqueVisitors": 1,
+          "uniqueVisitors": 2,
           "referrers": {
             "facebook.com": 3,
-            "l.facebook.com": 1
+            "l.facebook.com": 1,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -372,8 +373,19 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "he-served-me-divorce-papers-in-my-hospital-bed-and-bragged-that-571722237": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 15
           }
@@ -383,7 +395,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 19,
+      "humanUniqueVisitors": 21,
       "botUniqueVisitors": 0
     }
   }
