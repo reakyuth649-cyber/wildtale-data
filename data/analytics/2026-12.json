@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T14:35:13.797Z",
+  "updatedAt": "2026-12-06T14:36:33.231Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -40,10 +40,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 1,
+          "preview": 2,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 1
+            "facebook.com": 2
           }
         }
       },
@@ -59,6 +59,28 @@
         }
       },
       "doctors-gave-my-husband-weeks-to-live-but-a-stranger-outside-the-560143429": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "i-called-my-sister-a-nobody-at-my-medical-school-graduation-afte-559891339": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-photograph-that-changed-everything-i-believed-about-my-stepm-550997004": {
         "facebook": {
           "human": 0,
           "bot": 0,
