@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T15:11:08.326Z",
+  "updatedAt": "2026-12-06T15:14:34.137Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -206,10 +206,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 17,
+          "preview": 18,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19
           }
         }
       },
@@ -217,21 +217,44 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 1,
+          "preview": 2,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 1
+            "facebook.com": 2
           }
         }
       },
       "the-secret-hidden-in-my-vacation-home-569658097": {
         "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 17,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 18
+          }
+        }
+      },
+      "the-house-they-tried-to-take-from-me-569797209": {
+        "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 20
+          }
+        }
+      },
+      "my-parents-threw-me-out-at-sixteen-and-pretended-i-didn-t-exist-560342360": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 2,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 2,
+            "lm.facebook.com": 1
           }
         }
       }
@@ -239,7 +262,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 10,
+      "humanUniqueVisitors": 12,
       "botUniqueVisitors": 0
     }
   }
