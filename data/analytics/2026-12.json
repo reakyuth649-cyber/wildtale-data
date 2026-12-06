@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T16:34:33.754Z",
+  "updatedAt": "2026-12-06T16:39:33.825Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -581,10 +581,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 20
           }
         }
       },
@@ -592,10 +592,43 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 21
+          }
+        }
+      },
+      "my-daughter-in-law-pocket-dialed-me-and-accidentally-let-me-hear-574848687": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-ex-husband-abandoned-our-children-for-another-family-then-ret-558881831": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-montana-viagra-disaster-574990652": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -603,7 +636,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 34,
+      "humanUniqueVisitors": 35,
       "botUniqueVisitors": 0
     }
   }
