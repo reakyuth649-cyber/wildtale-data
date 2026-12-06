@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T16:19:33.754Z",
+  "updatedAt": "2026-12-06T16:24:33.847Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -196,10 +196,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -450,10 +450,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -505,14 +505,25 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
       "i-sent-my-daughter-1-200-to-bring-my-grandchildren-home-for-chri-573810582": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "for-15-years-i-believed-my-stepmother-abandoned-us-because-she-n-573935584": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -522,12 +533,35 @@
             "facebook.com": 15
           }
         }
+      },
+      "my-ex-wife-and-her-new-husband-refused-to-pay-7-000-for-the-car-138639756": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "lm.facebook.com": 1
+          }
+        }
+      },
+      "my-husband-claimed-he-was-working-all-weekend-until-his-boss-cal-574142962": {
+        "facebook": {
+          "human": 2,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 2,
+          "referrers": {
+            "facebook.com": 13,
+            "lm.facebook.com": 2
+          }
+        }
       }
     }
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 27,
+      "humanUniqueVisitors": 31,
       "botUniqueVisitors": 0
     }
   }
