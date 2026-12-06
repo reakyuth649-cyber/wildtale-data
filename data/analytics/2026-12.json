@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T18:44:34.753Z",
+  "updatedAt": "2026-12-06T18:54:34.554Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -449,12 +449,22 @@
       },
       "there-s-something-inside-you-that-should-not-be-there-572899250": {
         "facebook": {
+          "human": 2,
+          "bot": 0,
+          "preview": 25,
+          "uniqueVisitors": 2,
+          "referrers": {
+            "facebook.com": 26,
+            "lm.facebook.com": 1
+          }
+        },
+        "direct": {
           "human": 1,
           "bot": 0,
-          "preview": 24,
+          "preview": 0,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 25
+            "(direct)": 1
           }
         }
       },
@@ -537,12 +547,12 @@
       },
       "my-ex-wife-and-her-new-husband-refused-to-pay-7-000-for-the-car-138639756": {
         "facebook": {
-          "human": 3,
+          "human": 4,
           "bot": 0,
           "preview": 0,
-          "uniqueVisitors": 2,
+          "uniqueVisitors": 3,
           "referrers": {
-            "lm.facebook.com": 3
+            "lm.facebook.com": 4
           }
         }
       },
@@ -681,10 +691,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -725,7 +735,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 41,
+      "humanUniqueVisitors": 44,
       "botUniqueVisitors": 0
     }
   }
