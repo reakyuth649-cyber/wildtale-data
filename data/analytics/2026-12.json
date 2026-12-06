@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T19:44:34.654Z",
+  "updatedAt": "2026-12-06T19:49:35.553Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -449,12 +449,12 @@
       },
       "there-s-something-inside-you-that-should-not-be-there-572899250": {
         "facebook": {
-          "human": 6,
+          "human": 8,
           "bot": 0,
-          "preview": 27,
-          "uniqueVisitors": 6,
+          "preview": 30,
+          "uniqueVisitors": 8,
           "referrers": {
-            "facebook.com": 31,
+            "facebook.com": 36,
             "lm.facebook.com": 1,
             "l.facebook.com": 1
           }
@@ -731,12 +731,23 @@
             "facebook.com": 17
           }
         }
+      },
+      "my-sister-sold-our-late-grandfather-s-old-watch-to-a-pawn-shop-f-544879785": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
       }
     }
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 49,
+      "humanUniqueVisitors": 51,
       "botUniqueVisitors": 0
     }
   }
