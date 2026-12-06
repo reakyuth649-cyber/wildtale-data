@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T15:54:34.127Z",
+  "updatedAt": "2026-12-06T15:59:34.163Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -395,14 +395,25 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
       "a-kid-rolled-an-old-harley-into-my-repair-shop-and-i-recognized-572282091": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "i-spent-15-000-making-sure-my-parents-had-absolutely-no-excuse-t-572406999": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -412,12 +423,23 @@
             "facebook.com": 15
           }
         }
+      },
+      "for-years-my-husband-s-entire-family-treated-our-house-like-thei-572558817": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
       }
     }
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 23,
+      "humanUniqueVisitors": 24,
       "botUniqueVisitors": 0
     }
   }
