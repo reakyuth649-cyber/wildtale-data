@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T15:04:33.858Z",
+  "updatedAt": "2026-12-06T15:09:33.873Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -164,10 +164,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
           }
         }
       },
@@ -186,8 +186,41 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "he-left-us-for-his-trainer-then-his-office-called-me-569440653": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 17,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 18
+          }
+        }
+      },
+      "my-brother-stopped-speaking-to-me-for-five-years-and-after-his-d-561173574": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-secret-hidden-in-my-vacation-home-569658097": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 15
           }
@@ -197,7 +230,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 9,
+      "humanUniqueVisitors": 10,
       "botUniqueVisitors": 0
     }
   }
