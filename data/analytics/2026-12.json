@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T21:14:37.053Z",
+  "updatedAt": "2026-12-06T21:19:35.062Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -208,10 +208,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 18,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 20
           }
         }
       },
@@ -449,12 +449,12 @@
       },
       "there-s-something-inside-you-that-should-not-be-there-572899250": {
         "facebook": {
-          "human": 14,
+          "human": 16,
           "bot": 0,
-          "preview": 38,
-          "uniqueVisitors": 13,
+          "preview": 39,
+          "uniqueVisitors": 15,
           "referrers": {
-            "facebook.com": 47,
+            "facebook.com": 50,
             "lm.facebook.com": 3,
             "l.facebook.com": 2
           }
@@ -559,12 +559,12 @@
       },
       "my-husband-claimed-he-was-working-all-weekend-until-his-boss-cal-574142962": {
         "facebook": {
-          "human": 3,
+          "human": 4,
           "bot": 0,
-          "preview": 24,
-          "uniqueVisitors": 3,
+          "preview": 25,
+          "uniqueVisitors": 4,
           "referrers": {
-            "facebook.com": 24,
+            "facebook.com": 26,
             "lm.facebook.com": 3
           }
         }
@@ -770,7 +770,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 58,
+      "humanUniqueVisitors": 61,
       "botUniqueVisitors": 0
     }
   }
