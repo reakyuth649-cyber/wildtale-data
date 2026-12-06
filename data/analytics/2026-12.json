@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T16:24:33.847Z",
+  "updatedAt": "2026-12-06T16:29:40.654Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -139,10 +139,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
@@ -296,10 +296,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 24
           }
         }
       },
@@ -527,10 +527,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -549,11 +549,31 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 13,
+          "preview": 20,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 13,
+            "facebook.com": 20,
             "lm.facebook.com": 2
+          }
+        }
+      },
+      "after-29-years-the-new-owner-fired-me-in-front-of-my-regulars-an-574256929": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        },
+        "direct": {
+          "human": 2,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 2,
+          "referrers": {
+            "(direct)": 2
           }
         }
       }
@@ -561,7 +581,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 31,
+      "humanUniqueVisitors": 34,
       "botUniqueVisitors": 0
     }
   }
