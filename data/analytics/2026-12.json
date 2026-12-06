@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T20:44:35.409Z",
+  "updatedAt": "2026-12-06T20:49:40.654Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -752,6 +752,17 @@
           "referrers": {
             "facebook.com": 1,
             "lm.facebook.com": 1
+          }
+        }
+      },
+      "my-husband-served-me-divorce-papers-while-i-was-recovering-in-th-551772381": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
