@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T14:36:33.231Z",
+  "updatedAt": "2026-12-06T14:46:33.197Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -90,12 +90,35 @@
             "facebook.com": 1
           }
         }
+      },
+      "he-gambled-that-my-grief-would-keep-me-from-looking-too-closely-567468876": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-fiance-demanded-half-of-both-mortgage-free-houses-before-our-559991865": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "l.facebook.com": 1,
+            "facebook.com": 1
+          }
+        }
       }
     }
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 2,
+      "humanUniqueVisitors": 3,
       "botUniqueVisitors": 0
     }
   }
