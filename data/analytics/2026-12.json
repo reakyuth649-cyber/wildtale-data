@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T16:29:40.654Z",
+  "updatedAt": "2026-12-06T16:34:33.754Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -174,10 +174,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
@@ -561,10 +561,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         },
         "direct": {
@@ -574,6 +574,28 @@
           "uniqueVisitors": 2,
           "referrers": {
             "(direct)": 2
+          }
+        }
+      },
+      "the-folder-my-father-told-me-never-to-open-574539918": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-daughter-wore-my-89-year-old-mother-s-1954-wedding-dress-her-574740218": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
