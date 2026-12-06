@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T15:39:33.853Z",
+  "updatedAt": "2026-12-06T15:44:33.853Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -150,10 +150,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 2,
+          "preview": 3,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 2,
+            "facebook.com": 3,
             "l.facebook.com": 1
           }
         }
@@ -350,10 +350,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19
           }
         }
       },
@@ -361,8 +361,19 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 19,
           "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 20
+          }
+        }
+      },
+      "this-one-has-a-strong-financial-thriller-angle-i-d-make-the-hidd-571559615": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 15
           }
