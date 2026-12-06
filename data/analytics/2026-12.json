@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T15:29:33.954Z",
+  "updatedAt": "2026-12-06T15:34:35.754Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -295,10 +295,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 16,
+          "preview": 22,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 23
           }
         }
       },
@@ -317,10 +317,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 26,
+          "preview": 27,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 26
+            "facebook.com": 27
+          }
+        }
+      },
+      "my-father-thought-a-three-year-old-needed-to-be-taught-respect-t-570934690": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 18
+          }
+        }
+      },
+      "they-threw-me-out-24-hours-after-my-husband-s-funeral-because-th-571089085": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 17
           }
         }
       }
@@ -328,7 +350,7 @@
   },
   "dayTotals": {
     "2026-12-06": {
-      "humanUniqueVisitors": 17,
+      "humanUniqueVisitors": 18,
       "botUniqueVisitors": 0
     }
   }
