@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T17:59:33.711Z",
+  "updatedAt": "2026-12-06T18:04:33.853Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -341,10 +341,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 17,
+          "preview": 18,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19
           }
         }
       },
@@ -670,10 +670,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 26,
+          "preview": 27,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 27
+            "facebook.com": 28
+          }
+        }
+      },
+      "the-worn-tin-in-the-memorial-chair-and-why-my-fifty-year-silence-579861779": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-unapproved-parent-ledger-in-drawer-four-and-why-my-ten-year-580113252": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 17,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 17
           }
         }
       }
