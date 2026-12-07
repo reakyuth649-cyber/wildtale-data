@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T16:28:50.974Z",
+  "updatedAt": "2026-12-07T16:33:50.476Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1422,10 +1422,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -1442,10 +1442,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 11,
+          "preview": 12,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 13
           }
         }
       },
@@ -1464,10 +1464,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 19
           }
         }
       },
@@ -1519,10 +1519,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 12,
+          "preview": 18,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 19
           }
         }
       },
@@ -1640,10 +1640,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -1688,6 +1688,17 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 19
+          }
+        }
+      },
+      "the-seven-numbered-boxes-in-my-greenwich-foyer-and-why-my-seven-660845684": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
