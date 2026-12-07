@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T17:08:50.674Z",
+  "updatedAt": "2026-12-07T17:13:50.074Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1422,10 +1422,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 22,
+          "preview": 32,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 33
           }
         }
       },
@@ -1508,10 +1508,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 25,
+          "preview": 29,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 29
           }
         }
       },
@@ -1552,10 +1552,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 16,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 21
           }
         }
       },
@@ -1596,10 +1596,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 25,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 25
           }
         }
       },
@@ -1778,6 +1778,28 @@
             "facebook.com": 14
           }
         }
+      },
+      "the-locked-cedar-toolbox-in-daniel-s-basement-and-why-my-family-663163077": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "my-sister-in-law-demanded-my-late-son-s-college-fund-and-why-her-663485780": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 13
+          }
+        }
       }
     }
   },
@@ -1787,7 +1809,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 74,
+      "humanUniqueVisitors": 75,
       "botUniqueVisitors": 0
     }
   }
