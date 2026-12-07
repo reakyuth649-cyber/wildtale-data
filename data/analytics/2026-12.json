@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T09:13:49.374Z",
+  "updatedAt": "2026-12-07T09:18:48.576Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1211,10 +1211,43 @@
         "facebook": {
           "human": 0,
           "bot": 0,
+          "preview": 21,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "my-husband-deposited-his-paycheck-into-our-joint-account-for-nin-634760919": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
           "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 15
+          }
+        }
+      },
+      "i-found-a-hilton-key-card-in-my-husband-s-coat-and-followed-him-634924318": {
+        "telegram": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "t.me": 1
+          }
+        }
+      },
+      "my-wife-spotted-a-strange-blinking-light-inside-the-smoke-detect-634996535": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
