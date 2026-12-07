@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T15:33:50.774Z",
+  "updatedAt": "2026-12-07T15:38:49.010Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1453,10 +1453,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 10,
+          "preview": 11,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 10
+            "facebook.com": 11
           }
         }
       },
@@ -1464,10 +1464,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 10,
+          "preview": 13,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 10
+            "facebook.com": 13
           }
         }
       },
@@ -1475,10 +1475,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 11,
+          "preview": 12,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 11
+            "facebook.com": 12
+          }
+        }
+      },
+      "my-husband-s-assistant-sent-me-a-photograph-of-them-kissing-besi-657609217": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 10,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 10
+          }
+        }
+      },
+      "my-parents-celebrated-my-eighteenth-birthday-by-announcing-they-657740559": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 10,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 10
           }
         }
       }
