@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T04:19:36.155Z",
+  "updatedAt": "2026-12-07T04:24:36.354Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -829,10 +829,10 @@
         "facebook": {
           "human": 10,
           "bot": 0,
-          "preview": 34,
+          "preview": 35,
           "uniqueVisitors": 10,
           "referrers": {
-            "facebook.com": 40,
+            "facebook.com": 41,
             "lm.facebook.com": 4
           }
         }
@@ -1048,10 +1048,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 22
+          }
+        }
+      },
+      "the-woman-they-thought-was-nothing-617084601": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "fifty-years-after-he-left-me-at-the-altar-i-finally-learned-the-617405283": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
@@ -1063,7 +1085,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 20,
+      "humanUniqueVisitors": 21,
       "botUniqueVisitors": 0
     }
   }
