@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T09:23:49.473Z",
+  "updatedAt": "2026-12-07T09:28:48.676Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -829,10 +829,10 @@
         "facebook": {
           "human": 16,
           "bot": 0,
-          "preview": 46,
+          "preview": 47,
           "uniqueVisitors": 15,
           "referrers": {
-            "facebook.com": 54,
+            "facebook.com": 55,
             "lm.facebook.com": 8
           }
         },
@@ -1244,10 +1244,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 16
           }
         }
       },
@@ -1255,10 +1255,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 21
+          }
+        }
+      },
+      "just-five-minutes-after-my-divorce-was-finalized-my-father-grabb-635521951": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -1270,7 +1281,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 37,
+      "humanUniqueVisitors": 38,
       "botUniqueVisitors": 0
     }
   }
