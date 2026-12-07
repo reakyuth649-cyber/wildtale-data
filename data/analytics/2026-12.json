@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T18:53:51.774Z",
+  "updatedAt": "2026-12-07T18:58:50.875Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1388,10 +1388,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -1408,12 +1408,12 @@
       },
       "my-uncle-gene-died-with-only-300-in-the-bank-a-paid-off-little-h-656779967": {
         "facebook": {
-          "human": 10,
+          "human": 11,
           "bot": 0,
-          "preview": 27,
-          "uniqueVisitors": 10,
+          "preview": 28,
+          "uniqueVisitors": 11,
           "referrers": {
-            "facebook.com": 30,
+            "facebook.com": 32,
             "l.facebook.com": 3,
             "lm.facebook.com": 4
           }
@@ -1589,10 +1589,10 @@
         "facebook": {
           "human": 3,
           "bot": 0,
-          "preview": 31,
+          "preview": 32,
           "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 34
+            "facebook.com": 35
           }
         }
       },
@@ -1667,10 +1667,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -1722,10 +1722,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 26,
+          "preview": 27,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 27
+            "facebook.com": 28
           }
         }
       },
@@ -1903,7 +1903,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 102,
+      "humanUniqueVisitors": 103,
       "botUniqueVisitors": 0
     }
   }
