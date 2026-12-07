@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T04:09:35.954Z",
+  "updatedAt": "2026-12-07T04:14:35.921Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1004,10 +1004,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -1015,10 +1015,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 17,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 20
+          }
+        }
+      },
+      "my-ex-husband-spared-no-expense-on-his-extravagant-wedding-but-w-616607884": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-mother-in-law-babysat-my-5-month-old-for-three-days-when-i-pi-616765043": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
@@ -1030,7 +1052,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 17,
+      "humanUniqueVisitors": 18,
       "botUniqueVisitors": 0
     }
   }
