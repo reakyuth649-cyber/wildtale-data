@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T15:23:49.275Z",
+  "updatedAt": "2026-12-07T15:28:49.576Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -881,12 +881,12 @@
       },
       "__page__:/": {
         "direct": {
-          "human": 4,
+          "human": 5,
           "bot": 0,
           "preview": 0,
-          "uniqueVisitors": 4,
+          "uniqueVisitors": 5,
           "referrers": {
-            "(direct)": 4
+            "(direct)": 5
           }
         },
         "google": {
@@ -1319,12 +1319,13 @@
       },
       "my-aunt-raised-me-on-two-exhausting-jobs-after-my-parents-died-b-636477874": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 20,
-          "uniqueVisitors": 0,
+          "preview": 21,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21,
+            "m.facebook.com": 1
           }
         }
       },
@@ -1365,10 +1366,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 13,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 13
           }
         }
       },
@@ -1409,15 +1410,46 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 10,
+          "preview": 15,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 10,
+            "facebook.com": 15,
             "l.facebook.com": 2
           }
         }
       },
       "at-74-i-had-lunch-at-the-same-cracker-barrel-every-tuesday-for-s-656968673": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 9,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 10
+          }
+        }
+      },
+      "my-son-called-me-every-sunday-for-fifteen-years-then-he-disappea-657106485": {
+        "direct": {
+          "human": 2,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "(direct)": 2
+          }
+        },
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 9,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 10
+          }
+        }
+      },
+      "my-husband-canceled-our-newborn-son-s-emergency-open-heart-surge-657261288": {
         "facebook": {
           "human": 0,
           "bot": 0,
@@ -1436,7 +1468,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 57,
+      "humanUniqueVisitors": 60,
       "botUniqueVisitors": 0
     }
   }
