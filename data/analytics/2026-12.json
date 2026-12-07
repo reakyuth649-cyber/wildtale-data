@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T20:38:50.875Z",
+  "updatedAt": "2026-12-07T20:43:51.018Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1131,12 +1131,13 @@
       },
       "he-called-me-his-ugly-wife-until-i-exposed-who-really-paid-for-h-90941847": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
           "preview": 0,
-          "uniqueVisitors": 2,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 2
+            "facebook.com": 2,
+            "m.facebook.com": 1
           }
         }
       },
@@ -1411,10 +1412,10 @@
         "facebook": {
           "human": 37,
           "bot": 0,
-          "preview": 42,
+          "preview": 43,
           "uniqueVisitors": 35,
           "referrers": {
-            "facebook.com": 58,
+            "facebook.com": 59,
             "l.facebook.com": 6,
             "lm.facebook.com": 14,
             "m.facebook.com": 1
@@ -1735,10 +1736,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 30,
+          "preview": 31,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 31
+            "facebook.com": 32
           }
         }
       },
@@ -1897,6 +1898,17 @@
             "facebook.com": 21
           }
         }
+      },
+      "my-parents-mocked-me-at-brunch-for-being-the-child-who-always-fe-493265867": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
       }
     }
   },
@@ -1906,7 +1918,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 135,
+      "humanUniqueVisitors": 137,
       "botUniqueVisitors": 0
     }
   }
