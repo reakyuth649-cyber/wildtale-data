@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T18:38:50.727Z",
+  "updatedAt": "2026-12-07T18:43:51.175Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1242,10 +1242,10 @@
         "facebook": {
           "human": 8,
           "bot": 0,
-          "preview": 35,
+          "preview": 36,
           "uniqueVisitors": 8,
           "referrers": {
-            "facebook.com": 40,
+            "facebook.com": 41,
             "lm.facebook.com": 2,
             "l.facebook.com": 1
           }
@@ -1408,12 +1408,12 @@
       },
       "my-uncle-gene-died-with-only-300-in-the-bank-a-paid-off-little-h-656779967": {
         "facebook": {
-          "human": 5,
+          "human": 6,
           "bot": 0,
           "preview": 26,
-          "uniqueVisitors": 5,
+          "uniqueVisitors": 6,
           "referrers": {
-            "facebook.com": 27,
+            "facebook.com": 28,
             "l.facebook.com": 2,
             "lm.facebook.com": 2
           }
@@ -1587,12 +1587,12 @@
       },
       "the-certified-austin-property-deed-and-why-my-husband-s-five-yea-659336986": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 30,
-          "uniqueVisitors": 2,
+          "preview": 31,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 32
+            "facebook.com": 34
           }
         }
       },
@@ -1620,12 +1620,13 @@
       },
       "the-signed-deed-and-why-my-sister-s-wedding-day-lie-cost-her-eve-659825693": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 0,
+          "preview": 24,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 24,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -1730,12 +1731,12 @@
       },
       "why-my-husband-s-catered-fiftieth-birthday-and-my-six-year-secre-662444280": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 27,
-          "uniqueVisitors": 0,
+          "preview": 28,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 27
+            "facebook.com": 29
           }
         }
       },
@@ -1886,10 +1887,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       }
@@ -1901,7 +1902,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 93,
+      "humanUniqueVisitors": 97,
       "botUniqueVisitors": 0
     }
   }
