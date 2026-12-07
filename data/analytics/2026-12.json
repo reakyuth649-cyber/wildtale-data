@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T15:03:50.275Z",
+  "updatedAt": "2026-12-07T15:08:50.376Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1349,6 +1349,17 @@
             "facebook.com": 1
           }
         }
+      },
+      "my-ex-wife-and-her-new-husband-refused-to-pay-7-000-for-the-car-138639756": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "lm.facebook.com": 1
+          }
+        }
       }
     }
   },
@@ -1358,7 +1369,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 53,
+      "humanUniqueVisitors": 54,
       "botUniqueVisitors": 0
     }
   }
