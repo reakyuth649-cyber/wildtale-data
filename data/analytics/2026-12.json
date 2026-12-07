@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T20:08:52.475Z",
+  "updatedAt": "2026-12-07T20:13:51.033Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1409,14 +1409,14 @@
       },
       "my-uncle-gene-died-with-only-300-in-the-bank-a-paid-off-little-h-656779967": {
         "facebook": {
-          "human": 27,
+          "human": 28,
           "bot": 0,
-          "preview": 37,
-          "uniqueVisitors": 25,
+          "preview": 38,
+          "uniqueVisitors": 26,
           "referrers": {
-            "facebook.com": 49,
+            "facebook.com": 50,
             "l.facebook.com": 5,
-            "lm.facebook.com": 10
+            "lm.facebook.com": 11
           }
         }
       },
@@ -1905,7 +1905,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 124,
+      "humanUniqueVisitors": 125,
       "botUniqueVisitors": 0
     }
   }
