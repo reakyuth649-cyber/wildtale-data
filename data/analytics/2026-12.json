@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T15:43:51.674Z",
+  "updatedAt": "2026-12-07T15:48:50.574Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1508,6 +1508,28 @@
         "facebook": {
           "human": 0,
           "bot": 0,
+          "preview": 17,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 17
+          }
+        }
+      },
+      "the-locked-office-drawer-and-why-my-mother-in-law-s-secret-finan-658041884": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 13
+          }
+        }
+      },
+      "the-hospital-room-hidden-camera-footage-and-why-my-husband-s-ter-658210310": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
           "preview": 11,
           "uniqueVisitors": 0,
           "referrers": {
@@ -1515,7 +1537,7 @@
           }
         }
       },
-      "the-locked-office-drawer-and-why-my-mother-in-law-s-secret-finan-658041884": {
+      "the-unexecuted-trust-transfer-agreement-and-why-my-brother-in-la-658308123": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -1534,7 +1556,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 61,
+      "humanUniqueVisitors": 62,
       "botUniqueVisitors": 0
     }
   }
