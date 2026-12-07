@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T17:58:54.549Z",
+  "updatedAt": "2026-12-07T18:03:50.374Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1529,12 +1529,13 @@
       },
       "the-hospital-room-hidden-camera-footage-and-why-my-husband-s-ter-658210310": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 24,
-          "uniqueVisitors": 0,
+          "preview": 26,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 26,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -1675,10 +1676,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 27,
+          "preview": 28,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 27
+            "facebook.com": 28
           }
         }
       },
@@ -1686,10 +1687,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 34,
+          "preview": 35,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 35
+            "facebook.com": 36
           }
         }
       },
@@ -1796,10 +1797,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -1807,10 +1808,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
@@ -1899,7 +1900,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 81,
+      "humanUniqueVisitors": 82,
       "botUniqueVisitors": 0
     }
   }
