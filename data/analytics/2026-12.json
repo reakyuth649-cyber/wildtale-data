@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T15:38:49.010Z",
+  "updatedAt": "2026-12-07T15:43:51.674Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1486,10 +1486,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 10,
+          "preview": 12,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 10
+            "facebook.com": 12
           }
         }
       },
@@ -1497,10 +1497,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 10,
+          "preview": 12,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 10
+            "facebook.com": 12
+          }
+        }
+      },
+      "six-months-after-my-husband-died-i-donated-his-favorite-coat-thr-657892206": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 11,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 11
+          }
+        }
+      },
+      "the-locked-office-drawer-and-why-my-mother-in-law-s-secret-finan-658041884": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 10,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 11
           }
         }
       }
@@ -1512,7 +1534,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 60,
+      "humanUniqueVisitors": 61,
       "botUniqueVisitors": 0
     }
   }
