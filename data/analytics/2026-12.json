@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T16:48:50.476Z",
+  "updatedAt": "2026-12-07T16:53:50.474Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1508,10 +1508,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 24,
+          "preview": 25,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 25
           }
         }
       },
@@ -1541,10 +1541,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
@@ -1585,10 +1585,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 28,
+          "preview": 29,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 29
+            "facebook.com": 30
           }
         }
       },
@@ -1629,10 +1629,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 22
           }
         }
       },
@@ -1695,10 +1695,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -1706,10 +1706,21 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-black-bistro-apron-at-bellamy-s-and-why-my-future-mother-in-662324632": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
@@ -1721,7 +1732,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 71,
+      "humanUniqueVisitors": 72,
       "botUniqueVisitors": 0
     }
   }
