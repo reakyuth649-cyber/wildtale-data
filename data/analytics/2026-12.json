@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T18:33:51.176Z",
+  "updatedAt": "2026-12-07T18:38:50.727Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1408,14 +1408,14 @@
       },
       "my-uncle-gene-died-with-only-300-in-the-bank-a-paid-off-little-h-656779967": {
         "facebook": {
-          "human": 3,
+          "human": 5,
           "bot": 0,
-          "preview": 25,
-          "uniqueVisitors": 3,
+          "preview": 26,
+          "uniqueVisitors": 5,
           "referrers": {
-            "facebook.com": 25,
+            "facebook.com": 27,
             "l.facebook.com": 2,
-            "lm.facebook.com": 1
+            "lm.facebook.com": 2
           }
         }
       },
@@ -1644,10 +1644,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23
           }
         }
       },
@@ -1699,21 +1699,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 24,
+          "preview": 25,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 25
           }
         }
       },
       "my-father-s-public-graduation-text-and-why-his-cruelty-cost-him-661016446": {
         "facebook": {
-          "human": 1,
+          "human": 3,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 1,
+          "preview": 23,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 26
           }
         }
       },
@@ -1732,10 +1732,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 26,
+          "preview": 27,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 26
+            "facebook.com": 27
           }
         }
       },
@@ -1901,7 +1901,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 89,
+      "humanUniqueVisitors": 93,
       "botUniqueVisitors": 0
     }
   }
