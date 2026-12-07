@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T15:08:50.376Z",
+  "updatedAt": "2026-12-07T15:13:48.869Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1358,6 +1358,28 @@
           "uniqueVisitors": 1,
           "referrers": {
             "lm.facebook.com": 1
+          }
+        }
+      },
+      "i-caught-my-husband-cheating-with-my-sister-15-years-later-her-d-656158841": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 11,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 11
+          }
+        }
+      },
+      "my-dad-took-my-grandma-s-house-then-one-night-the-house-turned-a-656265551": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 9,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 9
           }
         }
       }
