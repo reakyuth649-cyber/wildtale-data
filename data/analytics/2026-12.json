@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T01:39:35.355Z",
+  "updatedAt": "2026-12-07T01:44:35.544Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -878,6 +878,39 @@
           "uniqueVisitors": 1,
           "referrers": {
             "(direct)": 1
+          }
+        }
+      },
+      "at-her-rehearsal-dinner-her-future-mother-in-law-mocked-her-unti-570746038": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "my-daughter-wore-my-89-year-old-mother-s-1954-wedding-dress-her-574740218": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "my-parents-emptied-the-92-000-education-trust-my-late-husband-cr-569073355": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
