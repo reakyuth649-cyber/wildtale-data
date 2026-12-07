@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T08:53:48.025Z",
+  "updatedAt": "2026-12-07T08:58:49.274Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1115,6 +1115,18 @@
           "referrers": {
             "(direct)": 2
           }
+        },
+        "other": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "pinterest.com": 1
+          },
+          "utms": {
+            "pinterest/organic": 1
+          }
         }
       },
       "he-called-me-his-ugly-wife-until-i-exposed-who-really-paid-for-h-90941847": {
@@ -1170,7 +1182,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 34,
+      "humanUniqueVisitors": 35,
       "botUniqueVisitors": 0
     }
   }
