@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T23:53:52.074Z",
+  "updatedAt": "2026-12-07T23:58:52.076Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1930,6 +1930,17 @@
             "facebook.com": 1
           }
         }
+      },
+      "my-boyfriend-invited-his-entire-family-to-our-dinner-for-two-let-229460647": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "lm.facebook.com": 1
+          }
+        }
       }
     }
   },
@@ -1939,7 +1950,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 155,
+      "humanUniqueVisitors": 156,
       "botUniqueVisitors": 0
     }
   }
