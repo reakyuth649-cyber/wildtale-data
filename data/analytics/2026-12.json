@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T00:09:35.654Z",
+  "updatedAt": "2026-12-07T00:14:35.355Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -815,6 +815,17 @@
     },
     "2026-12-07": {
       "my-parents-abandoned-me-at-eight-then-returned-to-claim-my-teach-559211058": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "there-s-something-inside-you-that-should-not-be-there-572899250": {
         "facebook": {
           "human": 0,
           "bot": 0,
