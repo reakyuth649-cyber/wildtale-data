@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T09:08:50.075Z",
+  "updatedAt": "2026-12-07T09:13:49.374Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1178,10 +1178,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 18
           }
         }
       },
@@ -1204,6 +1204,17 @@
           "uniqueVisitors": 0,
           "referrers": {
             "t.me": 1
+          }
+        }
+      },
+      "i-found-a-hidden-1974-yearbook-after-my-mother-died-and-one-stra-634612673": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
