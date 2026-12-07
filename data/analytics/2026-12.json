@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T16:13:50.492Z",
+  "updatedAt": "2026-12-07T16:18:48.929Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1366,10 +1366,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
@@ -1377,10 +1377,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 20
           }
         }
       },
@@ -1388,10 +1388,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 13,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
@@ -1585,10 +1585,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 22,
+          "preview": 28,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 29
           }
         }
       },
@@ -1596,10 +1596,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -1607,10 +1607,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 18,
+          "preview": 23,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 24
           }
         }
       },
@@ -1629,10 +1629,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 10,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 10
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-larks-hall-reservation-addendum-and-why-my-son-s-27-300-birt-660170690": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -1644,7 +1655,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 66,
+      "humanUniqueVisitors": 67,
       "botUniqueVisitors": 0
     }
   }
