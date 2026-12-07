@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T13:03:50.899Z",
+  "updatedAt": "2026-12-07T13:18:49.774Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1131,12 +1131,12 @@
       },
       "he-called-me-his-ugly-wife-until-i-exposed-who-really-paid-for-h-90941847": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
           "preview": 0,
-          "uniqueVisitors": 1,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 1
+            "facebook.com": 2
           }
         }
       },
@@ -1242,10 +1242,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 23,
+          "preview": 24,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 25
           }
         }
       },
@@ -1336,6 +1336,17 @@
             "admin.mgid.com": 1
           }
         }
+      },
+      "my-husband-moved-his-mother-and-pregnant-sister-into-our-home-wi-550896564": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
       }
     }
   },
@@ -1345,7 +1356,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 46,
+      "humanUniqueVisitors": 47,
       "botUniqueVisitors": 0
     }
   }
