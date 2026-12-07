@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T11:13:49.775Z",
+  "updatedAt": "2026-12-07T11:23:49.674Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1325,6 +1325,17 @@
             "facebook.com": 17
           }
         }
+      },
+      "my-husband-came-home-three-hours-early-claimed-he-was-sick-and-w-181843504": {
+        "other": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "admin.mgid.com": 1
+          }
+        }
       }
     }
   },
@@ -1334,7 +1345,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 43,
+      "humanUniqueVisitors": 44,
       "botUniqueVisitors": 0
     }
   }
