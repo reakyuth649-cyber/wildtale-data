@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T15:28:49.576Z",
+  "updatedAt": "2026-12-07T15:33:50.774Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1422,10 +1422,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 9,
+          "preview": 15,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 10
+            "facebook.com": 16
           }
         }
       },
@@ -1442,10 +1442,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 9,
+          "preview": 11,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 10
+            "facebook.com": 12
           }
         }
       },
@@ -1453,10 +1453,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 8,
+          "preview": 10,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 8
+            "facebook.com": 10
+          }
+        }
+      },
+      "i-humiliated-my-older-sister-in-front-of-my-successful-colleague-657385286": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 10,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 10
+          }
+        }
+      },
+      "my-husband-smirked-as-he-served-me-divorce-papers-in-my-hospital-657504593": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 11,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 11
           }
         }
       }
