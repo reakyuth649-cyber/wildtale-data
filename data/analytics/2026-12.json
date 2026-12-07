@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T16:03:49.875Z",
+  "updatedAt": "2026-12-07T16:08:49.667Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1366,10 +1366,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 14
           }
         }
       },
@@ -1377,10 +1377,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19
           }
         }
       },
@@ -1388,10 +1388,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 12,
+          "preview": 13,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 14
           }
         }
       },
@@ -1552,10 +1552,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 10,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 11
+            "facebook.com": 17
           }
         }
       },
@@ -1563,10 +1563,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 10,
+          "preview": 11,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 10
+            "facebook.com": 11
           }
         }
       },
@@ -1583,12 +1583,23 @@
       },
       "the-certified-austin-property-deed-and-why-my-husband-s-five-yea-659336986": {
         "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 22,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 23
+          }
+        }
+      },
+      "the-1-45-am-champagne-surprise-and-why-my-husband-s-forged-escro-659457666": {
+        "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 13,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 13
           }
         }
       }
@@ -1600,7 +1611,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 64,
+      "humanUniqueVisitors": 65,
       "botUniqueVisitors": 0
     }
   }
