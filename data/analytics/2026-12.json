@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T18:43:51.175Z",
+  "updatedAt": "2026-12-07T18:48:51.873Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1775,12 +1775,13 @@
       },
       "why-my-father-s-backyard-engagement-announcement-and-my-six-year-662999775": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 21,
-          "uniqueVisitors": 0,
+          "preview": 22,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22,
+            "l.facebook.com": 1
           }
         }
       },
@@ -1902,7 +1903,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 97,
+      "humanUniqueVisitors": 98,
       "botUniqueVisitors": 0
     }
   }
