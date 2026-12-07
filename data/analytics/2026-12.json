@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T05:44:36.853Z",
+  "updatedAt": "2026-12-07T06:49:37.053Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -827,12 +827,12 @@
       },
       "there-s-something-inside-you-that-should-not-be-there-572899250": {
         "facebook": {
-          "human": 13,
+          "human": 14,
           "bot": 0,
-          "preview": 39,
-          "uniqueVisitors": 12,
+          "preview": 41,
+          "uniqueVisitors": 13,
           "referrers": {
-            "facebook.com": 45,
+            "facebook.com": 48,
             "lm.facebook.com": 7
           }
         },
@@ -1125,7 +1125,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 27,
+      "humanUniqueVisitors": 28,
       "botUniqueVisitors": 0
     }
   }
