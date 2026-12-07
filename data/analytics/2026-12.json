@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T16:18:48.929Z",
+  "updatedAt": "2026-12-07T16:23:51.174Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1242,10 +1242,10 @@
         "facebook": {
           "human": 6,
           "bot": 0,
-          "preview": 32,
+          "preview": 33,
           "uniqueVisitors": 6,
           "referrers": {
-            "facebook.com": 35,
+            "facebook.com": 36,
             "lm.facebook.com": 2,
             "l.facebook.com": 1
           }
@@ -1497,10 +1497,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 18
           }
         }
       },
@@ -1607,10 +1607,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 23,
+          "preview": 24,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 25
           }
         }
       },
@@ -1646,6 +1646,28 @@
             "facebook.com": 15
           }
         }
+      },
+      "why-my-mother-shredded-my-uniform-and-why-her-113-500-wedding-li-660336373": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-31-missed-calls-and-why-my-husband-s-maui-double-life-cost-h-660491050": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
       }
     }
   },
@@ -1655,7 +1677,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 67,
+      "humanUniqueVisitors": 68,
       "botUniqueVisitors": 0
     }
   }
