@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T17:18:49.826Z",
+  "updatedAt": "2026-12-07T17:23:49.773Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1608,10 +1608,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 24,
+          "preview": 30,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 31
           }
         }
       },
@@ -1729,10 +1729,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 19
           }
         }
       },
@@ -1815,6 +1815,28 @@
       },
       "why-uncle-gene-s-three-hundred-dollar-estate-and-workshop-ledger-663853263": {
         "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "why-my-daughter-s-crushed-hero-project-cost-her-teacher-her-care-663981110": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-old-chessboard-and-why-my-sister-s-million-dollar-laugh-cost-664139168": {
+        "facebook": {
           "human": 0,
           "bot": 0,
           "preview": 12,
@@ -1832,7 +1854,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 76,
+      "humanUniqueVisitors": 78,
       "botUniqueVisitors": 0
     }
   }
