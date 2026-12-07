@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T07:34:36.255Z",
+  "updatedAt": "2026-12-07T07:49:37.253Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1138,6 +1138,18 @@
             "facebook.com": 1
           }
         }
+      },
+      "he-served-me-divorce-papers-in-my-hospital-bed-and-bragged-that-571722237": {
+        "facebook": {
+          "human": 2,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 1,
+            "l.facebook.com": 2
+          }
+        }
       }
     }
   },
@@ -1147,7 +1159,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 29,
+      "humanUniqueVisitors": 30,
       "botUniqueVisitors": 0
     }
   }
