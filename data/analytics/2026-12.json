@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T17:13:50.074Z",
+  "updatedAt": "2026-12-07T17:18:49.826Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1440,12 +1440,13 @@
           }
         },
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 28,
-          "uniqueVisitors": 1,
+          "preview": 29,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 29
+            "facebook.com": 30,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -1453,10 +1454,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19
           }
         }
       },
@@ -1486,10 +1487,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23
           }
         }
       },
@@ -1552,10 +1553,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 26,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 27
           }
         }
       },
@@ -1695,10 +1696,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -1794,10 +1795,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 12,
+          "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 15
+          }
+        }
+      },
+      "i-was-ordered-to-clean-my-daughter-in-law-s-boots-and-why-my-tru-663685843": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "why-uncle-gene-s-three-hundred-dollar-estate-and-workshop-ledger-663853263": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
@@ -1809,7 +1832,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 75,
+      "humanUniqueVisitors": 76,
       "botUniqueVisitors": 0
     }
   }
