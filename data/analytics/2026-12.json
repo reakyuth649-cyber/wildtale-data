@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T03:49:36.753Z",
+  "updatedAt": "2026-12-07T03:54:35.355Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -829,10 +829,10 @@
         "facebook": {
           "human": 9,
           "bot": 0,
-          "preview": 33,
+          "preview": 34,
           "uniqueVisitors": 9,
           "referrers": {
-            "facebook.com": 38,
+            "facebook.com": 39,
             "lm.facebook.com": 4
           }
         }
@@ -946,6 +946,17 @@
             "facebook.com": 1
           }
         }
+      },
+      "the-church-pantry-envelope-and-why-my-ex-husband-s-arrogance-cos-615521567": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 13
+          }
+        }
       }
     }
   },
@@ -955,7 +966,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 13,
+      "humanUniqueVisitors": 14,
       "botUniqueVisitors": 0
     }
   }
