@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T16:58:50.674Z",
+  "updatedAt": "2026-12-07T17:03:49.496Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1377,10 +1377,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 24,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 24
           }
         }
       },
@@ -1410,10 +1410,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 17,
+          "preview": 21,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 17,
+            "facebook.com": 21,
             "l.facebook.com": 2
           }
         }
@@ -1442,10 +1442,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 24,
+          "preview": 28,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 29
           }
         }
       },
@@ -1453,10 +1453,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 17,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
@@ -1497,10 +1497,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 22
           }
         }
       },
@@ -1541,10 +1541,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 17,
+          "preview": 27,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 28
           }
         }
       },
@@ -1563,10 +1563,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 18,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 19
           }
         }
       },
@@ -1618,10 +1618,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -1745,6 +1745,28 @@
             "facebook.com": 15
           }
         }
+      },
+      "the-red-envelope-from-my-old-command-and-why-my-husband-s-stolen-662741514": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-purse-garrett-grabbed-at-dinner-and-why-my-secret-audit-cost-662887953": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
       }
     }
   },
@@ -1754,7 +1776,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 73,
+      "humanUniqueVisitors": 74,
       "botUniqueVisitors": 0
     }
   }
