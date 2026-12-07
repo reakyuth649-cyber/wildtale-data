@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T19:48:51.261Z",
+  "updatedAt": "2026-12-07T19:53:51.375Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1242,10 +1242,10 @@
         "facebook": {
           "human": 9,
           "bot": 0,
-          "preview": 41,
+          "preview": 42,
           "uniqueVisitors": 9,
           "referrers": {
-            "facebook.com": 47,
+            "facebook.com": 48,
             "lm.facebook.com": 2,
             "l.facebook.com": 1
           }
@@ -1409,14 +1409,14 @@
       },
       "my-uncle-gene-died-with-only-300-in-the-bank-a-paid-off-little-h-656779967": {
         "facebook": {
-          "human": 23,
+          "human": 25,
           "bot": 0,
-          "preview": 34,
-          "uniqueVisitors": 21,
+          "preview": 35,
+          "uniqueVisitors": 23,
           "referrers": {
-            "facebook.com": 45,
-            "l.facebook.com": 4,
-            "lm.facebook.com": 8
+            "facebook.com": 46,
+            "l.facebook.com": 5,
+            "lm.facebook.com": 9
           }
         }
       },
@@ -1601,10 +1601,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 32,
+          "preview": 33,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 32
+            "facebook.com": 33
           }
         }
       },
@@ -1854,12 +1854,12 @@
       },
       "what-emma-kept-inside-her-bunny-and-why-my-wedding-day-didn-t-en-664307951": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 20,
-          "uniqueVisitors": 1,
+          "preview": 21,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 23
           }
         }
       },
@@ -1905,7 +1905,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 118,
+      "humanUniqueVisitors": 121,
       "botUniqueVisitors": 0
     }
   }
