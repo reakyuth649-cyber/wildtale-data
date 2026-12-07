@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T04:24:36.354Z",
+  "updatedAt": "2026-12-07T04:29:35.853Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1059,6 +1059,17 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 19,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 20
+          }
+        }
+      },
+      "fifty-years-after-he-left-me-at-the-altar-i-finally-learned-the-617405283": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
@@ -1066,14 +1077,14 @@
           }
         }
       },
-      "fifty-years-after-he-left-me-at-the-altar-i-finally-learned-the-617405283": {
+      "the-mechanic-s-gold-ring-revealed-a-family-secret-that-changed-e-617597672": {
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 1,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 1
+            "facebook.com": 15
           }
         }
       }
@@ -1085,7 +1096,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 21,
+      "humanUniqueVisitors": 22,
       "botUniqueVisitors": 0
     }
   }
