@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T18:18:51.574Z",
+  "updatedAt": "2026-12-07T18:23:50.576Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1240,12 +1240,12 @@
           }
         },
         "facebook": {
-          "human": 7,
+          "human": 8,
           "bot": 0,
-          "preview": 34,
-          "uniqueVisitors": 7,
+          "preview": 35,
+          "uniqueVisitors": 8,
           "referrers": {
-            "facebook.com": 38,
+            "facebook.com": 40,
             "lm.facebook.com": 2,
             "l.facebook.com": 1
           }
@@ -1410,10 +1410,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 22,
+            "facebook.com": 23,
             "l.facebook.com": 2
           }
         }
@@ -1543,10 +1543,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 29,
+          "preview": 30,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 30
+            "facebook.com": 31
           }
         }
       },
@@ -1577,10 +1577,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 26,
+          "preview": 27,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 27
+            "facebook.com": 28
           }
         }
       },
@@ -1610,10 +1610,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 30,
+          "preview": 31,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 31
+            "facebook.com": 32
           }
         }
       },
@@ -1808,10 +1808,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -1900,7 +1900,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 85,
+      "humanUniqueVisitors": 86,
       "botUniqueVisitors": 0
     }
   }
