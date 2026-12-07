@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T07:29:36.954Z",
+  "updatedAt": "2026-12-07T07:34:36.255Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1123,6 +1123,17 @@
           "bot": 0,
           "preview": 0,
           "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "my-boss-gave-the-employee-of-the-year-award-to-his-nephew-for-th-544997433": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 1
           }
