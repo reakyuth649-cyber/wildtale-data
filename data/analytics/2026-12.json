@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T04:29:35.853Z",
+  "updatedAt": "2026-12-07T04:34:36.352Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1070,10 +1070,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
           }
         }
       },
@@ -1081,8 +1081,19 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "my-sister-in-law-ordered-1-200-worth-of-king-crabs-and-expected-617905275": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 15
           }
@@ -1096,7 +1107,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 22,
+      "humanUniqueVisitors": 23,
       "botUniqueVisitors": 0
     }
   }
