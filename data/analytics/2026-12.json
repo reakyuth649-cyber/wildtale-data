@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T04:05:12.906Z",
+  "updatedAt": "2026-12-07T04:09:35.954Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -982,10 +982,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 22
           }
         }
       },
@@ -993,10 +993,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 12,
+          "preview": 15,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 16
+          }
+        }
+      },
+      "my-school-bully-needed-50-000-and-i-asked-him-for-one-promise-616209540": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-son-secretly-collected-66-identical-magazines-when-i-discover-616482307": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 17,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 17
           }
         }
       }
@@ -1008,7 +1030,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 16,
+      "humanUniqueVisitors": 17,
       "botUniqueVisitors": 0
     }
   }
