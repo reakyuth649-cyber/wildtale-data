@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T10:23:49.476Z",
+  "updatedAt": "2026-12-07T10:28:49.073Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1238,6 +1238,15 @@
           "referrers": {
             "t.me": 1
           }
+        },
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
         }
       },
       "my-wife-spotted-a-strange-blinking-light-inside-the-smoke-detect-634996535": {
@@ -1277,10 +1286,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 20
           }
         }
       },
@@ -1297,12 +1306,12 @@
       },
       "my-son-died-alone-at-33-after-eight-years-of-addiction-and-while-636270002": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 15,
-          "uniqueVisitors": 1,
+          "preview": 16,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 18
           }
         }
       },
@@ -1325,7 +1334,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 40,
+      "humanUniqueVisitors": 41,
       "botUniqueVisitors": 0
     }
   }
