@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T08:32:18.524Z",
+  "updatedAt": "2026-12-07T08:34:37.253Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1148,6 +1148,17 @@
           "referrers": {
             "facebook.com": 1,
             "l.facebook.com": 2
+          }
+        }
+      },
+      "my-uncle-used-his-nieces-and-nephews-inheritance-for-his-luxury-199418667": {
+        "facebook": {
+          "human": 2,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 2
           }
         }
       }
