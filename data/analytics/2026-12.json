@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T04:14:35.921Z",
+  "updatedAt": "2026-12-07T04:19:36.155Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -827,12 +827,12 @@
       },
       "there-s-something-inside-you-that-should-not-be-there-572899250": {
         "facebook": {
-          "human": 9,
+          "human": 10,
           "bot": 0,
           "preview": 34,
-          "uniqueVisitors": 9,
+          "uniqueVisitors": 10,
           "referrers": {
-            "facebook.com": 39,
+            "facebook.com": 40,
             "lm.facebook.com": 4
           }
         }
@@ -1015,10 +1015,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -1026,10 +1026,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 20
           }
         }
       },
@@ -1037,10 +1037,21 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 13,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 17
+          }
+        }
+      },
+      "i-divorced-my-husband-and-blocked-my-paycheck-card-one-minute-la-616934256": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
           }
         }
       }
@@ -1052,7 +1063,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 18,
+      "humanUniqueVisitors": 20,
       "botUniqueVisitors": 0
     }
   }
