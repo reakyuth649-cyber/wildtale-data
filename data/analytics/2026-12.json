@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-06T23:54:35.254Z",
+  "updatedAt": "2026-12-07T00:09:35.654Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -812,11 +812,28 @@
           }
         }
       }
+    },
+    "2026-12-07": {
+      "my-parents-abandoned-me-at-eight-then-returned-to-claim-my-teach-559211058": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      }
     }
   },
   "dayTotals": {
     "2026-12-06": {
       "humanUniqueVisitors": 93,
+      "botUniqueVisitors": 0
+    },
+    "2026-12-07": {
+      "humanUniqueVisitors": 0,
       "botUniqueVisitors": 0
     }
   }
