@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T19:28:49.474Z",
+  "updatedAt": "2026-12-07T19:33:50.873Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -881,12 +881,12 @@
       },
       "__page__:/": {
         "direct": {
-          "human": 5,
+          "human": 6,
           "bot": 0,
           "preview": 0,
-          "uniqueVisitors": 5,
+          "uniqueVisitors": 6,
           "referrers": {
-            "(direct)": 5
+            "(direct)": 6
           }
         },
         "google": {
@@ -1242,10 +1242,10 @@
         "facebook": {
           "human": 8,
           "bot": 0,
-          "preview": 37,
+          "preview": 38,
           "uniqueVisitors": 8,
           "referrers": {
-            "facebook.com": 42,
+            "facebook.com": 43,
             "lm.facebook.com": 2,
             "l.facebook.com": 1
           }
@@ -1388,10 +1388,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -1409,14 +1409,14 @@
       },
       "my-uncle-gene-died-with-only-300-in-the-bank-a-paid-off-little-h-656779967": {
         "facebook": {
-          "human": 21,
+          "human": 22,
           "bot": 0,
-          "preview": 32,
-          "uniqueVisitors": 19,
+          "preview": 33,
+          "uniqueVisitors": 20,
           "referrers": {
-            "facebook.com": 43,
+            "facebook.com": 44,
             "l.facebook.com": 4,
-            "lm.facebook.com": 6
+            "lm.facebook.com": 7
           }
         }
       },
@@ -1522,10 +1522,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23
           }
         }
       },
@@ -1601,10 +1601,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 30,
+          "preview": 31,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 30
+            "facebook.com": 31
           }
         }
       },
@@ -1734,10 +1734,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 28,
+          "preview": 29,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 29
+            "facebook.com": 30
           }
         }
       },
@@ -1767,10 +1767,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 23,
+          "preview": 24,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 24
           }
         }
       },
@@ -1865,12 +1865,13 @@
       },
       "the-sunday-call-that-stopped-and-why-my-son-s-hidden-depot-packa-664405657": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 23,
-          "uniqueVisitors": 0,
+          "preview": 24,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 24,
+            "l.facebook.com": 1
           }
         }
       },
@@ -1904,7 +1905,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 113,
+      "humanUniqueVisitors": 116,
       "botUniqueVisitors": 0
     }
   }
