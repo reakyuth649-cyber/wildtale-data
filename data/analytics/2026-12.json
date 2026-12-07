@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T18:28:50.974Z",
+  "updatedAt": "2026-12-07T18:33:51.176Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1377,10 +1377,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 24,
+          "preview": 25,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 25
           }
         }
       },
@@ -1408,13 +1408,14 @@
       },
       "my-uncle-gene-died-with-only-300-in-the-bank-a-paid-off-little-h-656779967": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 24,
-          "uniqueVisitors": 2,
+          "preview": 25,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 24,
-            "l.facebook.com": 2
+            "facebook.com": 25,
+            "l.facebook.com": 2,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -1674,12 +1675,12 @@
       },
       "the-214-000-house-auction-and-why-evelyn-s-39-basement-envelopes-660592007": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
           "preview": 30,
-          "uniqueVisitors": 1,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 31
+            "facebook.com": 32
           }
         }
       },
@@ -1698,10 +1699,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 23,
+          "preview": 24,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 24
           }
         }
       },
@@ -1900,7 +1901,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 87,
+      "humanUniqueVisitors": 89,
       "botUniqueVisitors": 0
     }
   }
