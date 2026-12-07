@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T16:08:49.667Z",
+  "updatedAt": "2026-12-07T16:13:50.492Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1399,10 +1399,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 13,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 13
           }
         }
       },
@@ -1596,10 +1596,43 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-bank-statement-on-our-family-tablet-and-why-my-wife-s-calcul-659674815": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 19
+          }
+        }
+      },
+      "the-signed-deed-and-why-my-sister-s-wedding-day-lie-cost-her-eve-659825693": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "my-stolen-nissan-rogue-and-why-my-husband-s-forgery-cost-him-eve-659958141": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 10,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 10
           }
         }
       }
@@ -1611,7 +1644,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 65,
+      "humanUniqueVisitors": 66,
       "botUniqueVisitors": 0
     }
   }
