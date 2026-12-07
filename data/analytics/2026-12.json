@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T21:43:52.673Z",
+  "updatedAt": "2026-12-07T21:48:51.613Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1322,10 +1322,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 22,
+            "facebook.com": 23,
             "m.facebook.com": 1
           }
         }
@@ -1520,12 +1520,12 @@
       },
       "six-months-after-my-husband-died-i-donated-his-favorite-coat-thr-657892206": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
           "preview": 37,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 38
+            "facebook.com": 39
           }
         }
       },
