@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T17:23:49.773Z",
+  "updatedAt": "2026-12-07T17:28:49.295Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1399,10 +1399,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 14
           }
         }
       },
@@ -1531,10 +1531,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 24,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 24
           }
         }
       },
@@ -1575,10 +1575,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 25,
+          "preview": 26,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 26
+            "facebook.com": 27
           }
         }
       },
@@ -1597,10 +1597,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 25,
+          "preview": 30,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 30
           }
         }
       },
@@ -1619,10 +1619,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -1740,10 +1740,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -1751,10 +1751,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -1837,12 +1837,34 @@
       },
       "the-old-chessboard-and-why-my-sister-s-million-dollar-laugh-cost-664139168": {
         "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "what-emma-kept-inside-her-bunny-and-why-my-wedding-day-didn-t-en-664307951": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-sunday-call-that-stopped-and-why-my-son-s-hidden-depot-packa-664405657": {
+        "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 13,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 13
           }
         }
       }
@@ -1854,7 +1876,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 78,
+      "humanUniqueVisitors": 79,
       "botUniqueVisitors": 0
     }
   }
