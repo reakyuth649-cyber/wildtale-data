@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T09:18:48.576Z",
+  "updatedAt": "2026-12-07T09:23:49.473Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1222,10 +1222,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 20
           }
         }
       },
@@ -1242,12 +1242,23 @@
       },
       "my-wife-spotted-a-strange-blinking-light-inside-the-smoke-detect-634996535": {
         "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "i-gave-my-newborn-daughter-up-for-adoption-at-nineteen-because-i-635199091": {
+        "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 14
           }
         }
       }
@@ -1259,7 +1270,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 36,
+      "humanUniqueVisitors": 37,
       "botUniqueVisitors": 0
     }
   }
