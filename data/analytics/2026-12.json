@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T21:38:51.874Z",
+  "updatedAt": "2026-12-07T21:43:52.673Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1522,10 +1522,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 36,
+          "preview": 37,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 37
+            "facebook.com": 38
           }
         }
       },
@@ -1721,12 +1721,12 @@
       },
       "my-father-s-public-graduation-text-and-why-his-cruelty-cost-him-661016446": {
         "facebook": {
-          "human": 3,
+          "human": 4,
           "bot": 0,
-          "preview": 24,
-          "uniqueVisitors": 3,
+          "preview": 25,
+          "uniqueVisitors": 4,
           "referrers": {
-            "facebook.com": 27
+            "facebook.com": 29
           }
         }
       },
@@ -1936,7 +1936,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 146,
+      "humanUniqueVisitors": 147,
       "botUniqueVisitors": 0
     }
   }
