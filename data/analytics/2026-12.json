@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T17:33:50.776Z",
+  "updatedAt": "2026-12-07T17:38:50.574Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1454,10 +1454,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 20
           }
         }
       },
@@ -1476,10 +1476,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -1509,10 +1509,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 29,
+          "preview": 35,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 29
+            "facebook.com": 35
           }
         }
       },
@@ -1876,6 +1876,17 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 15
+          }
+        }
+      },
+      "my-father-s-62-000-medical-bill-and-the-six-words-that-saved-his-664761281": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
