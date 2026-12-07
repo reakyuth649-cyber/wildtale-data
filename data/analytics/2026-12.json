@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T17:28:49.295Z",
+  "updatedAt": "2026-12-07T17:33:50.776Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1465,10 +1465,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 20
           }
         }
       },
@@ -1674,10 +1674,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 27,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 27
           }
         }
       },
@@ -1685,10 +1685,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 24,
+          "preview": 28,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 29
           }
         }
       },
@@ -1762,10 +1762,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -1861,10 +1861,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-mud-on-the-wedding-album-and-why-my-inheritance-cost-them-ev-664531926": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -1876,7 +1887,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 79,
+      "humanUniqueVisitors": 80,
       "botUniqueVisitors": 0
     }
   }
