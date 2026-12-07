@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T17:48:51.475Z",
+  "updatedAt": "2026-12-07T17:53:49.904Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1422,10 +1422,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 32,
+          "preview": 33,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 33
+            "facebook.com": 34
           }
         }
       },
@@ -1442,10 +1442,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 30,
+          "preview": 31,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 31,
+            "facebook.com": 32,
             "lm.facebook.com": 1
           }
         }
@@ -1642,10 +1642,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -1719,10 +1719,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 26,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 27
           }
         }
       },
@@ -1774,10 +1774,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
@@ -1829,14 +1829,25 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 13,
+          "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 15
           }
         }
       },
       "the-old-chessboard-and-why-my-sister-s-million-dollar-laugh-cost-664139168": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 21,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 22
+          }
+        }
+      },
+      "what-emma-kept-inside-her-bunny-and-why-my-wedding-day-didn-t-en-664307951": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -1847,25 +1858,14 @@
           }
         }
       },
-      "what-emma-kept-inside-her-bunny-and-why-my-wedding-day-didn-t-en-664307951": {
-        "facebook": {
-          "human": 1,
-          "bot": 0,
-          "preview": 14,
-          "uniqueVisitors": 1,
-          "referrers": {
-            "facebook.com": 15
-          }
-        }
-      },
       "the-sunday-call-that-stopped-and-why-my-son-s-hidden-depot-packa-664405657": {
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
