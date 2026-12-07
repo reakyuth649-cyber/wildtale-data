@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T15:13:48.869Z",
+  "updatedAt": "2026-12-07T15:18:50.375Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1365,14 +1365,36 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 11,
+          "preview": 12,
           "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
+          }
+        }
+      },
+      "my-dad-took-my-grandma-s-house-then-one-night-the-house-turned-a-656265551": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
+          }
+        }
+      },
+      "i-gave-a-hungry-mom-20-two-days-later-my-boss-showed-me-the-trut-656438674": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 10,
+          "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 11
           }
         }
       },
-      "my-dad-took-my-grandma-s-house-then-one-night-the-house-turned-a-656265551": {
+      "i-cut-my-sister-off-for-18-years-after-she-died-i-discovered-the-656580088": {
         "facebook": {
           "human": 0,
           "bot": 0,
@@ -1391,7 +1413,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 54,
+      "humanUniqueVisitors": 55,
       "botUniqueVisitors": 0
     }
   }
