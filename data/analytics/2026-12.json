@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T18:03:50.374Z",
+  "updatedAt": "2026-12-07T18:08:50.474Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1529,13 +1529,13 @@
       },
       "the-hospital-room-hidden-camera-footage-and-why-my-husband-s-ter-658210310": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 26,
-          "uniqueVisitors": 1,
+          "preview": 28,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 26,
-            "lm.facebook.com": 1
+            "facebook.com": 28,
+            "lm.facebook.com": 2
           }
         }
       },
@@ -1586,12 +1586,12 @@
       },
       "the-certified-austin-property-deed-and-why-my-husband-s-five-yea-659336986": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 29,
-          "uniqueVisitors": 1,
+          "preview": 30,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 30
+            "facebook.com": 32
           }
         }
       },
@@ -1775,10 +1775,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -1900,7 +1900,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 82,
+      "humanUniqueVisitors": 84,
       "botUniqueVisitors": 0
     }
   }
