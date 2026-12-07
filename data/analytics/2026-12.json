@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T08:58:49.274Z",
+  "updatedAt": "2026-12-07T09:08:50.075Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1173,6 +1173,39 @@
             "facebook.com": 2
           }
         }
+      },
+      "the-100-000-offer-that-nearly-stole-my-daughter-634204986": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "she-told-me-to-leave-the-house-i-d-given-her-a-home-in-but-she-d-634321791": {
+        "telegram": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "t.me": 1
+          }
+        }
+      },
+      "my-son-left-me-behind-on-our-christmas-trip-then-i-found-their-c-634493209": {
+        "telegram": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "t.me": 1
+          }
+        }
       }
     }
   },
@@ -1182,7 +1215,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 35,
+      "humanUniqueVisitors": 36,
       "botUniqueVisitors": 0
     }
   }
