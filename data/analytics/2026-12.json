@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T15:58:49.873Z",
+  "updatedAt": "2026-12-07T16:03:49.875Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1563,10 +1563,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 9,
+          "preview": 10,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 9
+            "facebook.com": 10
+          }
+        }
+      },
+      "the-dog-eared-paperback-in-my-hospital-tote-and-why-my-forty-yea-659088976": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-certified-austin-property-deed-and-why-my-husband-s-five-yea-659336986": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 20
           }
         }
       }
@@ -1578,7 +1600,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 63,
+      "humanUniqueVisitors": 64,
       "botUniqueVisitors": 0
     }
   }
