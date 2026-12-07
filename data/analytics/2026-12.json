@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T21:53:51.375Z",
+  "updatedAt": "2026-12-07T22:03:52.774Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1320,13 +1320,14 @@
       },
       "my-aunt-raised-me-on-two-exhausting-jobs-after-my-parents-died-b-636477874": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 23,
-          "uniqueVisitors": 1,
+          "preview": 24,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 23,
-            "m.facebook.com": 1
+            "facebook.com": 24,
+            "m.facebook.com": 1,
+            "l.facebook.com": 1
           }
         }
       },
@@ -1745,10 +1746,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 33,
+          "preview": 34,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 34
+            "facebook.com": 35
           }
         }
       },
@@ -1936,7 +1937,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 148,
+      "humanUniqueVisitors": 149,
       "botUniqueVisitors": 0
     }
   }
