@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T00:49:36.353Z",
+  "updatedAt": "2026-12-07T00:59:35.853Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -846,6 +846,17 @@
             "facebook.com": 1
           }
         }
+      },
+      "my-daughter-in-law-stole-my-house-key-to-take-over-my-home-for-n-229067706": {
+        "direct": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "(direct)": 1
+          }
+        }
       }
     }
   },
@@ -855,7 +866,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 1,
+      "humanUniqueVisitors": 2,
       "botUniqueVisitors": 0
     }
   }
