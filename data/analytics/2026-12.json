@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T23:18:51.976Z",
+  "updatedAt": "2026-12-07T23:23:51.675Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1243,10 +1243,10 @@
         "facebook": {
           "human": 14,
           "bot": 0,
-          "preview": 53,
+          "preview": 54,
           "uniqueVisitors": 14,
           "referrers": {
-            "facebook.com": 61,
+            "facebook.com": 62,
             "lm.facebook.com": 5,
             "l.facebook.com": 1
           }
@@ -1320,14 +1320,15 @@
       },
       "my-aunt-raised-me-on-two-exhausting-jobs-after-my-parents-died-b-636477874": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
           "preview": 25,
-          "uniqueVisitors": 2,
+          "uniqueVisitors": 3,
           "referrers": {
             "facebook.com": 25,
             "m.facebook.com": 1,
-            "l.facebook.com": 1
+            "l.facebook.com": 1,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -1658,10 +1659,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 23,
+          "preview": 24,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 25
           }
         }
       },
@@ -1680,10 +1681,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 24,
+          "preview": 25,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 26
           }
         }
       },
@@ -1722,12 +1723,12 @@
       },
       "my-father-s-public-graduation-text-and-why-his-cruelty-cost-him-661016446": {
         "facebook": {
-          "human": 5,
+          "human": 6,
           "bot": 0,
-          "preview": 29,
-          "uniqueVisitors": 5,
+          "preview": 31,
+          "uniqueVisitors": 6,
           "referrers": {
-            "facebook.com": 33,
+            "facebook.com": 36,
             "l.facebook.com": 1
           }
         }
@@ -1938,7 +1939,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 151,
+      "humanUniqueVisitors": 153,
       "botUniqueVisitors": 0
     }
   }
