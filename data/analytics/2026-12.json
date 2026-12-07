@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T16:53:50.474Z",
+  "updatedAt": "2026-12-07T16:58:50.674Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1442,10 +1442,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 18,
+          "preview": 24,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 25
           }
         }
       },
@@ -1486,10 +1486,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 22
           }
         }
       },
@@ -1530,10 +1530,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 17
           }
         }
       },
@@ -1684,10 +1684,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 18,
+          "preview": 24,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 25
           }
         }
       },
@@ -1706,10 +1706,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 22
           }
         }
       },
@@ -1717,10 +1717,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 12,
+          "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "why-my-husband-s-catered-fiftieth-birthday-and-my-six-year-secre-662444280": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 0,
+          "referrers": {
             "facebook.com": 13
+          }
+        }
+      },
+      "why-my-twelve-years-of-quiet-loyalty-at-first-national-bank-cost-662584525": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -1732,7 +1754,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 72,
+      "humanUniqueVisitors": 73,
       "botUniqueVisitors": 0
     }
   }
