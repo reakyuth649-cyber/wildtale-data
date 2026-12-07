@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T17:38:50.574Z",
+  "updatedAt": "2026-12-07T17:43:52.273Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1442,10 +1442,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 29,
+          "preview": 30,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 30,
+            "facebook.com": 31,
             "lm.facebook.com": 1
           }
         }
@@ -1465,10 +1465,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -1487,10 +1487,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 23,
+          "preview": 24,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 24
           }
         }
       },
@@ -1520,10 +1520,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 18,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 20
           }
         }
       },
@@ -1551,12 +1551,13 @@
       },
       "the-worn-coffee-tin-in-mama-s-cellar-and-why-my-mother-s-sixty-e-658631154": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 26,
-          "uniqueVisitors": 1,
+          "preview": 27,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 27
+            "facebook.com": 28,
+            "l.facebook.com": 1
           }
         }
       },
@@ -1685,10 +1686,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 28,
+          "preview": 34,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 29
+            "facebook.com": 35
           }
         }
       },
@@ -1718,10 +1719,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -1898,7 +1899,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 80,
+      "humanUniqueVisitors": 81,
       "botUniqueVisitors": 0
     }
   }
