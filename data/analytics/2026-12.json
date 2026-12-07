@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-07T15:53:49.675Z",
+  "updatedAt": "2026-12-07T15:58:49.873Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1377,10 +1377,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 18
           }
         }
       },
@@ -1547,6 +1547,28 @@
             "facebook.com": 17
           }
         }
+      },
+      "the-worn-coffee-tin-in-mama-s-cellar-and-why-my-mother-s-sixty-e-658631154": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 10,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 11
+          }
+        }
+      },
+      "the-safety-deposit-ledger-in-mom-s-bank-box-and-why-my-brother-s-658922967": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 9,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 9
+          }
+        }
       }
     }
   },
@@ -1556,7 +1578,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-07": {
-      "humanUniqueVisitors": 62,
+      "humanUniqueVisitors": 63,
       "botUniqueVisitors": 0
     }
   }
