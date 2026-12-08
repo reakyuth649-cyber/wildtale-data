@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T01:23:52.575Z",
+  "updatedAt": "2026-12-08T01:38:50.881Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2023,6 +2023,18 @@
             "facebook.com": 1
           }
         }
+      },
+      "the-tin-in-the-golf-bag-why-my-wife-sold-her-grandmother-s-ring-693643725": {
+        "facebook": {
+          "human": 2,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 2,
+          "referrers": {
+            "facebook.com": 12,
+            "l.facebook.com": 2
+          }
+        }
       }
     }
   },
@@ -2036,7 +2048,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 5,
+      "humanUniqueVisitors": 7,
       "botUniqueVisitors": 0
     }
   }
