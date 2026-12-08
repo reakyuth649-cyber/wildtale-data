@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T13:20:49.881Z",
+  "updatedAt": "2026-12-08T13:25:50.826Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2413,12 +2413,12 @@
       },
       "__page__:/": {
         "direct": {
-          "human": 3,
+          "human": 4,
           "bot": 0,
           "preview": 0,
-          "uniqueVisitors": 2,
+          "uniqueVisitors": 3,
           "referrers": {
-            "(direct)": 3
+            "(direct)": 4
           }
         },
         "google": {
@@ -2774,9 +2774,29 @@
           "referrers": {
             "facebook.com": 16
           }
+        },
+        "direct": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "(direct)": 1
+          }
         }
       },
       "you-have-no-say-why-my-father-s-heavy-last-minute-furniture-stun-735283682": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-seat-he-paid-for-and-why-my-husband-s-airport-escape-cost-hi-736098769": {
         "facebook": {
           "human": 0,
           "bot": 0,
@@ -2799,7 +2819,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 92,
+      "humanUniqueVisitors": 93,
       "botUniqueVisitors": 1
     }
   }
