@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T15:40:50.424Z",
+  "updatedAt": "2026-12-08T15:45:51.242Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2769,10 +2769,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 18
           }
         },
         "direct": {
@@ -3042,10 +3042,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 24,
+          "preview": 25,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 25
           }
         }
       },
@@ -3053,10 +3053,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -3087,10 +3087,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14,
+            "facebook.com": 20,
             "l.facebook.com": 1
           }
         }
@@ -3099,10 +3099,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -3110,10 +3110,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 20
+          }
+        }
+      },
+      "if-i-m-thin-enough-why-my-daughter-s-hidden-diary-sent-her-coach-744444399": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 14
+          }
+        }
+      },
+      "the-measure-of-a-chair-why-my-small-town-barber-life-finally-mad-744556545": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 17,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 17
           }
         }
       }
