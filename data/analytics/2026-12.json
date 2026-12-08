@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T16:25:51.890Z",
+  "updatedAt": "2026-12-08T16:30:51.341Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2892,10 +2892,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
@@ -2991,10 +2991,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 17,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
@@ -3046,10 +3046,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 26,
+          "preview": 27,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 26
+            "facebook.com": 27
           }
         }
       },
@@ -3214,6 +3214,17 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "thirty-years-of-silence-why-i-left-a-blameless-husband-who-was-n-747294749": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
@@ -3233,7 +3244,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 119,
+      "humanUniqueVisitors": 120,
       "botUniqueVisitors": 1
     }
   }
