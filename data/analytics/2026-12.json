@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T04:58:52.774Z",
+  "updatedAt": "2026-12-08T05:03:55.874Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1971,10 +1971,10 @@
         "facebook": {
           "human": 17,
           "bot": 0,
-          "preview": 26,
+          "preview": 27,
           "uniqueVisitors": 15,
           "referrers": {
-            "facebook.com": 38,
+            "facebook.com": 39,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2219,10 +2219,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -2365,10 +2365,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-code-at-the-door-why-my-unannounced-birthday-visit-exposed-m-705813015": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
             "facebook.com": 15
+          }
+        }
+      },
+      "the-midnight-balance-why-draining-our-joint-account-was-my-only-706066186": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
