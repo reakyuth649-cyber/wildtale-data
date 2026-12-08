@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T08:30:49.841Z",
+  "updatedAt": "2026-12-08T08:32:46.790Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2419,6 +2419,15 @@
           "referrers": {
             "(direct)": 3
           }
+        },
+        "google": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "aistudio.google.com": 1
+          }
         }
       },
       "the-delivery-room-door-why-walking-out-on-my-wife-s-twin-labor-c-709218852": {
@@ -2754,7 +2763,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 83,
+      "humanUniqueVisitors": 84,
       "botUniqueVisitors": 1
     }
   }
