@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T09:05:51.342Z",
+  "updatedAt": "2026-12-08T09:20:50.941Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2454,14 +2454,15 @@
       },
       "the-debt-on-the-desk-why-reading-my-estranged-son-s-judicial-app-709437478": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
           "preview": 22,
-          "uniqueVisitors": 2,
+          "uniqueVisitors": 3,
           "referrers": {
             "facebook.com": 22,
             "m.facebook.com": 1,
-            "l.facebook.com": 1
+            "l.facebook.com": 1,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -2764,7 +2765,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 86,
+      "humanUniqueVisitors": 87,
       "botUniqueVisitors": 1
     }
   }
