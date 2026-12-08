@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T14:55:52.042Z",
+  "updatedAt": "2026-12-08T15:00:52.242Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1969,12 +1969,12 @@
       },
       "i-found-a-hilton-key-card-in-my-husband-s-coat-and-followed-him-634924318": {
         "facebook": {
-          "human": 23,
+          "human": 24,
           "bot": 0,
           "preview": 38,
-          "uniqueVisitors": 21,
+          "uniqueVisitors": 22,
           "referrers": {
-            "facebook.com": 53,
+            "facebook.com": 54,
             "lm.facebook.com": 4,
             "l.facebook.com": 3,
             "m.facebook.com": 1
@@ -2800,10 +2800,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23
           }
         }
       },
@@ -2921,10 +2921,21 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
+          }
+        }
+      },
+      "the-blue-savings-book-in-the-casket-and-why-my-father-lost-contr-741255701": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -2940,7 +2951,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 98,
+      "humanUniqueVisitors": 100,
       "botUniqueVisitors": 1
     }
   }
