@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T02:28:53.977Z",
+  "updatedAt": "2026-12-08T02:33:52.475Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2139,10 +2139,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
+          }
+        }
+      },
+      "my-parents-celebrated-my-eighteenth-birthday-by-announcing-they-657740559": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "what-sat-beneath-the-bed-why-cutting-open-my-late-uncle-s-truck-697136893": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
