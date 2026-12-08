@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T00:23:52.074Z",
+  "updatedAt": "2026-12-08T00:48:51.875Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1969,12 +1969,24 @@
       },
       "i-found-a-hilton-key-card-in-my-husband-s-coat-and-followed-him-634924318": {
         "facebook": {
-          "human": 0,
+          "human": 1,
+          "bot": 0,
+          "preview": 3,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 3,
+            "lm.facebook.com": 1
+          }
+        }
+      },
+      "my-father-s-public-graduation-text-and-why-his-cruelty-cost-him-661016446": {
+        "facebook": {
+          "human": 1,
           "bot": 0,
           "preview": 1,
-          "uniqueVisitors": 0,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 1
+            "facebook.com": 2
           }
         }
       }
@@ -1990,7 +2002,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 1,
+      "humanUniqueVisitors": 3,
       "botUniqueVisitors": 0
     }
   }
