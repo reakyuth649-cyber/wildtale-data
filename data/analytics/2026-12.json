@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T06:23:52.874Z",
+  "updatedAt": "2026-12-08T06:28:53.674Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1971,10 +1971,10 @@
         "facebook": {
           "human": 19,
           "bot": 0,
-          "preview": 30,
+          "preview": 31,
           "uniqueVisitors": 17,
           "referrers": {
-            "facebook.com": 44,
+            "facebook.com": 45,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2306,13 +2306,14 @@
       },
       "the-other-side-of-the-curtain-why-my-husband-s-first-class-fligh-702004657": {
         "facebook": {
-          "human": 3,
+          "human": 4,
           "bot": 0,
-          "preview": 21,
-          "uniqueVisitors": 3,
+          "preview": 22,
+          "uniqueVisitors": 4,
           "referrers": {
-            "facebook.com": 22,
-            "l.facebook.com": 2
+            "facebook.com": 23,
+            "l.facebook.com": 2,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -2352,12 +2353,12 @@
       },
       "the-empty-birthday-chair-that-finally-ended-four-years-of-silent-703048708": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 2,
+          "preview": 23,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 23,
+            "facebook.com": 25,
             "lm.facebook.com": 1
           }
         }
@@ -2532,10 +2533,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 15
           }
         }
       }
@@ -2551,7 +2552,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 63,
+      "humanUniqueVisitors": 65,
       "botUniqueVisitors": 1
     }
   }
