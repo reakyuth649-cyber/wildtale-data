@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T05:23:52.676Z",
+  "updatedAt": "2026-12-08T05:28:54.074Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1971,10 +1971,10 @@
         "facebook": {
           "human": 19,
           "bot": 0,
-          "preview": 28,
+          "preview": 29,
           "uniqueVisitors": 17,
           "referrers": {
-            "facebook.com": 42,
+            "facebook.com": 43,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2184,12 +2184,13 @@
       },
       "the-empty-plate-at-christmas-why-sixteen-years-of-stubborn-pride-697934982": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 24,
-          "uniqueVisitors": 1,
+          "preview": 26,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 27,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -2197,10 +2198,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 23,
+          "preview": 24,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 25
           }
         }
       },
@@ -2406,7 +2407,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 47,
+      "humanUniqueVisitors": 48,
       "botUniqueVisitors": 1
     }
   }
