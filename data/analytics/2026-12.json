@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T02:18:54.475Z",
+  "updatedAt": "2026-12-08T02:23:53.676Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1971,10 +1971,10 @@
         "facebook": {
           "human": 5,
           "bot": 0,
-          "preview": 13,
+          "preview": 14,
           "uniqueVisitors": 5,
           "referrers": {
-            "facebook.com": 15,
+            "facebook.com": 16,
             "lm.facebook.com": 2,
             "l.facebook.com": 1
           }
@@ -2132,6 +2132,17 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 16
+          }
+        }
+      },
+      "the-gloves-on-route-6-why-the-shivering-boy-s-return-saved-my-ho-695734084": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
