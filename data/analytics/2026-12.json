@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T07:08:52.474Z",
+  "updatedAt": "2026-12-08T07:13:54.374Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1971,10 +1971,10 @@
         "facebook": {
           "human": 20,
           "bot": 0,
-          "preview": 33,
+          "preview": 34,
           "uniqueVisitors": 18,
           "referrers": {
-            "facebook.com": 48,
+            "facebook.com": 49,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2186,10 +2186,10 @@
         "facebook": {
           "human": 3,
           "bot": 0,
-          "preview": 29,
+          "preview": 30,
           "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 30,
+            "facebook.com": 31,
             "lm.facebook.com": 2
           }
         }
@@ -2379,10 +2379,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -2579,10 +2579,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 19
           }
         }
       },
@@ -2590,10 +2590,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 13,
+          "preview": 18,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 19
+          }
+        }
+      },
+      "the-room-behind-the-rafters-why-finding-jesse-s-secret-family-le-713712254": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "what-was-kept-in-the-closet-why-my-brother-s-five-year-silence-w-713925843": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
@@ -2609,7 +2631,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 73,
+      "humanUniqueVisitors": 74,
       "botUniqueVisitors": 1
     }
   }
