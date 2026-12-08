@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T14:45:54.741Z",
+  "updatedAt": "2026-12-08T14:50:52.177Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2800,10 +2800,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -2820,12 +2820,12 @@
       },
       "the-account-behind-000147-and-why-my-son-s-mother-s-day-ambush-f-736493931": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 0,
+          "preview": 23,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 24
           }
         }
       },
@@ -2919,12 +2919,12 @@
       },
       "the-stitching-inside-the-suitcase-and-why-my-mother-lied-about-g-740914489": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 12,
-          "uniqueVisitors": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 15
           }
         }
       }
@@ -2940,7 +2940,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 96,
+      "humanUniqueVisitors": 98,
       "botUniqueVisitors": 1
     }
   }
