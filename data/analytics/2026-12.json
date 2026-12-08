@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T16:35:52.442Z",
+  "updatedAt": "2026-12-08T16:40:49.876Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2868,12 +2868,13 @@
       },
       "the-green-folder-on-the-counter-and-why-my-ex-mother-in-law-lost-737986493": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 25,
-          "uniqueVisitors": 0,
+          "preview": 27,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 27,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -3236,10 +3237,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
+          }
+        }
+      },
+      "the-debt-my-late-ex-husband-paid-in-secret-for-twenty-two-years-747623688": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-stranger-in-my-basement-why-my-wife-asked-maggie-to-keep-a-s-747867882": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 6,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 6
           }
         }
       }
@@ -3255,7 +3278,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 120,
+      "humanUniqueVisitors": 122,
       "botUniqueVisitors": 1
     }
   }
