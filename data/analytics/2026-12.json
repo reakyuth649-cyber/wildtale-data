@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T07:23:53.976Z",
+  "updatedAt": "2026-12-08T07:28:52.258Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1971,10 +1971,10 @@
         "facebook": {
           "human": 20,
           "bot": 0,
-          "preview": 34,
+          "preview": 35,
           "uniqueVisitors": 18,
           "referrers": {
-            "facebook.com": 49,
+            "facebook.com": 50,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2634,10 +2634,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 16
           }
         }
       },
@@ -2645,10 +2645,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
           }
         }
       },
@@ -2656,10 +2656,21 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 12,
+          "preview": 15,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-bill-on-mother-s-day-why-my-ten-year-silence-left-my-family-714693138": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -2675,7 +2686,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 75,
+      "humanUniqueVisitors": 76,
       "botUniqueVisitors": 1
     }
   }
