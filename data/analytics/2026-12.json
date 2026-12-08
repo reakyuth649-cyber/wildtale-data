@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T00:08:52.174Z",
+  "updatedAt": "2026-12-08T00:18:52.674Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1953,6 +1953,17 @@
           "referrers": {
             "facebook.com": 2,
             "lm.facebook.com": 1
+          }
+        }
+      },
+      "my-aunt-raised-me-on-two-exhausting-jobs-after-my-parents-died-b-636477874": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
