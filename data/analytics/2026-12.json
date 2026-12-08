@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T17:35:51.742Z",
+  "updatedAt": "2026-12-08T17:40:54.942Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1969,13 +1969,13 @@
       },
       "i-found-a-hilton-key-card-in-my-husband-s-coat-and-followed-him-634924318": {
         "facebook": {
-          "human": 24,
+          "human": 25,
           "bot": 0,
           "preview": 38,
-          "uniqueVisitors": 22,
+          "uniqueVisitors": 23,
           "referrers": {
             "facebook.com": 54,
-            "lm.facebook.com": 4,
+            "lm.facebook.com": 5,
             "l.facebook.com": 3,
             "m.facebook.com": 1
           }
@@ -2870,10 +2870,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 27,
+          "preview": 28,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 27,
+            "facebook.com": 28,
             "lm.facebook.com": 1
           }
         }
@@ -2960,10 +2960,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
@@ -2991,12 +2991,13 @@
       },
       "what-dad-left-behind-in-black-pine-and-why-vanessa-lost-everythi-742862832": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 18,
-          "uniqueVisitors": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 20,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -3059,10 +3060,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23
           }
         }
       },
@@ -3070,10 +3071,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 17,
+          "preview": 18,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17,
+            "facebook.com": 18,
             "l.facebook.com": 1
           }
         }
@@ -3106,10 +3107,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -3334,7 +3335,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 132,
+      "humanUniqueVisitors": 134,
       "botUniqueVisitors": 1
     }
   }
