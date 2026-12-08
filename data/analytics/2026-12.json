@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T01:48:52.173Z",
+  "updatedAt": "2026-12-08T01:53:52.082Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1971,10 +1971,10 @@
         "facebook": {
           "human": 3,
           "bot": 0,
-          "preview": 8,
+          "preview": 9,
           "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 8,
+            "facebook.com": 9,
             "lm.facebook.com": 2,
             "l.facebook.com": 1
           }
@@ -2062,10 +2062,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-condition-on-the-deed-why-my-son-s-birthday-trip-to-greece-e-694428034": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
           }
         }
       }
@@ -2081,7 +2092,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 8,
+      "humanUniqueVisitors": 9,
       "botUniqueVisitors": 0
     }
   }
