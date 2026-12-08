@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T22:45:54.142Z",
+  "updatedAt": "2026-12-08T22:55:52.341Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3326,6 +3326,17 @@
           "referrers": {
             "facebook.com": 19,
             "lm.facebook.com": 1
+          }
+        }
+      },
+      "the-certified-austin-property-deed-and-why-my-husband-s-five-yea-659336986": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 8,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 8
           }
         }
       }
