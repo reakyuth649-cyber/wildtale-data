@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T16:50:51.142Z",
+  "updatedAt": "2026-12-08T16:55:50.742Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2161,13 +2161,13 @@
       },
       "what-sat-beneath-the-bed-why-cutting-open-my-late-uncle-s-truck-697136893": {
         "facebook": {
-          "human": 3,
+          "human": 4,
           "bot": 0,
           "preview": 23,
-          "uniqueVisitors": 2,
+          "uniqueVisitors": 3,
           "referrers": {
             "facebook.com": 24,
-            "l.facebook.com": 2
+            "l.facebook.com": 3
           }
         }
       },
@@ -3281,8 +3281,19 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 17,
+          "preview": 18,
           "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 18
+          }
+        }
+      },
+      "the-scent-of-a-secret-why-my-husband-s-internet-purchase-almost-748567800": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 17
           }
@@ -3300,7 +3311,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 123,
+      "humanUniqueVisitors": 124,
       "botUniqueVisitors": 1
     }
   }
