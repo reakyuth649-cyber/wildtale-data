@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T04:53:52.874Z",
+  "updatedAt": "2026-12-08T04:58:52.774Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2163,10 +2163,10 @@
         "facebook": {
           "human": 3,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 20,
+            "facebook.com": 21,
             "l.facebook.com": 2
           }
         }
@@ -2354,8 +2354,19 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-cost-of-waiting-why-finding-my-hospital-record-exposed-my-da-705660702": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 15
           }
@@ -2373,7 +2384,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 43,
+      "humanUniqueVisitors": 44,
       "botUniqueVisitors": 1
     }
   }
