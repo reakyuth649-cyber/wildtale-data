@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T08:35:50.942Z",
+  "updatedAt": "2026-12-08T08:40:49.942Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2331,13 +2331,13 @@
       },
       "the-line-between-us-why-a-mother-s-day-dna-result-exposed-my-fam-702572696": {
         "facebook": {
-          "human": 3,
+          "human": 4,
           "bot": 0,
-          "preview": 23,
-          "uniqueVisitors": 3,
+          "preview": 24,
+          "uniqueVisitors": 4,
           "referrers": {
-            "facebook.com": 24,
-            "l.facebook.com": 2
+            "facebook.com": 25,
+            "l.facebook.com": 3
           }
         }
       },
@@ -2763,7 +2763,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 84,
+      "humanUniqueVisitors": 85,
       "botUniqueVisitors": 1
     }
   }
