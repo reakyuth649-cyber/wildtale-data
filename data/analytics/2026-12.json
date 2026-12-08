@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T07:03:52.459Z",
+  "updatedAt": "2026-12-08T07:08:52.474Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1969,12 +1969,12 @@
       },
       "i-found-a-hilton-key-card-in-my-husband-s-coat-and-followed-him-634924318": {
         "facebook": {
-          "human": 19,
+          "human": 20,
           "bot": 0,
           "preview": 33,
-          "uniqueVisitors": 17,
+          "uniqueVisitors": 18,
           "referrers": {
-            "facebook.com": 47,
+            "facebook.com": 48,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2186,10 +2186,10 @@
         "facebook": {
           "human": 3,
           "bot": 0,
-          "preview": 28,
+          "preview": 29,
           "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 29,
+            "facebook.com": 30,
             "lm.facebook.com": 2
           }
         }
@@ -2286,10 +2286,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 24,
+          "preview": 25,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 26
+            "facebook.com": 27
           }
         }
       },
@@ -2388,12 +2388,12 @@
       },
       "the-code-at-the-door-why-my-unannounced-birthday-visit-exposed-m-705813015": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 2,
+          "preview": 23,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 22,
+            "facebook.com": 24,
             "lm.facebook.com": 2
           }
         }
@@ -2568,10 +2568,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-closed-door-at-recess-713356223": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-other-side-of-the-table-how-my-mother-s-secret-fertility-sch-713530551": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
@@ -2587,7 +2609,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 70,
+      "humanUniqueVisitors": 73,
       "botUniqueVisitors": 1
     }
   }
