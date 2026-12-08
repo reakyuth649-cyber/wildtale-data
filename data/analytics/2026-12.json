@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T04:03:52.421Z",
+  "updatedAt": "2026-12-08T04:08:52.333Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1969,12 +1969,12 @@
       },
       "i-found-a-hilton-key-card-in-my-husband-s-coat-and-followed-him-634924318": {
         "facebook": {
-          "human": 14,
+          "human": 15,
           "bot": 0,
-          "preview": 21,
-          "uniqueVisitors": 12,
+          "preview": 22,
+          "uniqueVisitors": 13,
           "referrers": {
-            "facebook.com": 30,
+            "facebook.com": 32,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2308,10 +2308,22 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-line-between-us-why-a-mother-s-day-dna-result-exposed-my-fam-702572696": {
+        "facebook": {
+          "human": 2,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 2,
+          "referrers": {
+            "facebook.com": 15,
+            "l.facebook.com": 2
           }
         }
       }
@@ -2327,7 +2339,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 35,
+      "humanUniqueVisitors": 38,
       "botUniqueVisitors": 1
     }
   }
