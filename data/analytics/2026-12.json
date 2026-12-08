@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T02:38:52.575Z",
+  "updatedAt": "2026-12-08T02:43:52.968Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2159,12 +2159,13 @@
       },
       "what-sat-beneath-the-bed-why-cutting-open-my-late-uncle-s-truck-697136893": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 14,
-          "uniqueVisitors": 1,
+          "preview": 19,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 20,
+            "l.facebook.com": 1
           }
         }
       }
@@ -2180,7 +2181,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 18,
+      "humanUniqueVisitors": 19,
       "botUniqueVisitors": 0
     }
   }
