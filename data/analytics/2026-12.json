@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T18:45:52.142Z",
+  "updatedAt": "2026-12-08T18:55:53.542Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3293,12 +3293,12 @@
       },
       "the-scent-of-a-secret-why-my-husband-s-internet-purchase-almost-748567800": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 28,
-          "uniqueVisitors": 2,
+          "preview": 29,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 30
+            "facebook.com": 32
           }
         }
       },
@@ -3336,7 +3336,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 138,
+      "humanUniqueVisitors": 139,
       "botUniqueVisitors": 1
     }
   }
