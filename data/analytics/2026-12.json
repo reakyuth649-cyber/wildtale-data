@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T05:38:53.074Z",
+  "updatedAt": "2026-12-08T05:43:54.374Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2274,12 +2274,12 @@
       },
       "the-letters-in-the-margin-why-finding-sixteen-years-of-payments-701656720": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 1,
+          "preview": 23,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 25
           }
         }
       },
@@ -2308,23 +2308,23 @@
       },
       "why-finding-my-kids-shivering-on-grandma-s-cold-floor-ended-year-702279862": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 21,
-          "uniqueVisitors": 0,
+          "preview": 22,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 23
           }
         }
       },
       "the-line-between-us-why-a-mother-s-day-dna-result-exposed-my-fam-702572696": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 2,
+          "preview": 23,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 22,
+            "facebook.com": 24,
             "l.facebook.com": 2
           }
         }
@@ -2407,7 +2407,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 48,
+      "humanUniqueVisitors": 51,
       "botUniqueVisitors": 1
     }
   }
