@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T03:23:52.274Z",
+  "updatedAt": "2026-12-08T03:28:53.574Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1948,10 +1948,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 2,
+          "preview": 10,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 2,
+            "facebook.com": 10,
             "lm.facebook.com": 1
           }
         }
@@ -1969,12 +1969,12 @@
       },
       "i-found-a-hilton-key-card-in-my-husband-s-coat-and-followed-him-634924318": {
         "facebook": {
-          "human": 11,
+          "human": 13,
           "bot": 0,
-          "preview": 17,
-          "uniqueVisitors": 10,
+          "preview": 18,
+          "uniqueVisitors": 11,
           "referrers": {
-            "facebook.com": 23,
+            "facebook.com": 26,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2083,12 +2083,12 @@
       },
       "the-price-of-dinner-why-my-son-s-uninviting-text-cost-him-one-hu-694665101": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 16,
-          "uniqueVisitors": 0,
+          "preview": 17,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 18
           }
         }
       },
@@ -2226,7 +2226,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 26,
+      "humanUniqueVisitors": 28,
       "botUniqueVisitors": 0
     }
   }
