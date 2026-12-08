@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T15:50:52.504Z",
+  "updatedAt": "2026-12-08T15:55:51.442Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2820,12 +2820,13 @@
       },
       "the-account-behind-000147-and-why-my-son-s-mother-s-day-ambush-f-736493931": {
         "facebook": {
-          "human": 1,
+          "human": 3,
           "bot": 0,
-          "preview": 23,
-          "uniqueVisitors": 1,
+          "preview": 25,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 26,
+            "lm.facebook.com": 2
           }
         }
       },
@@ -2844,10 +2845,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23
           }
         }
       },
@@ -3143,10 +3144,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 16
           }
         }
       },
@@ -3154,21 +3155,43 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 18,
+          "preview": 24,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 25
           }
         }
       },
       "the-man-in-ethan-s-bed-how-i-survived-the-night-my-dead-husband-744979167": {
         "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-bill-she-handed-him-why-my-grandson-finally-ran-back-home-745099999": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-breakfast-ultimatum-why-i-left-my-husband-five-days-after-th-745223992": {
+        "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 1,
+          "preview": 12,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 1
+            "facebook.com": 12
           }
         }
       }
@@ -3184,7 +3207,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 109,
+      "humanUniqueVisitors": 113,
       "botUniqueVisitors": 1
     }
   }
