@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T17:10:52.641Z",
+  "updatedAt": "2026-12-08T17:15:52.242Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2800,10 +2800,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 25,
+          "preview": 26,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 26
+            "facebook.com": 27
           }
         }
       },
@@ -2946,13 +2946,13 @@
       },
       "the-twelve-chipped-jars-and-why-my-brother-lost-the-farm-when-he-741907250": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 24,
-          "uniqueVisitors": 2,
+          "preview": 25,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 25,
-            "lm.facebook.com": 1
+            "facebook.com": 26,
+            "lm.facebook.com": 2
           }
         }
       },
@@ -3048,10 +3048,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 31,
+          "preview": 32,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 32
+            "facebook.com": 33
           }
         }
       },
@@ -3334,7 +3334,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 130,
+      "humanUniqueVisitors": 131,
       "botUniqueVisitors": 1
     }
   }
