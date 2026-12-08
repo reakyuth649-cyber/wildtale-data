@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T16:20:51.642Z",
+  "updatedAt": "2026-12-08T16:25:51.890Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3126,10 +3126,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -3203,10 +3203,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 20
+          }
+        }
+      },
+      "the-spider-lace-secret-what-my-son-saw-beneath-the-funeral-table-746963236": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -3222,7 +3233,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 118,
+      "humanUniqueVisitors": 119,
       "botUniqueVisitors": 1
     }
   }
