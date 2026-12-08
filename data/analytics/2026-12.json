@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T02:43:52.968Z",
+  "updatedAt": "2026-12-08T02:48:51.692Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1969,14 +1969,15 @@
       },
       "i-found-a-hilton-key-card-in-my-husband-s-coat-and-followed-him-634924318": {
         "facebook": {
-          "human": 5,
+          "human": 6,
           "bot": 0,
           "preview": 14,
-          "uniqueVisitors": 5,
+          "uniqueVisitors": 6,
           "referrers": {
             "facebook.com": 16,
             "lm.facebook.com": 2,
-            "l.facebook.com": 1
+            "l.facebook.com": 1,
+            "m.facebook.com": 1
           }
         }
       },
@@ -2168,6 +2169,39 @@
             "l.facebook.com": 1
           }
         }
+      },
+      "the-motherhood-he-erased-why-my-sunday-dinner-ambush-ended-in-a-697707554": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-empty-plate-at-christmas-why-sixteen-years-of-stubborn-pride-697934982": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-address-on-the-program-why-finding-my-estranged-daughter-s-3-698018101": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
       }
     }
   },
@@ -2181,7 +2215,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 19,
+      "humanUniqueVisitors": 21,
       "botUniqueVisitors": 0
     }
   }
