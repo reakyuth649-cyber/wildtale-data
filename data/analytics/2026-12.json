@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T14:05:52.841Z",
+  "updatedAt": "2026-12-08T14:10:50.641Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2877,8 +2877,19 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 17,
           "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 17
+          }
+        }
+      },
+      "the-courthouse-photo-in-my-christmas-card-and-my-husband-s-secre-738607304": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 15
           }
@@ -2896,7 +2907,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 94,
+      "humanUniqueVisitors": 95,
       "botUniqueVisitors": 1
     }
   }
