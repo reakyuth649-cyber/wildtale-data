@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T03:33:53.776Z",
+  "updatedAt": "2026-12-08T03:38:51.976Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1969,12 +1969,12 @@
       },
       "i-found-a-hilton-key-card-in-my-husband-s-coat-and-followed-him-634924318": {
         "facebook": {
-          "human": 13,
+          "human": 14,
           "bot": 0,
           "preview": 19,
-          "uniqueVisitors": 11,
+          "uniqueVisitors": 12,
           "referrers": {
-            "facebook.com": 27,
+            "facebook.com": 28,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2213,6 +2213,17 @@
             "facebook.com": 1
           }
         }
+      },
+      "this-is-what-grandpa-is-for-why-my-five-year-old-son-s-emergency-698138551": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
       }
     }
   },
@@ -2226,7 +2237,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 28,
+      "humanUniqueVisitors": 30,
       "botUniqueVisitors": 0
     }
   }
