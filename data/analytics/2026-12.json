@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T06:58:53.974Z",
+  "updatedAt": "2026-12-08T07:03:52.459Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1971,10 +1971,10 @@
         "facebook": {
           "human": 19,
           "bot": 0,
-          "preview": 32,
+          "preview": 33,
           "uniqueVisitors": 17,
           "referrers": {
-            "facebook.com": 46,
+            "facebook.com": 47,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2273,12 +2273,12 @@
       },
       "what-never-needing-you-looked-like-why-paying-my-parents-foreclo-701512709": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 23,
-          "uniqueVisitors": 1,
+          "preview": 24,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 26
           }
         }
       },
@@ -2388,12 +2388,13 @@
       },
       "the-code-at-the-door-why-my-unannounced-birthday-visit-exposed-m-705813015": {
         "facebook": {
-          "human": 0,
+          "human": 2,
           "bot": 0,
-          "preview": 21,
-          "uniqueVisitors": 0,
+          "preview": 22,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22,
+            "lm.facebook.com": 2
           }
         }
       },
@@ -2556,10 +2557,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 18
+          }
+        }
+      },
+      "thirty-five-years-of-footsteps-why-my-dismissive-young-principal-713144833": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -2575,7 +2587,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 67,
+      "humanUniqueVisitors": 70,
       "botUniqueVisitors": 1
     }
   }
