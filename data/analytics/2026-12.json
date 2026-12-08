@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T20:55:54.242Z",
+  "updatedAt": "2026-12-08T21:05:51.842Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3162,12 +3162,13 @@
       },
       "the-card-on-the-table-why-i-handed-my-mother-her-own-words-after-744833576": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 31,
-          "uniqueVisitors": 1,
+          "preview": 33,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 32
+            "facebook.com": 34,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -3339,7 +3340,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 147,
+      "humanUniqueVisitors": 148,
       "botUniqueVisitors": 1
     }
   }
