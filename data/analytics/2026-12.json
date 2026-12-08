@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T18:00:52.542Z",
+  "updatedAt": "2026-12-08T18:05:53.741Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2882,10 +2882,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -3105,12 +3105,13 @@
       },
       "eleven-minutes-in-the-hallway-why-my-husband-s-christmas-exit-st-744191356": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 21,
-          "uniqueVisitors": 1,
+          "preview": 22,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23,
+            "l.facebook.com": 1
           }
         }
       },
@@ -3335,7 +3336,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 136,
+      "humanUniqueVisitors": 137,
       "botUniqueVisitors": 1
     }
   }
