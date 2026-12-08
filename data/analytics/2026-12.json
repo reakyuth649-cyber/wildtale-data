@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T15:45:51.242Z",
+  "updatedAt": "2026-12-08T15:50:52.504Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3121,10 +3121,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
@@ -3132,10 +3132,43 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 17,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 22
+          }
+        }
+      },
+      "the-debt-across-the-ocean-how-my-nine-year-old-daughter-stopped-744696583": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-card-on-the-table-why-i-handed-my-mother-her-own-words-after-744833576": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 19
+          }
+        }
+      },
+      "the-man-in-ethan-s-bed-how-i-survived-the-night-my-dead-husband-744979167": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
@@ -3151,7 +3184,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 108,
+      "humanUniqueVisitors": 109,
       "botUniqueVisitors": 1
     }
   }
