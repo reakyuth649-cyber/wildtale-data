@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T15:55:51.442Z",
+  "updatedAt": "2026-12-08T16:00:49.713Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2820,13 +2820,13 @@
       },
       "the-account-behind-000147-and-why-my-son-s-mother-s-day-ambush-f-736493931": {
         "facebook": {
-          "human": 3,
+          "human": 4,
           "bot": 0,
-          "preview": 25,
-          "uniqueVisitors": 3,
+          "preview": 27,
+          "uniqueVisitors": 4,
           "referrers": {
-            "facebook.com": 26,
-            "lm.facebook.com": 2
+            "facebook.com": 28,
+            "lm.facebook.com": 3
           }
         }
       },
@@ -2845,10 +2845,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 24
           }
         }
       },
@@ -3010,10 +3010,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 16
           }
         }
       },
@@ -3032,10 +3032,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -3075,12 +3075,13 @@
       },
       "my-boyfriend-s-solution-to-my-weight-gain-was-the-last-straw-for-743913702": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 19,
-          "uniqueVisitors": 1,
+          "preview": 20,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21,
+            "l.facebook.com": 1
           }
         }
       },
@@ -3166,10 +3167,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 18
           }
         }
       },
@@ -3177,10 +3178,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 22
           }
         }
       },
@@ -3188,10 +3189,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-weight-of-her-word-why-i-bypassed-my-husband-and-saved-our-d-745379825": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
@@ -3207,7 +3219,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 113,
+      "humanUniqueVisitors": 114,
       "botUniqueVisitors": 1
     }
   }
