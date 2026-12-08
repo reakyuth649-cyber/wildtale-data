@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T05:03:55.874Z",
+  "updatedAt": "2026-12-08T05:08:53.574Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1969,12 +1969,12 @@
       },
       "i-found-a-hilton-key-card-in-my-husband-s-coat-and-followed-him-634924318": {
         "facebook": {
-          "human": 17,
+          "human": 18,
           "bot": 0,
-          "preview": 27,
-          "uniqueVisitors": 15,
+          "preview": 28,
+          "uniqueVisitors": 16,
           "referrers": {
-            "facebook.com": 39,
+            "facebook.com": 41,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2252,10 +2252,10 @@
         "facebook": {
           "human": 0,
           "bot": 1,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           },
           "botUniqueVisitors": 1
         }
@@ -2264,10 +2264,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -2376,10 +2376,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -2387,10 +2387,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 15
           }
         }
       }
@@ -2406,7 +2406,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 44,
+      "humanUniqueVisitors": 45,
       "botUniqueVisitors": 1
     }
   }
