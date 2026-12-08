@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T03:38:51.976Z",
+  "updatedAt": "2026-12-08T03:43:56.676Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2218,10 +2218,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-mark-she-left-behind-why-my-five-dollar-senior-center-foot-c-701078816": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 13
+          }
+        }
+      },
+      "the-other-side-of-the-curtain-why-a-shared-hospital-room-and-thi-701301187": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
