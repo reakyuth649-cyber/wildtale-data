@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T15:10:51.942Z",
+  "updatedAt": "2026-12-08T15:15:51.341Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2941,12 +2941,12 @@
       },
       "the-twelve-chipped-jars-and-why-my-brother-lost-the-farm-when-he-741907250": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 20,
-          "uniqueVisitors": 0,
+          "preview": 21,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 22
           }
         }
       },
@@ -2954,10 +2954,43 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 17
+          }
+        }
+      },
+      "twelve-seconds-by-the-chrome-counter-and-why-the-sheriff-lost-hi-742422906": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 13
+          }
+        }
+      },
+      "the-heavy-workbench-and-why-my-siblings-lost-the-inheritance-the-742719411": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 15
+          }
+        }
+      },
+      "what-dad-left-behind-in-black-pine-and-why-vanessa-lost-everythi-742862832": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
@@ -2973,7 +3006,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 100,
+      "humanUniqueVisitors": 102,
       "botUniqueVisitors": 1
     }
   }
