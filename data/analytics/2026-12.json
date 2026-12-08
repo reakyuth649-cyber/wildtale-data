@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T04:08:52.333Z",
+  "updatedAt": "2026-12-08T04:13:55.176Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1969,12 +1969,12 @@
       },
       "i-found-a-hilton-key-card-in-my-husband-s-coat-and-followed-him-634924318": {
         "facebook": {
-          "human": 15,
+          "human": 16,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 13,
+          "preview": 23,
+          "uniqueVisitors": 14,
           "referrers": {
-            "facebook.com": 32,
+            "facebook.com": 34,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2085,10 +2085,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 17,
+          "preview": 18,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19
           }
         }
       },
@@ -2196,10 +2196,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23
           }
         }
       },
@@ -2319,11 +2319,33 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 15,
+            "facebook.com": 21,
             "l.facebook.com": 2
+          }
+        }
+      },
+      "the-man-on-the-bus-why-three-days-of-hidden-camera-footage-expos-702790520": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-empty-birthday-chair-that-finally-ended-four-years-of-silent-703048708": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -2339,7 +2361,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 38,
+      "humanUniqueVisitors": 41,
       "botUniqueVisitors": 1
     }
   }
