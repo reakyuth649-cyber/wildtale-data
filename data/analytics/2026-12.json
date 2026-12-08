@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T15:15:51.341Z",
+  "updatedAt": "2026-12-08T15:20:50.177Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2798,12 +2798,12 @@
       },
       "the-seat-he-paid-for-and-why-my-husband-s-airport-escape-cost-hi-736098769": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 24,
-          "uniqueVisitors": 0,
+          "preview": 25,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 26
           }
         }
       },
@@ -2965,14 +2965,36 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 19
           }
         }
       },
       "the-heavy-workbench-and-why-my-siblings-lost-the-inheritance-the-742719411": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "what-dad-left-behind-in-black-pine-and-why-vanessa-lost-everythi-742862832": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-birthmark-on-her-left-wrist-and-why-my-three-year-marriage-e-742978011": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -2983,7 +3005,7 @@
           }
         }
       },
-      "what-dad-left-behind-in-black-pine-and-why-vanessa-lost-everythi-742862832": {
+      "the-certificate-on-the-wall-and-why-i-stripped-mason-of-everythi-743118698": {
         "facebook": {
           "human": 0,
           "bot": 0,
@@ -3006,7 +3028,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 102,
+      "humanUniqueVisitors": 104,
       "botUniqueVisitors": 1
     }
   }
