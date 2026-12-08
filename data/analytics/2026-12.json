@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T15:25:51.742Z",
+  "updatedAt": "2026-12-08T15:30:50.642Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2965,10 +2965,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -2987,10 +2987,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -3020,10 +3020,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 24,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 24
           }
         }
       },
@@ -3031,10 +3031,43 @@
         "facebook": {
           "human": 0,
           "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "enjoy-your-fortune-why-my-husband-s-multi-million-dollar-inherit-743528932": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 18
+          }
+        }
+      },
+      "the-cost-of-my-independence-why-i-stopped-paying-my-parents-bill-743645267": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 14
+          }
+        }
+      },
+      "the-card-he-thought-belonged-to-everyone-and-why-my-husband-lost-743782192": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 9,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 9
           }
         }
       }
