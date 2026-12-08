@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T16:40:49.876Z",
+  "updatedAt": "2026-12-08T16:45:52.142Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3248,6 +3248,17 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-stranger-in-my-basement-why-my-wife-asked-maggie-to-keep-a-s-747867882": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
@@ -3255,14 +3266,14 @@
           }
         }
       },
-      "the-stranger-in-my-basement-why-my-wife-asked-maggie-to-keep-a-s-747867882": {
+      "why-my-sister-in-law-demanded-our-late-son-s-college-fund-at-dav-748098283": {
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 6,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 6
+            "facebook.com": 14
           }
         }
       }
@@ -3278,7 +3289,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 122,
+      "humanUniqueVisitors": 123,
       "botUniqueVisitors": 1
     }
   }
