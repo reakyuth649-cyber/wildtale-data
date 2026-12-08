@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T00:58:52.076Z",
+  "updatedAt": "2026-12-08T01:08:52.374Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1969,13 +1969,13 @@
       },
       "i-found-a-hilton-key-card-in-my-husband-s-coat-and-followed-him-634924318": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 3,
-          "uniqueVisitors": 1,
+          "preview": 6,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 3,
-            "lm.facebook.com": 1
+            "facebook.com": 6,
+            "lm.facebook.com": 2
           }
         }
       },
@@ -2013,7 +2013,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 3,
+      "humanUniqueVisitors": 4,
       "botUniqueVisitors": 0
     }
   }
