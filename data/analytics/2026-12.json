@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T06:13:54.474Z",
+  "updatedAt": "2026-12-08T06:18:54.576Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1971,10 +1971,10 @@
         "facebook": {
           "human": 19,
           "bot": 0,
-          "preview": 29,
+          "preview": 30,
           "uniqueVisitors": 17,
           "referrers": {
-            "facebook.com": 43,
+            "facebook.com": 44,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2343,21 +2343,22 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
       "the-empty-birthday-chair-that-finally-ended-four-years-of-silent-703048708": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 20,
-          "uniqueVisitors": 1,
+          "preview": 21,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -2398,10 +2399,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -2520,10 +2521,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
           }
         }
       }
@@ -2539,7 +2540,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 60,
+      "humanUniqueVisitors": 61,
       "botUniqueVisitors": 1
     }
   }
