@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T13:50:52.942Z",
+  "updatedAt": "2026-12-08T13:55:52.042Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2848,6 +2848,17 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 22
+          }
+        }
+      },
+      "she-called-me-a-leech-over-100-until-i-brought-a-260-million-fol-737519469": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
