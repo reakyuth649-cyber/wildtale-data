@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T06:28:53.674Z",
+  "updatedAt": "2026-12-08T06:33:52.334Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1971,10 +1971,10 @@
         "facebook": {
           "human": 19,
           "bot": 0,
-          "preview": 31,
+          "preview": 32,
           "uniqueVisitors": 17,
           "referrers": {
-            "facebook.com": 45,
+            "facebook.com": 46,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2163,10 +2163,10 @@
         "facebook": {
           "human": 3,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 21,
+            "facebook.com": 22,
             "l.facebook.com": 2
           }
         }
@@ -2353,13 +2353,14 @@
       },
       "the-empty-birthday-chair-that-finally-ended-four-years-of-silent-703048708": {
         "facebook": {
-          "human": 3,
+          "human": 5,
           "bot": 0,
-          "preview": 23,
-          "uniqueVisitors": 3,
+          "preview": 24,
+          "uniqueVisitors": 5,
           "referrers": {
-            "facebook.com": 25,
-            "lm.facebook.com": 1
+            "facebook.com": 26,
+            "lm.facebook.com": 2,
+            "l.facebook.com": 1
           }
         }
       },
@@ -2552,7 +2553,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 65,
+      "humanUniqueVisitors": 67,
       "botUniqueVisitors": 1
     }
   }
