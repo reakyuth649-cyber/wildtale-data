@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T03:48:53.823Z",
+  "updatedAt": "2026-12-08T03:53:52.776Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1971,10 +1971,10 @@
         "facebook": {
           "human": 14,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 12,
           "referrers": {
-            "facebook.com": 28,
+            "facebook.com": 29,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2029,10 +2029,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 13,
+          "preview": 14,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 13,
+            "facebook.com": 14,
             "l.facebook.com": 2
           }
         }
@@ -2240,10 +2240,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 21
           }
         }
       },
@@ -2251,10 +2251,10 @@
         "facebook": {
           "human": 0,
           "bot": 1,
-          "preview": 13,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           },
           "botUniqueVisitors": 1
         }
@@ -2263,10 +2263,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-letters-in-the-margin-why-finding-sixteen-years-of-payments-701656720": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-memorial-on-the-invoice-why-my-son-s-wedding-bill-and-a-stol-701767840": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
@@ -2282,7 +2304,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 31,
+      "humanUniqueVisitors": 32,
       "botUniqueVisitors": 1
     }
   }
