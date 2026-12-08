@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T08:13:54.676Z",
+  "updatedAt": "2026-12-08T08:18:52.915Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2503,10 +2503,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23
           }
         }
       },
@@ -2699,12 +2699,13 @@
       },
       "the-price-of-silence-why-my-husband-s-cruel-grocery-store-betray-716981977": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 15,
-          "uniqueVisitors": 0,
+          "preview": 17,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -2716,6 +2717,17 @@
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 1
+          }
+        }
+      },
+      "the-key-under-the-siding-why-my-neighbor-s-7-am-knock-upended-my-717119284": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -2731,7 +2743,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 80,
+      "humanUniqueVisitors": 82,
       "botUniqueVisitors": 1
     }
   }
