@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T01:58:56.375Z",
+  "updatedAt": "2026-12-08T02:03:54.474Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1971,10 +1971,10 @@
         "facebook": {
           "human": 3,
           "bot": 0,
-          "preview": 9,
+          "preview": 10,
           "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 9,
+            "facebook.com": 10,
             "lm.facebook.com": 2,
             "l.facebook.com": 1
           }
@@ -2084,10 +2084,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 16
           }
         }
       },
@@ -2095,10 +2095,21 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 12,
+          "preview": 13,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-co-signer-s-gift-why-my-brother-s-engagement-dinner-ended-in-695118875": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -2114,7 +2125,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 10,
+      "humanUniqueVisitors": 11,
       "botUniqueVisitors": 0
     }
   }
