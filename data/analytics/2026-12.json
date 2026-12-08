@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T13:15:50.542Z",
+  "updatedAt": "2026-12-08T13:20:49.881Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2773,6 +2773,17 @@
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 16
+          }
+        }
+      },
+      "you-have-no-say-why-my-father-s-heavy-last-minute-furniture-stun-735283682": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
