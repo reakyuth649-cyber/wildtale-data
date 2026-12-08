@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T15:35:51.645Z",
+  "updatedAt": "2026-12-08T15:40:50.424Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3064,10 +3064,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14,
+            "facebook.com": 17,
             "l.facebook.com": 1
           }
         }
@@ -3076,10 +3076,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 13,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
@@ -3087,11 +3087,33 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 12,
+          "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 12,
+            "facebook.com": 14,
             "l.facebook.com": 1
+          }
+        }
+      },
+      "eleven-minutes-in-the-hallway-why-my-husband-s-christmas-exit-st-744191356": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-face-behind-the-widow-s-peak-why-my-99-mother-s-day-dna-kit-744319682": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
@@ -3107,7 +3129,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 107,
+      "humanUniqueVisitors": 108,
       "botUniqueVisitors": 1
     }
   }
