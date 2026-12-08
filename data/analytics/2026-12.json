@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T03:58:54.374Z",
+  "updatedAt": "2026-12-08T04:03:52.421Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -1971,10 +1971,10 @@
         "facebook": {
           "human": 14,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 12,
           "referrers": {
-            "facebook.com": 29,
+            "facebook.com": 30,
             "lm.facebook.com": 2,
             "l.facebook.com": 2,
             "m.facebook.com": 1
@@ -2196,10 +2196,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -2296,11 +2296,22 @@
         "facebook": {
           "human": 3,
           "bot": 0,
-          "preview": 13,
+          "preview": 19,
           "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 14,
+            "facebook.com": 20,
             "l.facebook.com": 2
+          }
+        }
+      },
+      "why-finding-my-kids-shivering-on-grandma-s-cold-floor-ended-year-702279862": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
