@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T13:05:56.442Z",
+  "updatedAt": "2026-12-08T13:10:53.742Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2762,6 +2762,17 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 29
+          }
+        }
+      },
+      "my-grandson-disappeared-for-years-then-he-returned-on-his-19th-b-734931249": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
