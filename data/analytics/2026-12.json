@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T06:53:52.176Z",
+  "updatedAt": "2026-12-08T06:58:53.974Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2163,10 +2163,10 @@
         "facebook": {
           "human": 3,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 22,
+            "facebook.com": 23,
             "l.facebook.com": 2
           }
         }
@@ -2321,10 +2321,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 24,
+          "preview": 25,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 26
+            "facebook.com": 27
           }
         }
       },
@@ -2512,10 +2512,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23
           }
         }
       },
@@ -2538,6 +2538,28 @@
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 15
+          }
+        }
+      },
+      "the-key-left-in-the-lock-why-finding-my-mother-in-law-trapped-in-712831720": {
+        "telegram": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "t.me": 1
+          }
+        }
+      },
+      "the-steps-we-built-why-returning-for-my-guitar-left-cheryl-pale-712910728": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 16
           }
         }
       }
