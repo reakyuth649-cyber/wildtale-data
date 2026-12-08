@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T03:43:56.676Z",
+  "updatedAt": "2026-12-08T03:48:53.823Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2229,10 +2229,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 19
           }
         }
       },
@@ -2240,10 +2240,33 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-key-left-in-the-attic-door-why-finding-my-mother-in-law-impr-701394230": {
+        "facebook": {
+          "human": 0,
+          "bot": 1,
+          "preview": 13,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          },
+          "botUniqueVisitors": 1
+        }
+      },
+      "what-never-needing-you-looked-like-why-paying-my-parents-foreclo-701512709": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -2259,8 +2282,8 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 30,
-      "botUniqueVisitors": 0
+      "humanUniqueVisitors": 31,
+      "botUniqueVisitors": 1
     }
   }
 }
