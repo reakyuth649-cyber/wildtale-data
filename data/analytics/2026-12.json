@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T04:48:54.274Z",
+  "updatedAt": "2026-12-08T04:53:52.874Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2275,10 +2275,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23
           }
         }
       },
@@ -2347,6 +2347,17 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 21
+          }
+        }
+      },
+      "the-london-house-why-finding-my-husband-in-the-airport-lounge-ex-703272838": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
