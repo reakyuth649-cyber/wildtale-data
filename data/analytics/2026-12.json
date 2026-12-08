@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T08:23:55.276Z",
+  "updatedAt": "2026-12-08T08:30:49.841Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2266,10 +2266,10 @@
           "bot": 1,
           "preview": 21,
           "uniqueVisitors": 0,
+          "botUniqueVisitors": 1,
           "referrers": {
             "facebook.com": 22
-          },
-          "botUniqueVisitors": 1
+          }
         }
       },
       "what-never-needing-you-looked-like-why-paying-my-parents-foreclo-701512709": {
@@ -2735,10 +2735,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       }
