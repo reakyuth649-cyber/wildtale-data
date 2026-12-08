@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T13:35:49.542Z",
+  "updatedAt": "2026-12-08T13:40:50.142Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2815,6 +2815,28 @@
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 19
+          }
+        }
+      },
+      "the-account-behind-000147-and-why-my-son-s-mother-s-day-ambush-f-736493931": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-uniform-she-tried-to-erase-and-why-my-mother-s-cruelty-cost-737041707": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 18
           }
         }
       }
