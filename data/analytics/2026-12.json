@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T02:03:54.474Z",
+  "updatedAt": "2026-12-08T02:08:51.888Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2106,6 +2106,28 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-worn-coffee-tin-in-mama-s-cellar-and-why-my-mother-s-sixty-e-658631154": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 2,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 3
+          }
+        }
+      },
+      "the-margin-of-1970-why-finding-my-childhood-best-friend-s-overdu-695234746": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
@@ -2125,7 +2147,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 11,
+      "humanUniqueVisitors": 13,
       "botUniqueVisitors": 0
     }
   }
