@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T15:30:50.642Z",
+  "updatedAt": "2026-12-08T15:35:51.645Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3009,10 +3009,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 15
           }
         }
       },
@@ -3042,10 +3042,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 24,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 24
           }
         }
       },
@@ -3053,21 +3053,45 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
       "the-card-he-thought-belonged-to-everyone-and-why-my-husband-lost-743782192": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 9,
-          "uniqueVisitors": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 9
+            "facebook.com": 14,
+            "l.facebook.com": 1
+          }
+        }
+      },
+      "my-boyfriend-s-solution-to-my-weight-gain-was-the-last-straw-for-743913702": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-tin-on-the-porch-why-my-granddaughter-s-birthday-visit-expos-744039673": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 12,
+            "l.facebook.com": 1
           }
         }
       }
@@ -3083,7 +3107,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 104,
+      "humanUniqueVisitors": 107,
       "botUniqueVisitors": 1
     }
   }
