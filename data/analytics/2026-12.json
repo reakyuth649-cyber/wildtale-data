@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T20:50:53.442Z",
+  "updatedAt": "2026-12-08T20:55:54.242Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2307,12 +2307,12 @@
       },
       "the-other-side-of-the-curtain-why-my-husband-s-first-class-fligh-702004657": {
         "facebook": {
-          "human": 6,
+          "human": 7,
           "bot": 0,
           "preview": 24,
-          "uniqueVisitors": 6,
+          "uniqueVisitors": 7,
           "referrers": {
-            "facebook.com": 26,
+            "facebook.com": 27,
             "l.facebook.com": 2,
             "lm.facebook.com": 2
           }
@@ -3339,7 +3339,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 146,
+      "humanUniqueVisitors": 147,
       "botUniqueVisitors": 1
     }
   }
