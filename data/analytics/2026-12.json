@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T14:00:52.442Z",
+  "updatedAt": "2026-12-08T14:05:52.841Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2758,10 +2758,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 30,
+          "preview": 31,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 31
+            "facebook.com": 32
           }
         }
       },
@@ -2866,10 +2866,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 22
+          }
+        }
+      },
+      "the-1954-ivory-gown-and-why-my-mother-s-small-box-humbled-the-ri-738255866": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
