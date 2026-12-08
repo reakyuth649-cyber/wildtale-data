@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T02:48:51.692Z",
+  "updatedAt": "2026-12-08T02:53:52.275Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2174,17 +2174,6 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
-          "uniqueVisitors": 0,
-          "referrers": {
-            "facebook.com": 14
-          }
-        }
-      },
-      "the-empty-plate-at-christmas-why-sixteen-years-of-stubborn-pride-697934982": {
-        "facebook": {
-          "human": 0,
-          "bot": 0,
           "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
@@ -2192,14 +2181,36 @@
           }
         }
       },
+      "the-empty-plate-at-christmas-why-sixteen-years-of-stubborn-pride-697934982": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 22,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 22
+          }
+        }
+      },
       "the-address-on-the-program-why-finding-my-estranged-daughter-s-3-698018101": {
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 13,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 21
+          }
+        }
+      },
+      "my-boyfriend-invited-his-entire-family-to-our-dinner-for-two-let-229460647": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
@@ -2215,7 +2226,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 21,
+      "humanUniqueVisitors": 22,
       "botUniqueVisitors": 0
     }
   }
