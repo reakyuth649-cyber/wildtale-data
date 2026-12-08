@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T14:20:51.441Z",
+  "updatedAt": "2026-12-08T14:25:52.142Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2892,6 +2892,17 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 16
+          }
+        }
+      },
+      "the-stolen-title-and-the-loan-in-my-name-that-ended-my-marriage-739814257": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
