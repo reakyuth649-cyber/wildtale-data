@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T17:00:52.442Z",
+  "updatedAt": "2026-12-08T17:05:55.342Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2847,10 +2847,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 24,
+          "preview": 25,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 26
+            "facebook.com": 27
           }
         }
       },
@@ -2946,12 +2946,13 @@
       },
       "the-twelve-chipped-jars-and-why-my-brother-lost-the-farm-when-he-741907250": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 1,
+          "preview": 23,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 24,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -3292,10 +3293,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 25,
+          "preview": 27,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 26
+            "facebook.com": 28
           }
         }
       },
@@ -3303,10 +3304,21 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-clause-he-didn-t-read-how-my-husband-s-greed-cost-him-everyt-749218037": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
@@ -3322,7 +3334,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 127,
+      "humanUniqueVisitors": 129,
       "botUniqueVisitors": 1
     }
   }
