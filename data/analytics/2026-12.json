@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T11:25:52.541Z",
+  "updatedAt": "2026-12-08T11:50:53.341Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2307,14 +2307,14 @@
       },
       "the-other-side-of-the-curtain-why-my-husband-s-first-class-fligh-702004657": {
         "facebook": {
-          "human": 4,
+          "human": 5,
           "bot": 0,
           "preview": 24,
-          "uniqueVisitors": 4,
+          "uniqueVisitors": 5,
           "referrers": {
             "facebook.com": 25,
             "l.facebook.com": 2,
-            "lm.facebook.com": 1
+            "lm.facebook.com": 2
           }
         }
       },
@@ -2331,13 +2331,14 @@
       },
       "the-line-between-us-why-a-mother-s-day-dna-result-exposed-my-fam-702572696": {
         "facebook": {
-          "human": 4,
+          "human": 5,
           "bot": 0,
           "preview": 24,
-          "uniqueVisitors": 4,
+          "uniqueVisitors": 5,
           "referrers": {
             "facebook.com": 25,
-            "l.facebook.com": 3
+            "l.facebook.com": 3,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -2765,7 +2766,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 88,
+      "humanUniqueVisitors": 90,
       "botUniqueVisitors": 1
     }
   }
