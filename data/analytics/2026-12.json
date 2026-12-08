@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T01:53:52.082Z",
+  "updatedAt": "2026-12-08T01:58:56.375Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2073,10 +2073,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
+          }
+        }
+      },
+      "the-price-of-dinner-why-my-son-s-uninviting-text-cost-him-one-hu-694665101": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-ledger-on-the-fifteenth-why-thirty-six-years-of-marriage-end-694960874": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
@@ -2092,7 +2114,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 9,
+      "humanUniqueVisitors": 10,
       "botUniqueVisitors": 0
     }
   }
