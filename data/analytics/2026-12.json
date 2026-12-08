@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T13:55:52.042Z",
+  "updatedAt": "2026-12-08T14:00:52.442Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2855,10 +2855,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-green-folder-on-the-counter-and-why-my-ex-mother-in-law-lost-737986493": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 16
           }
         }
       }
