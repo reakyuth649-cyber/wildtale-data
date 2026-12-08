@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T20:20:54.641Z",
+  "updatedAt": "2026-12-08T20:25:53.942Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2798,12 +2798,13 @@
       },
       "the-seat-he-paid-for-and-why-my-husband-s-airport-escape-cost-hi-736098769": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 28,
-          "uniqueVisitors": 2,
+          "preview": 30,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 30
+            "facebook.com": 32,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -3338,7 +3339,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 145,
+      "humanUniqueVisitors": 146,
       "botUniqueVisitors": 1
     }
   }
