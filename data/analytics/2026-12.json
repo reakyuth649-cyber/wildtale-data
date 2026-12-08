@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T17:55:51.142Z",
+  "updatedAt": "2026-12-08T18:00:52.542Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2798,12 +2798,12 @@
       },
       "the-seat-he-paid-for-and-why-my-husband-s-airport-escape-cost-hi-736098769": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 26,
-          "uniqueVisitors": 1,
+          "preview": 27,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 27
+            "facebook.com": 29
           }
         }
       },
@@ -3069,12 +3069,12 @@
       },
       "the-card-he-thought-belonged-to-everyone-and-why-my-husband-lost-743782192": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 19,
-          "uniqueVisitors": 1,
+          "preview": 20,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 19,
+            "facebook.com": 21,
             "l.facebook.com": 1
           }
         }
@@ -3162,10 +3162,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 25,
+          "preview": 26,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 26
+            "facebook.com": 27
           }
         }
       },
@@ -3195,10 +3195,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 17,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
@@ -3335,7 +3335,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 134,
+      "humanUniqueVisitors": 136,
       "botUniqueVisitors": 1
     }
   }
