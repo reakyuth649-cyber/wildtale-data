@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T19:35:54.742Z",
+  "updatedAt": "2026-12-08T19:40:52.742Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3316,12 +3316,13 @@
       },
       "the-clause-he-didn-t-read-how-my-husband-s-greed-cost-him-everyt-749218037": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 15,
-          "uniqueVisitors": 1,
+          "preview": 16,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17,
+            "lm.facebook.com": 1
           }
         }
       }
@@ -3337,7 +3338,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 142,
+      "humanUniqueVisitors": 143,
       "botUniqueVisitors": 1
     }
   }
