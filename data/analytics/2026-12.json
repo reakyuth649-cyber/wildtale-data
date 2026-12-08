@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T07:43:54.773Z",
+  "updatedAt": "2026-12-08T07:53:55.473Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2674,6 +2674,17 @@
             "facebook.com": 21
           }
         }
+      },
+      "what-happened-in-2004-how-my-father-in-law-s-arrogance-collapsed-716223575": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
       }
     }
   },
@@ -2687,7 +2698,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 78,
+      "humanUniqueVisitors": 79,
       "botUniqueVisitors": 1
     }
   }
