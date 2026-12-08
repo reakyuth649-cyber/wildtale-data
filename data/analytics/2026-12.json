@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T01:38:50.881Z",
+  "updatedAt": "2026-12-08T01:43:51.175Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2028,11 +2028,33 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 12,
+          "preview": 13,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 12,
+            "facebook.com": 13,
             "l.facebook.com": 2
+          }
+        }
+      },
+      "why-my-mother-shredded-my-uniform-and-why-her-113-500-wedding-li-660336373": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 2,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 2
+          }
+        }
+      },
+      "the-ground-beneath-the-cabin-why-my-sister-s-lockout-backfired-o-694082079": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -2048,7 +2070,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 7,
+      "humanUniqueVisitors": 8,
       "botUniqueVisitors": 0
     }
   }
