@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T15:00:52.242Z",
+  "updatedAt": "2026-12-08T15:05:50.916Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2800,10 +2800,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 23,
+          "preview": 24,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 24
           }
         }
       },
@@ -2888,10 +2888,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -2932,10 +2932,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 20
+          }
+        }
+      },
+      "the-twelve-chipped-jars-and-why-my-brother-lost-the-farm-when-he-741907250": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-brooch-in-the-nursery-and-why-my-son-in-law-lost-his-company-742241132": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
