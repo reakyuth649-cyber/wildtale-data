@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T12:30:53.242Z",
+  "updatedAt": "2026-12-08T12:50:52.542Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2083,13 +2083,13 @@
       },
       "the-price-of-dinner-why-my-son-s-uninviting-text-cost-him-one-hu-694665101": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
           "preview": 19,
-          "uniqueVisitors": 2,
+          "uniqueVisitors": 3,
           "referrers": {
             "facebook.com": 20,
-            "lm.facebook.com": 1
+            "lm.facebook.com": 2
           }
         }
       },
@@ -2753,6 +2753,17 @@
             "facebook.com": 24
           }
         }
+      },
+      "the-warmth-of-a-two-handed-meal-why-one-waiter-s-simple-act-save-733963288": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
       }
     }
   },
@@ -2766,7 +2777,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 90,
+      "humanUniqueVisitors": 92,
       "botUniqueVisitors": 1
     }
   }
