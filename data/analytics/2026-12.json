@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T06:18:54.576Z",
+  "updatedAt": "2026-12-08T06:23:52.874Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2318,12 +2318,12 @@
       },
       "why-finding-my-kids-shivering-on-grandma-s-cold-floor-ended-year-702279862": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 1,
+          "preview": 23,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 25
           }
         }
       },
@@ -2354,10 +2354,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 22,
+            "facebook.com": 23,
             "lm.facebook.com": 1
           }
         }
@@ -2408,12 +2408,12 @@
       },
       "__page__:/": {
         "direct": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
           "preview": 0,
-          "uniqueVisitors": 1,
+          "uniqueVisitors": 2,
           "referrers": {
-            "(direct)": 1
+            "(direct)": 2
           }
         }
       },
@@ -2527,6 +2527,17 @@
             "facebook.com": 17
           }
         }
+      },
+      "enjoy-your-fortune-why-my-husband-s-sudden-eight-hundred-million-710587850": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
       }
     }
   },
@@ -2540,7 +2551,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 61,
+      "humanUniqueVisitors": 63,
       "botUniqueVisitors": 1
     }
   }
