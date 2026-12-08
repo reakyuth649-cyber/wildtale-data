@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T16:00:49.713Z",
+  "updatedAt": "2026-12-08T16:05:51.042Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2769,10 +2769,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19
           }
         },
         "direct": {
@@ -2820,13 +2820,14 @@
       },
       "the-account-behind-000147-and-why-my-son-s-mother-s-day-ambush-f-736493931": {
         "facebook": {
-          "human": 4,
+          "human": 5,
           "bot": 0,
-          "preview": 27,
-          "uniqueVisitors": 4,
+          "preview": 28,
+          "uniqueVisitors": 5,
           "referrers": {
-            "facebook.com": 28,
-            "lm.facebook.com": 3
+            "facebook.com": 29,
+            "lm.facebook.com": 3,
+            "l.facebook.com": 1
           }
         }
       },
@@ -2856,10 +2857,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -3134,10 +3135,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23
           }
         }
       },
@@ -3145,10 +3146,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -3200,10 +3201,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 19
           }
         }
       }
@@ -3219,7 +3220,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 114,
+      "humanUniqueVisitors": 115,
       "botUniqueVisitors": 1
     }
   }
