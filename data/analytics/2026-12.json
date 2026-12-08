@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-08T05:58:53.976Z",
+  "updatedAt": "2026-12-08T06:03:52.475Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -2184,13 +2184,13 @@
       },
       "the-empty-plate-at-christmas-why-sixteen-years-of-stubborn-pride-697934982": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 26,
-          "uniqueVisitors": 2,
+          "preview": 28,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 27,
-            "lm.facebook.com": 1
+            "facebook.com": 29,
+            "lm.facebook.com": 2
           }
         }
       },
@@ -2220,10 +2220,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
@@ -2308,10 +2308,10 @@
         "facebook": {
           "human": 3,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 21,
+            "facebook.com": 22,
             "l.facebook.com": 2
           }
         }
@@ -2420,10 +2420,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -2440,12 +2440,57 @@
       },
       "the-debt-on-the-desk-why-reading-my-estranged-son-s-judicial-app-709437478": {
         "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15,
+            "m.facebook.com": 1
+          }
+        }
+      },
+      "the-promise-at-the-foot-of-the-bed-why-my-wedding-night-ended-in-709545742": {
+        "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-red-envelope-from-my-old-command-and-why-my-husband-s-stolen-662741514": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-rights-to-the-room-why-my-daughter-s-wedding-day-photo-contr-709667679": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "why-my-father-s-backyard-engagement-announcement-and-my-six-year-662999775": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
@@ -2461,7 +2506,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-08": {
-      "humanUniqueVisitors": 55,
+      "humanUniqueVisitors": 58,
       "botUniqueVisitors": 1
     }
   }
