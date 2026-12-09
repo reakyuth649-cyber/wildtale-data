@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T20:30:59.542Z",
+  "updatedAt": "2026-12-09T22:05:59.642Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3518,12 +3518,12 @@
       },
       "__page__:/": {
         "direct": {
-          "human": 3,
+          "human": 4,
           "bot": 0,
           "preview": 0,
-          "uniqueVisitors": 3,
+          "uniqueVisitors": 4,
           "referrers": {
-            "(direct)": 3
+            "(direct)": 4
           }
         }
       },
@@ -3705,12 +3705,12 @@
       },
       "she-couldn-t-read-or-write-and-she-failed-the-citizenship-test-t-3590796": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 21,
-          "uniqueVisitors": 1,
+          "preview": 22,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 24
           }
         }
       },
@@ -4037,10 +4037,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 18,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 20
           }
         }
       }
@@ -4060,7 +4060,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 95,
+      "humanUniqueVisitors": 97,
       "botUniqueVisitors": 0
     }
   }
