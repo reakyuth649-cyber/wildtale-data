@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T16:25:59.941Z",
+  "updatedAt": "2026-12-09T16:30:58.242Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3914,10 +3914,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 16
           }
         }
       },
@@ -3925,10 +3925,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
+          }
+        }
+      },
+      "the-judge-looked-at-the-disputed-property-boundary-then-at-the-t-33407114": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-judge-looked-at-the-impounded-bicycle-then-at-the-night-shif-33676598": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
@@ -3948,7 +3970,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 84,
+      "humanUniqueVisitors": 85,
       "botUniqueVisitors": 0
     }
   }
