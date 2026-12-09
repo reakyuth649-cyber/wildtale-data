@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T05:10:58.142Z",
+  "updatedAt": "2026-12-09T05:15:56.042Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3465,13 +3465,13 @@
       },
       "the-cost-of-my-independence-why-i-stopped-paying-my-parents-bill-743645267": {
         "facebook": {
-          "human": 7,
+          "human": 8,
           "bot": 0,
-          "preview": 12,
-          "uniqueVisitors": 7,
+          "preview": 16,
+          "uniqueVisitors": 8,
           "referrers": {
-            "facebook.com": 18,
-            "lm.facebook.com": 1
+            "facebook.com": 22,
+            "lm.facebook.com": 2
           }
         }
       },
@@ -3610,7 +3610,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 23,
+      "humanUniqueVisitors": 24,
       "botUniqueVisitors": 0
     }
   }
