@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T06:55:59.242Z",
+  "updatedAt": "2026-12-09T07:55:52.845Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3614,6 +3614,39 @@
             "facebook.com": 21
           }
         }
+      },
+      "they-took-our-baby-because-of-blue-marks-on-her-skin-until-a-doc-2653892": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "my-best-warehouse-worker-kept-getting-lost-until-i-saw-him-hold-2775470": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "my-brother-and-i-hadn-t-spoken-in-11-years-until-dad-s-will-said-2860987": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
+          }
+        }
       }
     }
   },
@@ -3631,7 +3664,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 27,
+      "humanUniqueVisitors": 28,
       "botUniqueVisitors": 0
     }
   }
