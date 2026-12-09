@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T04:55:53.742Z",
+  "updatedAt": "2026-12-09T05:00:53.979Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3346,10 +3346,10 @@
         "facebook": {
           "human": 3,
           "bot": 0,
-          "preview": 9,
+          "preview": 11,
           "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 14
           }
         }
       },
@@ -3573,12 +3573,12 @@
       },
       "i-gave-my-brother-a-kidney-then-his-wife-turned-me-away-at-our-m-787576905": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
           "preview": 24,
-          "uniqueVisitors": 1,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 26
           }
         }
       },
@@ -3609,7 +3609,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 20,
+      "humanUniqueVisitors": 21,
       "botUniqueVisitors": 0
     }
   }
