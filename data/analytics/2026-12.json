@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T01:05:53.642Z",
+  "updatedAt": "2026-12-09T01:15:53.952Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3410,6 +3410,17 @@
         }
       },
       "twelve-seconds-by-the-chrome-counter-and-why-the-sheriff-lost-hi-742422906": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-stitching-inside-the-suitcase-and-why-my-mother-lied-about-g-740914489": {
         "facebook": {
           "human": 0,
           "bot": 0,
