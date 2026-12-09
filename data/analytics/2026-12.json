@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T06:20:55.742Z",
+  "updatedAt": "2026-12-09T06:25:56.342Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3436,10 +3436,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 1,
+          "preview": 2,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 1
+            "facebook.com": 2
           }
         }
       },
@@ -3601,6 +3601,17 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 20
+          }
+        }
+      },
+      "the-surgeon-ordered-me-to-discharge-the-homeless-man-from-the-er-787838372": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
