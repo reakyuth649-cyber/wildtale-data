@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T01:15:53.952Z",
+  "updatedAt": "2026-12-09T01:25:55.642Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3402,10 +3402,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 1,
+          "preview": 2,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 1
+            "facebook.com": 2
           }
         }
       },
@@ -3421,6 +3421,17 @@
         }
       },
       "the-stitching-inside-the-suitcase-and-why-my-mother-lied-about-g-740914489": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-scent-of-a-secret-why-my-husband-s-internet-purchase-almost-748567800": {
         "facebook": {
           "human": 0,
           "bot": 0,
