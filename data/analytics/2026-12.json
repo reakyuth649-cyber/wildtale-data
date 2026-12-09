@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T00:35:54.042Z",
+  "updatedAt": "2026-12-09T00:45:56.342Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3368,10 +3368,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 2,
+          "preview": 3,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 2
+            "facebook.com": 3
           }
         }
       },
@@ -3388,6 +3388,17 @@
         }
       },
       "my-husband-moved-his-mother-and-pregnant-sister-into-our-home-wi-550896564": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-courthouse-photo-in-my-christmas-card-and-my-husband-s-secre-738607304": {
         "facebook": {
           "human": 0,
           "bot": 0,
