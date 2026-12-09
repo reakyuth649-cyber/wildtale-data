@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T09:30:52.645Z",
+  "updatedAt": "2026-12-09T09:35:59.042Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3712,6 +3712,15 @@
           "referrers": {
             "facebook.com": 16
           }
+        },
+        "telegram": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "t.me": 1
+          }
         }
       },
       "she-had-no-family-and-a-stranger-sat-with-her-until-the-end-then-3952661": {
@@ -3722,6 +3731,15 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 17
+          }
+        },
+        "telegram": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "t.me": 1
           }
         }
       },
@@ -3744,6 +3762,15 @@
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 20
+          }
+        },
+        "telegram": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "t.me": 1
           }
         }
       },
