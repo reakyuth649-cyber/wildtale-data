@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T03:40:56.242Z",
+  "updatedAt": "2026-12-09T03:45:55.341Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3464,12 +3464,12 @@
       },
       "the-cost-of-my-independence-why-i-stopped-paying-my-parents-bill-743645267": {
         "facebook": {
-          "human": 3,
+          "human": 4,
           "bot": 0,
-          "preview": 6,
-          "uniqueVisitors": 3,
+          "preview": 7,
+          "uniqueVisitors": 4,
           "referrers": {
-            "facebook.com": 9
+            "facebook.com": 11
           }
         }
       },
@@ -3541,10 +3541,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 13,
+          "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 15
           }
         }
       },
@@ -3563,10 +3563,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 20
+          }
+        }
+      },
+      "i-gave-my-brother-a-kidney-then-his-wife-turned-me-away-at-our-m-787576905": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-father-never-came-to-a-single-one-of-my-concerts-until-i-open-787709978": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -3586,7 +3608,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 13,
+      "humanUniqueVisitors": 15,
       "botUniqueVisitors": 0
     }
   }
