@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T03:45:55.341Z",
+  "updatedAt": "2026-12-09T03:50:54.342Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3550,12 +3550,12 @@
       },
       "the-account-behind-000147-and-why-my-son-s-mother-s-day-ambush-f-736493931": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 1,
+          "preview": 2,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 2
+            "facebook.com": 4
           }
         }
       },
@@ -3574,10 +3574,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -3585,10 +3585,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 20
           }
         }
       }
