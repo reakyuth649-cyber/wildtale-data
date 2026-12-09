@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T09:25:56.741Z",
+  "updatedAt": "2026-12-09T09:30:52.645Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3764,6 +3764,15 @@
           "uniqueVisitors": 2,
           "referrers": {
             "(direct)": 2
+          }
+        },
+        "telegram": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "t.me": 1
           }
         }
       }
