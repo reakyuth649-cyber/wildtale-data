@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T00:45:56.342Z",
+  "updatedAt": "2026-12-09T01:05:53.642Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3346,10 +3346,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 1,
+          "preview": 2,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 1
+            "facebook.com": 2
           }
         }
       },
@@ -3399,6 +3399,17 @@
         }
       },
       "the-courthouse-photo-in-my-christmas-card-and-my-husband-s-secre-738607304": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "twelve-seconds-by-the-chrome-counter-and-why-the-sheriff-lost-hi-742422906": {
         "facebook": {
           "human": 0,
           "bot": 0,
