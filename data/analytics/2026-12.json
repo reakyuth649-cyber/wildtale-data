@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T15:15:59.641Z",
+  "updatedAt": "2026-12-09T15:20:56.741Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3836,12 +3836,13 @@
       },
       "the-boy-who-carried-everyone-across-the-river-for-free-21216959": {
         "facebook": {
-          "human": 0,
+          "human": 3,
           "bot": 0,
-          "preview": 19,
-          "uniqueVisitors": 0,
+          "preview": 20,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 21,
+            "lm.facebook.com": 2
           }
         }
       }
@@ -3861,7 +3862,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 76,
+      "humanUniqueVisitors": 79,
       "botUniqueVisitors": 0
     }
   }
