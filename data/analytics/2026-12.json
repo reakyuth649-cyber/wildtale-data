@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T05:50:55.842Z",
+  "updatedAt": "2026-12-09T06:05:55.942Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3344,13 +3344,13 @@
     "2026-12-09": {
       "the-birthmark-on-her-left-wrist-and-why-my-three-year-marriage-e-742978011": {
         "facebook": {
-          "human": 4,
+          "human": 5,
           "bot": 0,
-          "preview": 13,
-          "uniqueVisitors": 4,
+          "preview": 15,
+          "uniqueVisitors": 5,
           "referrers": {
-            "facebook.com": 16,
-            "lm.facebook.com": 1
+            "facebook.com": 18,
+            "lm.facebook.com": 2
           }
         }
       },
@@ -3486,12 +3486,13 @@
           }
         },
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 21,
-          "uniqueVisitors": 1,
+          "preview": 22,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -3610,7 +3611,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 24,
+      "humanUniqueVisitors": 26,
       "botUniqueVisitors": 0
     }
   }
