@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T16:00:55.941Z",
+  "updatedAt": "2026-12-09T16:11:00.142Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3845,6 +3845,37 @@
             "lm.facebook.com": 2
           }
         }
+      },
+      "my-first-case-as-a-lawyer-was-a-45-parking-ticket-until-i-discov-32330130": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
+          }
+        }
+      },
+      "the-marathon-was-closing-in-ten-minutes-and-one-last-runner-was-32467398": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        },
+        "direct": {
+          "human": 2,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 2,
+          "referrers": {
+            "(direct)": 2
+          }
+        }
       }
     }
   },
@@ -3862,7 +3893,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 79,
+      "humanUniqueVisitors": 82,
       "botUniqueVisitors": 0
     }
   }
