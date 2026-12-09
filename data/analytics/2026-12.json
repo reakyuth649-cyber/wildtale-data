@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T08:10:58.641Z",
+  "updatedAt": "2026-12-09T08:15:55.341Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3465,12 +3465,12 @@
       },
       "the-cost-of-my-independence-why-i-stopped-paying-my-parents-bill-743645267": {
         "facebook": {
-          "human": 8,
+          "human": 9,
           "bot": 0,
-          "preview": 19,
-          "uniqueVisitors": 8,
+          "preview": 20,
+          "uniqueVisitors": 9,
           "referrers": {
-            "facebook.com": 25,
+            "facebook.com": 27,
             "lm.facebook.com": 2
           }
         }
@@ -3685,10 +3685,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 20
           }
         }
       },
@@ -3696,10 +3696,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -3707,10 +3707,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 16
+          }
+        }
+      },
+      "she-had-no-family-and-a-stranger-sat-with-her-until-the-end-then-3952661": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-stranger-in-my-basement-why-my-wife-asked-maggie-to-keep-a-s-747867882": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
@@ -3730,7 +3752,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 32,
+      "humanUniqueVisitors": 34,
       "botUniqueVisitors": 0
     }
   }
