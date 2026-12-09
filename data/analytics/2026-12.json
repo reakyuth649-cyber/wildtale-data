@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T00:15:54.842Z",
+  "updatedAt": "2026-12-09T00:30:52.941Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3352,6 +3352,28 @@
             "facebook.com": 1
           }
         }
+      },
+      "i-found-a-hilton-key-card-in-my-husband-s-coat-and-followed-him-634924318": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-porch-on-maple-street-how-my-husband-s-simple-habit-saved-my-748328767": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
       }
     }
   },
@@ -3369,7 +3391,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 0,
+      "humanUniqueVisitors": 1,
       "botUniqueVisitors": 0
     }
   }
