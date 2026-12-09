@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T08:05:55.041Z",
+  "updatedAt": "2026-12-09T08:10:58.641Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3674,10 +3674,43 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "a-man-returned-a-library-book-41-years-overdue-and-when-i-opened-3510070": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
             "facebook.com": 15
+          }
+        }
+      },
+      "she-couldn-t-read-or-write-and-she-failed-the-citizenship-test-t-3590796": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "every-year-a-stern-old-man-stood-at-our-toy-store-counter-for-ex-3655986": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
@@ -3697,7 +3730,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 31,
+      "humanUniqueVisitors": 32,
       "botUniqueVisitors": 0
     }
   }
