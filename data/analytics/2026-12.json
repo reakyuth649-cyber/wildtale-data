@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T03:30:51.140Z",
+  "updatedAt": "2026-12-09T03:35:55.542Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3486,10 +3486,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -3514,6 +3514,28 @@
             "(direct)": 1
           }
         }
+      },
+      "my-grandfather-gave-away-suits-to-job-seekers-for-forty-years-un-787056894": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 19
+          }
+        }
+      },
+      "i-was-the-only-juror-who-said-not-guilty-until-i-read-the-one-pa-787161416": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 19
+          }
+        }
       }
     }
   },
@@ -3531,7 +3553,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 9,
+      "humanUniqueVisitors": 11,
       "botUniqueVisitors": 0
     }
   }
