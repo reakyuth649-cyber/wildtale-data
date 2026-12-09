@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T16:15:55.541Z",
+  "updatedAt": "2026-12-09T16:20:57.442Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3881,10 +3881,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-bakery-closed-at-8-p-m-and-an-old-man-was-still-holding-a-ha-32895054": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 14
+          }
+        }
+      },
+      "the-judge-looked-at-the-unpaid-parking-fine-then-at-the-elderly-33026702": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -3904,7 +3926,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 82,
+      "humanUniqueVisitors": 83,
       "botUniqueVisitors": 0
     }
   }
