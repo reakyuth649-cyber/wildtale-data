@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T08:15:55.341Z",
+  "updatedAt": "2026-12-09T08:20:55.541Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3346,10 +3346,10 @@
         "facebook": {
           "human": 6,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 6,
           "referrers": {
-            "facebook.com": 26,
+            "facebook.com": 27,
             "lm.facebook.com": 2
           }
         }
@@ -3718,10 +3718,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 16
           }
         }
       },
@@ -3733,6 +3733,28 @@
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 1
+          }
+        }
+      },
+      "i-was-plowing-snow-at-2-a-m-when-i-saw-a-tiny-light-blinking-in-4175545": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "i-was-the-only-juror-who-wouldn-t-vote-guilty-and-everyone-was-a-4308077": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
