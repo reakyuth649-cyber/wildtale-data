@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T17:05:57.516Z",
+  "updatedAt": "2026-12-09T17:10:57.442Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4013,10 +4013,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 13,
+          "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-judge-looked-at-the-unpaid-community-pool-pass-fine-then-at-35920711": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-judge-looked-at-the-disputed-repair-bill-on-a-delivery-van-t-36082585": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -4036,7 +4058,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 88,
+      "humanUniqueVisitors": 89,
       "botUniqueVisitors": 0
     }
   }
