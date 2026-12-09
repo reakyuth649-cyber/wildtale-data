@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T17:10:57.442Z",
+  "updatedAt": "2026-12-09T17:15:59.141Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3967,12 +3967,12 @@
       },
       "the-judge-looked-at-the-overdue-city-garden-permit-then-at-the-e-34066311": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 14,
-          "uniqueVisitors": 1,
+          "preview": 15,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
           }
         }
       },
@@ -4024,10 +4024,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 22
           }
         }
       },
@@ -4035,10 +4035,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
           }
         }
       }
@@ -4058,7 +4058,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 89,
+      "humanUniqueVisitors": 90,
       "botUniqueVisitors": 0
     }
   }
