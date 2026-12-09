@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T16:20:57.442Z",
+  "updatedAt": "2026-12-09T16:25:59.941Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3892,14 +3892,36 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 22
           }
         }
       },
       "the-judge-looked-at-the-unpaid-parking-fine-then-at-the-elderly-33026702": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-bailiff-handed-the-judge-a-scratched-wooden-flute-and-the-te-33185939": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-judge-looked-at-the-missing-tool-chest-then-at-the-mechanic-33307766": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -3926,7 +3948,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 83,
+      "humanUniqueVisitors": 84,
       "botUniqueVisitors": 0
     }
   }
