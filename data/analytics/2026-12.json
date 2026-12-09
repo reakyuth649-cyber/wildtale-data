@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T19:25:56.762Z",
+  "updatedAt": "2026-12-09T19:30:57.907Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3344,12 +3344,12 @@
     "2026-12-09": {
       "the-birthmark-on-her-left-wrist-and-why-my-three-year-marriage-e-742978011": {
         "facebook": {
-          "human": 42,
+          "human": 43,
           "bot": 0,
           "preview": 24,
-          "uniqueVisitors": 41,
+          "uniqueVisitors": 42,
           "referrers": {
-            "facebook.com": 46,
+            "facebook.com": 47,
             "lm.facebook.com": 19,
             "m.facebook.com": 1
           }
@@ -3970,10 +3970,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19
           }
         }
       },
@@ -3981,10 +3981,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -3992,10 +3992,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 25,
+          "preview": 26,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 26
           }
         }
       },
@@ -4025,10 +4025,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 24
           }
         }
       },
@@ -4059,7 +4059,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 92,
+      "humanUniqueVisitors": 93,
       "botUniqueVisitors": 0
     }
   }
