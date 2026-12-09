@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T03:35:55.542Z",
+  "updatedAt": "2026-12-09T03:40:56.242Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3519,10 +3519,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 18,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 21
           }
         }
       },
@@ -3530,10 +3530,43 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 18,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-rich-man-sued-me-for-his-car-crash-until-his-own-wife-played-787302007": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-account-behind-000147-and-why-my-son-s-mother-s-day-ambush-f-736493931": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 2
+          }
+        }
+      },
+      "please-stop-texting-me-about-your-wedding-cake-i-am-not-a-baker-787465812": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 18
           }
         }
       }
@@ -3553,7 +3586,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 11,
+      "humanUniqueVisitors": 13,
       "botUniqueVisitors": 0
     }
   }
