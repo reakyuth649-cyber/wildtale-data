@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T18:25:59.342Z",
+  "updatedAt": "2026-12-09T18:30:59.942Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3848,12 +3848,13 @@
       },
       "my-first-case-as-a-lawyer-was-a-45-parking-ticket-until-i-discov-32330130": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
           "preview": 22,
-          "uniqueVisitors": 0,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 22,
+            "l.facebook.com": 1
           }
         }
       },
@@ -4058,7 +4059,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 90,
+      "humanUniqueVisitors": 91,
       "botUniqueVisitors": 0
     }
   }
