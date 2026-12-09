@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T04:30:55.142Z",
+  "updatedAt": "2026-12-09T04:35:54.842Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3344,12 +3344,12 @@
     "2026-12-09": {
       "the-birthmark-on-her-left-wrist-and-why-my-three-year-marriage-e-742978011": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 6,
-          "uniqueVisitors": 1,
+          "preview": 7,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 7
+            "facebook.com": 9
           }
         }
       },
@@ -3464,12 +3464,12 @@
       },
       "the-cost-of-my-independence-why-i-stopped-paying-my-parents-bill-743645267": {
         "facebook": {
-          "human": 5,
+          "human": 6,
           "bot": 0,
           "preview": 10,
-          "uniqueVisitors": 5,
+          "uniqueVisitors": 6,
           "referrers": {
-            "facebook.com": 14,
+            "facebook.com": 15,
             "lm.facebook.com": 1
           }
         }
@@ -3609,7 +3609,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 17,
+      "humanUniqueVisitors": 19,
       "botUniqueVisitors": 0
     }
   }
