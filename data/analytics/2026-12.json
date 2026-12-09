@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T00:30:52.941Z",
+  "updatedAt": "2026-12-09T00:35:54.042Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3368,6 +3368,29 @@
         "facebook": {
           "human": 0,
           "bot": 0,
+          "preview": 2,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 2
+          }
+        }
+      },
+      "the-seat-he-paid-for-and-why-my-husband-s-airport-escape-cost-hi-736098769": {
+        "facebook": {
+          "human": 2,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 1,
+            "lm.facebook.com": 2
+          }
+        }
+      },
+      "my-husband-moved-his-mother-and-pregnant-sister-into-our-home-wi-550896564": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
           "preview": 1,
           "uniqueVisitors": 0,
           "referrers": {
@@ -3391,7 +3414,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 1,
+      "humanUniqueVisitors": 2,
       "botUniqueVisitors": 0
     }
   }
