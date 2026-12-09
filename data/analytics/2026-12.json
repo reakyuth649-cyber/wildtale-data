@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T07:55:52.845Z",
+  "updatedAt": "2026-12-09T08:00:55.342Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -3619,10 +3619,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 16
           }
         }
       },
@@ -3630,21 +3630,43 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 22
           }
         }
       },
       "my-brother-and-i-hadn-t-spoken-in-11-years-until-dad-s-will-said-2860987": {
         "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-judge-asked-a-young-thief-one-question-before-sentencing-who-2947794": {
+        "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 15
+          }
+        }
+      },
+      "we-lost-24-games-in-a-row-and-i-never-let-one-boy-bat-in-the-las-3010663": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 17
           }
         }
       }
@@ -3664,7 +3686,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-09": {
-      "humanUniqueVisitors": 28,
+      "humanUniqueVisitors": 30,
       "botUniqueVisitors": 0
     }
   }
