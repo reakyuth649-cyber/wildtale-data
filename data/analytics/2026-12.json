@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T14:25:57.278Z",
+  "updatedAt": "2026-12-10T14:30:59.742Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4786,10 +4786,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 15
           }
         }
       },
@@ -4797,10 +4797,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 11,
+          "preview": 13,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 11
+            "facebook.com": 13
+          }
+        }
+      },
+      "the-village-suspension-footbridge-s-timber-deck-planks-loosened-112769163": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
