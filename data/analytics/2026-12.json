@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T15:31:04.441Z",
+  "updatedAt": "2026-12-10T15:36:01.742Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5026,14 +5026,25 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 13,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
       "the-village-palm-sugar-boiling-hearth-s-clay-flue-arch-cracked-b-116384056": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 20
+          }
+        }
+      },
+      "the-village-coffee-roaster-s-cooling-tray-stirrer-arm-snapped-be-116622177": {
         "facebook": {
           "human": 0,
           "bot": 0,
