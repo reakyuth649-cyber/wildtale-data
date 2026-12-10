@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T15:16:02.541Z",
+  "updatedAt": "2026-12-10T15:21:00.657Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4973,10 +4973,30 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-village-lotus-stem-fiber-extractor-s-bamboo-roller-pin-snapp-115712002": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
             "facebook.com": 15
+          }
+        },
+        "direct": {
+          "human": 2,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 2,
+          "referrers": {
+            "(direct)": 2
           }
         }
       }
@@ -5000,7 +5020,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 42,
+      "humanUniqueVisitors": 45,
       "botUniqueVisitors": 1
     }
   }
