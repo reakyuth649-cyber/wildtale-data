@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-09T22:40:58.742Z",
+  "updatedAt": "2026-12-10T01:06:01.242Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4044,6 +4044,19 @@
           }
         }
       }
+    },
+    "2026-12-10": {
+      "the-judge-looked-at-the-disputed-repair-bill-on-a-delivery-van-t-36082585": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      }
     }
   },
   "dayTotals": {
@@ -4061,6 +4074,10 @@
     },
     "2026-12-09": {
       "humanUniqueVisitors": 97,
+      "botUniqueVisitors": 0
+    },
+    "2026-12-10": {
+      "humanUniqueVisitors": 0,
       "botUniqueVisitors": 0
     }
   }
