@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T15:26:04.542Z",
+  "updatedAt": "2026-12-10T15:31:04.441Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5004,10 +5004,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -5015,21 +5015,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 17,
+          "preview": 23,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 23
           }
         }
       },
       "the-village-coffee-roaster-s-cooling-tray-stirrer-arm-broke-befo-116260135": {
         "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-village-palm-sugar-boiling-hearth-s-clay-flue-arch-cracked-b-116384056": {
+        "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 14
           }
         }
       }
@@ -5053,7 +5064,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 45,
+      "humanUniqueVisitors": 46,
       "botUniqueVisitors": 1
     }
   }
