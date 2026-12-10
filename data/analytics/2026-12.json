@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T06:05:58.541Z",
+  "updatedAt": "2026-12-10T06:11:00.142Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4314,10 +4314,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -4325,10 +4325,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 20
           }
         }
       },
@@ -4336,10 +4336,43 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 17
+          }
+        }
+      },
+      "the-village-water-well-pump-seized-during-the-dry-season-festiva-82706776": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-hilltop-observatory-s-dome-shutter-jammed-before-a-rare-ecli-82834693": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 15,
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 16
+          }
+        }
+      },
+      "the-community-pottery-kiln-cracked-before-the-charity-bowl-sale-82965124": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
@@ -4363,7 +4396,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 16,
+      "humanUniqueVisitors": 19,
       "botUniqueVisitors": 0
     }
   }
