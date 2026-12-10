@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T03:00:58.042Z",
+  "updatedAt": "2026-12-10T03:05:57.842Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4250,6 +4250,17 @@
           "bot": 0,
           "preview": 15,
           "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-night-market-lanterns-flickered-out-during-the-monsoon-and-w-71584899": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 16
           }
