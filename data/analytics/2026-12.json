@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T17:14:31.459Z",
+  "updatedAt": "2026-12-10T17:19:37.358Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5218,10 +5218,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
+          }
+        }
+      },
+      "the-night-train-parcel-cart-s-wooden-axle-pin-snapped-before-the-122857905": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-night-train-parcel-cart-s-wooden-axle-pin-split-before-the-d-122994081": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -5245,7 +5267,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 54,
+      "humanUniqueVisitors": 56,
       "botUniqueVisitors": 1
     }
   }
