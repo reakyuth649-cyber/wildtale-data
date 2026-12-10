@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T06:11:00.142Z",
+  "updatedAt": "2026-12-10T06:15:56.672Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4347,10 +4347,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
           }
         }
       },
@@ -4358,10 +4358,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 22
           }
         }
       },
@@ -4369,10 +4369,43 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 12,
+          "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-village-weaving-loom-snapped-its-warp-threads-before-the-bri-83074761": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-salt-field-sluice-gate-rusted-shut-before-a-spring-tide-and-83198169": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-village-suspension-bridge-dropped-a-timber-plank-before-the-83332744": {
+        "direct": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "(direct)": 1
           }
         }
       }
@@ -4396,7 +4429,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 19,
+      "humanUniqueVisitors": 21,
       "botUniqueVisitors": 0
     }
   }
