@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T06:40:55.866Z",
+  "updatedAt": "2026-12-10T06:45:59.442Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4522,10 +4522,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 24,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 24
           }
         }
       },
@@ -4544,8 +4544,30 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 17,
           "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 17
+          }
+        }
+      },
+      "the-night-train-s-switch-point-lock-froze-before-the-dawn-vegeta-84813432": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-village-pottery-kiln-s-draft-damper-cracked-before-the-dawn-84972270": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 15
           }
@@ -4571,7 +4593,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 24,
+      "humanUniqueVisitors": 25,
       "botUniqueVisitors": 0
     }
   }
