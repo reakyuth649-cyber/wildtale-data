@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T14:51:01.442Z",
+  "updatedAt": "2026-12-10T14:56:00.673Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4885,14 +4885,36 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 17,
+          "preview": 23,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 24
           }
         }
       },
       "the-village-cashew-nut-roaster-s-drum-latch-snapped-before-the-c-114158897": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-village-river-ferry-s-wooden-rudder-tiller-split-before-the-114278809": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-village-rainwater-mill-s-wooden-grain-hopper-slide-jammed-be-114390629": {
         "facebook": {
           "human": 0,
           "bot": 0,
