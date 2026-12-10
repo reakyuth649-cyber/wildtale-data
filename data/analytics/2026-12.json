@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T05:56:01.142Z",
+  "updatedAt": "2026-12-10T06:00:59.342Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4270,6 +4270,17 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 21,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 22
+          }
+        }
+      },
+      "the-village-bookmobile-got-stuck-in-mud-before-the-school-bell-a-82085403": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 15,
           "uniqueVisitors": 1,
           "referrers": {
@@ -4277,14 +4288,36 @@
           }
         }
       },
-      "the-village-bookmobile-got-stuck-in-mud-before-the-school-bell-a-82085403": {
+      "the-community-clinic-generator-failed-during-a-midnight-heatwave-82186369": {
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 18
+          }
+        }
+      },
+      "the-floating-school-boat-took-on-water-before-morning-class-and-82279941": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-hilltop-radio-tower-lost-signal-before-a-flash-flood-warning-82399912": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
@@ -4308,7 +4341,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 12,
+      "humanUniqueVisitors": 14,
       "botUniqueVisitors": 0
     }
   }
