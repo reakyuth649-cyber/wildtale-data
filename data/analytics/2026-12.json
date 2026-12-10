@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T07:00:57.903Z",
+  "updatedAt": "2026-12-10T07:06:01.142Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4072,10 +4072,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 4,
+          "preview": 5,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 4
+            "facebook.com": 5
           }
         }
       },
@@ -4588,10 +4588,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         },
         "telegram": {
@@ -4601,6 +4601,17 @@
           "uniqueVisitors": 0,
           "referrers": {
             "t.me": 1
+          }
+        }
+      },
+      "the-night-train-s-signal-wire-turnbuckle-seized-before-the-dawn-86078233": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -4624,7 +4635,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 27,
+      "humanUniqueVisitors": 28,
       "botUniqueVisitors": 0
     }
   }
