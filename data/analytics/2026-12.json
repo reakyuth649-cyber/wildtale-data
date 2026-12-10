@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T14:20:59.318Z",
+  "updatedAt": "2026-12-10T14:25:57.278Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4764,10 +4764,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 16
           }
         }
       },
@@ -4775,10 +4775,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 18,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-village-pottery-kiln-s-brick-flue-damper-jammed-before-the-s-112419443": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-community-silk-weaving-loom-s-warp-beam-ratchet-slipped-befo-112521610": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 11,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 11
           }
         }
       }
