@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T02:45:59.941Z",
+  "updatedAt": "2026-12-10T02:51:00.542Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4230,6 +4230,17 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 18
+          }
+        }
+      },
+      "the-night-train-to-siem-reap-stood-still-outside-battambang-and-70316247": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
