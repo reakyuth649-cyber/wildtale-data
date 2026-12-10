@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T01:31:00.642Z",
+  "updatedAt": "2026-12-10T01:35:58.441Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4065,6 +4065,17 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 16
+          }
+        }
+      },
+      "my-husband-moved-his-mother-and-pregnant-sister-into-our-home-wi-550896564": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
