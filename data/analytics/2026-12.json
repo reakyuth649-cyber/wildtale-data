@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T07:06:01.142Z",
+  "updatedAt": "2026-12-10T07:11:00.342Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4608,10 +4608,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-night-train-s-signal-crank-roller-wobbled-before-the-dawn-fi-86242067": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-night-train-s-signal-crank-roller-chattered-before-the-dawn-86438750": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
@@ -4635,7 +4657,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 28,
+      "humanUniqueVisitors": 29,
       "botUniqueVisitors": 0
     }
   }
