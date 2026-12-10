@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T17:34:29.649Z",
+  "updatedAt": "2026-12-10T17:39:32.558Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5015,10 +5015,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 25,
+          "preview": 26,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 26
           }
         }
       },
@@ -5092,10 +5092,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -5196,12 +5196,12 @@
       },
       "__page__:/": {
         "direct": {
-          "human": 1,
+          "human": 3,
           "bot": 0,
           "preview": 0,
-          "uniqueVisitors": 1,
+          "uniqueVisitors": 2,
           "referrers": {
-            "(direct)": 1
+            "(direct)": 3
           }
         },
         "google": {
@@ -5284,10 +5284,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 18
           }
         }
       },
@@ -5295,10 +5295,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -5306,10 +5306,30 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 31,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 32
+          }
+        }
+      },
+      "they-took-our-baby-because-of-blue-marks-on-her-skin-until-a-doc-2653892": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "lm.facebook.com": 1
+          }
+        },
+        "direct": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "(direct)": 1
           }
         }
       }
@@ -5333,7 +5353,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 61,
+      "humanUniqueVisitors": 62,
       "botUniqueVisitors": 1
     }
   }
