@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T14:05:58.129Z",
+  "updatedAt": "2026-12-10T14:10:57.113Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4674,10 +4674,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 15
           }
         }
       },
@@ -4685,14 +4685,37 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 21
           }
         }
       },
       "the-hilltop-tea-drying-drum-jammed-before-the-monsoon-mist-and-w-111475773": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14,
+            "m.facebook.com": 1
+          }
+        }
+      },
+      "the-community-rice-hulling-mill-s-bran-screen-split-before-the-h-111592455": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-riverside-sugar-palm-boiler-pan-sprang-a-leak-before-the-mor-111694806": {
         "facebook": {
           "human": 0,
           "bot": 0,
@@ -4723,7 +4746,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 31,
+      "humanUniqueVisitors": 32,
       "botUniqueVisitors": 0
     }
   }
