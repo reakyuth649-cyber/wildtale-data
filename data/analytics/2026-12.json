@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T06:25:59.642Z",
+  "updatedAt": "2026-12-10T06:31:00.042Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4433,10 +4433,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14,
+            "facebook.com": 19,
             "m.facebook.com": 1
           }
         }
@@ -4445,14 +4445,25 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
       "the-village-weaving-loom-s-temple-stretcher-snapped-before-the-m-83739582": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 20
+          }
+        }
+      },
+      "the-village-weaving-loom-s-reed-comb-bent-out-of-shape-before-th-83876428": {
         "facebook": {
           "human": 0,
           "bot": 0,
@@ -4463,7 +4474,29 @@
           }
         }
       },
-      "the-village-weaving-loom-s-reed-comb-bent-out-of-shape-before-th-83876428": {
+      "the-village-weaving-loom-s-treadle-cord-snapped-before-the-schoo-83985341": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-village-weaving-loom-s-back-beam-ratchet-jammed-before-the-h-84083497": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-village-weaving-loom-s-shuttle-race-wore-smooth-before-the-e-84165370": {
         "facebook": {
           "human": 0,
           "bot": 0,
@@ -4494,7 +4527,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 23,
+      "humanUniqueVisitors": 24,
       "botUniqueVisitors": 0
     }
   }
