@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T02:05:58.042Z",
+  "updatedAt": "2026-12-10T02:10:55.718Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4094,8 +4094,41 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 12,
+          "preview": 15,
           "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-judge-looked-at-the-overdue-tool-library-fine-then-at-the-re-68376715": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-judge-looked-at-the-overdue-city-garden-permit-then-at-the-e-34066311": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-judge-looked-at-the-unpaid-pottery-kiln-firing-fee-then-at-t-68507317": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 13
           }
@@ -4121,7 +4154,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 2,
+      "humanUniqueVisitors": 3,
       "botUniqueVisitors": 0
     }
   }
