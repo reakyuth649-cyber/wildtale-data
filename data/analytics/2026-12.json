@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T02:30:58.442Z",
+  "updatedAt": "2026-12-10T02:36:00.343Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4171,10 +4171,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
@@ -4193,10 +4193,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
           }
         }
       },
@@ -4208,6 +4208,17 @@
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 1
+          }
+        }
+      },
+      "the-judge-looked-at-the-disputed-seed-bank-deposit-claim-then-at-69798433": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -4231,7 +4242,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 7,
+      "humanUniqueVisitors": 8,
       "botUniqueVisitors": 0
     }
   }
