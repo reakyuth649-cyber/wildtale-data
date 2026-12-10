@@ -1,0 +1,92 @@
+{
+  "id": "story_111091438",
+  "numericId": 111091438,
+  "slug": "the-floating-clinic-s-solar-charge-controller-flickered-before-t-111091438",
+  "title": "The Floating Clinic's Solar Charge Controller Flickered Before the Dawn Vaccination Run—and What the Radio Tinkerer Did With Rosin Solder and Mica Sheets",
+  "excerpt": "Low water slapped softly against our timber hull at four-forty in the morning when the voltage readout on the medical cold-box inverter began pulsing erratic red warnings.",
+  "summary": "Low water slapped softly against our timber hull at four-forty in the morning when the voltage readout on the medical cold-box inverter began pulsing erratic red warnings.",
+  "author": "admin",
+  "category": "Full Story",
+  "image": "/assets/uploads/9842c86f8358a3f378caf67dc6d50c8d-1796633556453.jpg",
+  "thumbnail": "/assets/uploads/9842c86f8358a3f378caf67dc6d50c8d-1796633556453.jpg",
+  "readTime": "2 min read",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "PART 1"
+    },
+    {
+      "type": "paragraph",
+      "text": "Low water slapped softly against our timber hull at four-forty in the morning when the voltage readout on the medical cold-box inverter began pulsing erratic red warnings."
+    },
+    {
+      "type": "paragraph",
+      "text": "Inside the insulated chest sat sixty vials of childhood vaccines packed in chilled gel packs for three stilt-house hamlets across the Tonle Sap flood forest. As the outreach nurse preparing to cast off before sunrise, I watched the cooling compressor cycle off every few seconds while the battery bank still showed full charge."
+    },
+    {
+      "type": "paragraph",
+      "text": "Unscrewing the metal housing with a pocket multi-tool, I spotted a heat-darkened power transistor whose brittle insulating pad had cracked against the aluminum heat-sink, shorting current whenever the boat rocked."
+    },
+    {
+      "type": "paragraph",
+      "text": "Standard electrical tape would melt within minutes against that hot alloy fin, and our spare parts locker held only bandages, thermometers, and sterile syringes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Across the narrow plank walkway linking the moored houseboats, a soft blue glow flickered inside the workshop of an elderly radio repairman who kept shortwave sets and battery lanterns alive for the whole floating parish."
+    },
+    {
+      "type": "heading",
+      "text": "PART 2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Grandfather Kheang answered my quiet knock in a faded cotton shirt, squinting over half-rimmed spectacles at the scorched circuit board I held in my palm."
+    },
+    {
+      "type": "paragraph",
+      "text": "\"Transistor shorting straight to the chassis fin when the hull rolls?\" he murmured, setting down his mug of jasmine tea and clearing a space beside a battery-powered soldering iron. \"If that cold-box loses steady power before noon, those clinic vials won't survive the heat out on the open water.\""
+    },
+    {
+      "type": "paragraph",
+      "text": "From a tin biscuit box crammed with salvaged capacitors and brass screws, Kheang lifted a wafer-thin sheet of clear split mica, a dab of heat-conducting zinc paste, and a coil of rosin-core solder."
+    },
+    {
+      "type": "paragraph",
+      "text": "\"Mica handles intense heat without breaking down while letting warmth pass straight into the aluminum block,\" he explained, trimming the translucent mineral sheet with small shears to match the transistor base. \"A fresh solder joint and an insulated nylon washer will keep your current clean no matter how hard the wake rocks your deck.\""
+    },
+    {
+      "type": "heading",
+      "text": "PART 3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fifteen minutes later, the repaired controller snapped back into a steady green hum, holding the vaccine chest at an exact four degrees Celsius as we untied our mooring lines at first light."
+    },
+    {
+      "type": "paragraph",
+      "text": "When I tried to leave bank notes beside his biscuit tin, Kheang pushed them gently back across the workbench and asked only that I check his wife's blood pressure when our clinic boat returned past their mooring on Friday afternoon."
+    },
+    {
+      "type": "paragraph",
+      "text": "Out on the water, where every household relies on fragile links to stay afloat, quiet mastery shared without hesitation keeps an entire community well."
+    },
+    {
+      "type": "paragraph",
+      "text": "Notice the lights still burning across the water before dawn."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sometimes care is simply insulating one fragile connection so vital help reaches every door on time."
+    }
+  ],
+  "status": "published",
+  "publishedDateLabel": "December 10, 2026",
+  "isoDate": "2026-12-10T13:58:00",
+  "publishedAt": "2026-12-10T13:58:00",
+  "createdBy": "admin",
+  "createdAt": "2026-12-10T13:58:00.906Z",
+  "updatedAt": "2026-12-10T13:58:01.065Z",
+  "createdAtMs": 1796911081065,
+  "updatedAtMs": 1796911081065
+}
