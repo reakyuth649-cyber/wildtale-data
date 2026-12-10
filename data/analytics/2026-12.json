@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T17:29:29.467Z",
+  "updatedAt": "2026-12-10T17:34:29.649Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4775,10 +4775,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -5262,10 +5262,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 20
           }
         }
       },
@@ -5273,10 +5273,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 18,
+          "preview": 24,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 25
           }
         }
       },
@@ -5284,10 +5284,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-high-tide-fish-weir-sluice-pin-swelled-shut-before-the-dawn-123824656": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-terraced-silk-mill-tensioner-pin-jammed-before-the-dawn-warp-123914346": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -5311,7 +5333,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 59,
+      "humanUniqueVisitors": 61,
       "botUniqueVisitors": 1
     }
   }
