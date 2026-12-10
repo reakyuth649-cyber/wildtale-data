@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T16:41:02.842Z",
+  "updatedAt": "2026-12-10T16:47:47.787Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4732,10 +4732,10 @@
           "bot": 1,
           "preview": 21,
           "uniqueVisitors": 0,
+          "botUniqueVisitors": 1,
           "referrers": {
             "facebook.com": 22
-          },
-          "botUniqueVisitors": 1
+          }
         }
       },
       "the-village-soy-sauce-fermenting-vat-s-wooden-spigot-seized-befo-111906865": {
@@ -5163,6 +5163,15 @@
           "referrers": {
             "facebook.com": 16
           }
+        },
+        "direct": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "(direct)": 1
+          }
         }
       },
       "the-night-train-parcel-cart-s-wooden-axle-pin-snapped-before-the-119517734": {
@@ -5173,6 +5182,26 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 17
+          }
+        },
+        "direct": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "(direct)": 1
+          }
+        }
+      },
+      "__page__:/": {
+        "google": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "aistudio.google.com": 1
           }
         }
       }
@@ -5196,7 +5225,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 52,
+      "humanUniqueVisitors": 53,
       "botUniqueVisitors": 1
     }
   }
