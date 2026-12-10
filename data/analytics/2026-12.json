@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T16:00:59.080Z",
+  "updatedAt": "2026-12-10T16:05:57.871Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5068,12 +5068,34 @@
       },
       "the-floating-market-rice-thresher-s-wooden-flail-bar-snapped-bef-118356245": {
         "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-night-train-parcel-cart-s-wooden-axle-pin-seized-before-the-118476195": {
+        "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-village-coffee-roaster-s-cooling-tray-stirrer-arm-snapped-be-118584955": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -5097,7 +5119,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 46,
+      "humanUniqueVisitors": 48,
       "botUniqueVisitors": 1
     }
   }
