@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T02:00:59.041Z",
+  "updatedAt": "2026-12-10T02:05:58.042Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4083,10 +4083,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-judge-looked-at-the-late-farm-stand-permit-fee-then-at-the-e-68221776": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
@@ -4110,7 +4121,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 1,
+      "humanUniqueVisitors": 2,
       "botUniqueVisitors": 0
     }
   }
