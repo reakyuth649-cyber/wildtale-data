@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T01:06:01.242Z",
+  "updatedAt": "2026-12-10T01:25:55.851Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4056,6 +4056,17 @@
             "facebook.com": 1
           }
         }
+      },
+      "the-judge-looked-at-the-disputed-winter-coat-storage-fee-then-at-65725790": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
       }
     }
   },
@@ -4077,7 +4088,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 0,
+      "humanUniqueVisitors": 1,
       "botUniqueVisitors": 0
     }
   }
