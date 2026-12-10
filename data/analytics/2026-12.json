@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T10:51:00.641Z",
+  "updatedAt": "2026-12-10T11:00:58.948Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4072,10 +4072,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 10,
+          "preview": 11,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 10
+            "facebook.com": 11
           }
         }
       },
