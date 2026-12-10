@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T14:30:59.742Z",
+  "updatedAt": "2026-12-10T14:36:01.741Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4797,14 +4797,36 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 19
           }
         }
       },
       "the-village-suspension-footbridge-s-timber-deck-planks-loosened-112769163": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-village-lotus-silk-spinning-wheel-s-drive-spindle-jammed-bef-113052585": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-community-pepper-grading-winnowing-fan-jammed-before-the-exp-113164996": {
         "facebook": {
           "human": 0,
           "bot": 0,
@@ -4835,7 +4857,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 35,
+      "humanUniqueVisitors": 36,
       "botUniqueVisitors": 1
     }
   }
