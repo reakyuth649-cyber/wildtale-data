@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T14:00:58.467Z",
+  "updatedAt": "2026-12-10T14:05:58.129Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4660,6 +4660,39 @@
         }
       },
       "the-floating-clinic-s-solar-charge-controller-flickered-before-t-111091438": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 19,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 19
+          }
+        }
+      },
+      "the-mountain-weather-station-s-barograph-drum-stalled-before-the-111253504": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-village-ice-house-brine-pump-seized-before-the-harvest-catch-111373337": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 18
+          }
+        }
+      },
+      "the-hilltop-tea-drying-drum-jammed-before-the-monsoon-mist-and-w-111475773": {
         "facebook": {
           "human": 0,
           "bot": 0,
