@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T17:09:32.459Z",
+  "updatedAt": "2026-12-10T17:14:31.459Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5178,10 +5178,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         },
         "direct": {
@@ -5213,6 +5213,17 @@
             "aistudio.google.com": 1
           }
         }
+      },
+      "the-night-train-parcel-cart-s-wooden-axle-pin-snapped-before-the-122735822": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
       }
     }
   },
@@ -5234,7 +5245,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 53,
+      "humanUniqueVisitors": 54,
       "botUniqueVisitors": 1
     }
   }
