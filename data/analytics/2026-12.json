@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T17:24:32.658Z",
+  "updatedAt": "2026-12-10T17:29:29.467Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5015,10 +5015,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 24,
+          "preview": 25,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 25
           }
         }
       },
@@ -5251,10 +5251,43 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 17
+          }
+        }
+      },
+      "the-floating-clay-kiln-barge-s-bamboo-rudder-pintle-cracked-befo-123354772": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 15
+          }
+        }
+      },
+      "the-orchard-rope-bridge-roller-drum-seized-before-the-dawn-fruit-123550745": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 19
+          }
+        }
+      },
+      "the-salt-marsh-windmill-s-wooden-tail-pin-sheared-before-the-daw-123678444": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
@@ -5278,7 +5311,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 57,
+      "humanUniqueVisitors": 59,
       "botUniqueVisitors": 1
     }
   }
