@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T08:31:01.942Z",
+  "updatedAt": "2026-12-10T08:36:01.641Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4647,6 +4647,17 @@
             "facebook.com": 1
           }
         }
+      },
+      "the-judge-looked-at-the-unpaid-parking-fine-then-at-the-elderly-33026702": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
       }
     }
   },
@@ -4668,7 +4679,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 29,
+      "humanUniqueVisitors": 30,
       "botUniqueVisitors": 0
     }
   }
