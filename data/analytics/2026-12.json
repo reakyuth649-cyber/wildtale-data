@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T02:26:00.641Z",
+  "updatedAt": "2026-12-10T02:30:58.442Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4191,12 +4191,23 @@
       },
       "the-judge-looked-at-the-disputed-eye-exam-equipment-lease-fee-th-69426171": {
         "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-judge-looked-at-the-unpaid-transit-pass-dispute-then-at-the-34680151": {
+        "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 1,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 1
           }
         }
       }
@@ -4220,7 +4231,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 6,
+      "humanUniqueVisitors": 7,
       "botUniqueVisitors": 0
     }
   }
