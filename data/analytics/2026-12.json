@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T02:10:55.718Z",
+  "updatedAt": "2026-12-10T02:15:58.099Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4105,10 +4105,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 18,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 19
           }
         }
       },
@@ -4127,10 +4127,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-judge-looked-at-the-disputed-piano-tuning-invoice-then-at-th-68658141": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-judge-looked-at-the-disputed-wheelchair-ramp-permit-fine-the-68775509": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 17,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 18
           }
         }
       }
@@ -4154,7 +4176,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 3,
+      "humanUniqueVisitors": 4,
       "botUniqueVisitors": 0
     }
   }
