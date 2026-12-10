@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T02:15:58.099Z",
+  "updatedAt": "2026-12-10T02:20:59.342Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4138,14 +4138,47 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 16
           }
         }
       },
       "the-judge-looked-at-the-disputed-wheelchair-ramp-permit-fine-the-68775509": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 19
+          }
+        }
+      },
+      "a-widow-brought-me-her-husband-s-phone-after-two-weeks-at-the-bo-32684838": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-judge-looked-at-the-disputed-commercial-kitchen-rental-balan-68895172": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-judge-looked-at-the-disputed-mobile-pet-grooming-van-fine-th-69006918": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -4176,7 +4209,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 4,
+      "humanUniqueVisitors": 6,
       "botUniqueVisitors": 0
     }
   }
