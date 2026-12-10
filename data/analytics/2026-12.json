@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T17:19:37.358Z",
+  "updatedAt": "2026-12-10T17:24:32.658Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4663,10 +4663,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -4786,10 +4786,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 16
           }
         }
       },
@@ -4830,10 +4830,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 16
           }
         }
       },
@@ -4841,10 +4841,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -5229,14 +5229,25 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
           }
         }
       },
       "the-night-train-parcel-cart-s-wooden-axle-pin-split-before-the-d-122994081": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-mountain-pass-tollhouse-wind-chime-gate-latch-jammed-before-123126447": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -5267,7 +5278,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 56,
+      "humanUniqueVisitors": 57,
       "botUniqueVisitors": 1
     }
   }
