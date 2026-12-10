@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T06:20:57.742Z",
+  "updatedAt": "2026-12-10T06:25:59.642Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4411,14 +4411,48 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-village-weaving-cooperatives-dye-vat-turned-acidic-before-th-83444528": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 20
+          }
+        }
+      },
+      "the-village-weaving-loom-lost-its-heddle-cord-before-the-elders-83542438": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14,
+            "m.facebook.com": 1
+          }
+        }
+      },
+      "the-village-weaving-loom-s-bobbin-winder-seized-before-the-morni-83615785": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 15
           }
         }
       },
-      "the-village-weaving-cooperatives-dye-vat-turned-acidic-before-th-83444528": {
+      "the-village-weaving-loom-s-temple-stretcher-snapped-before-the-m-83739582": {
         "facebook": {
           "human": 0,
           "bot": 0,
@@ -4429,7 +4463,7 @@
           }
         }
       },
-      "the-village-weaving-loom-lost-its-heddle-cord-before-the-elders-83542438": {
+      "the-village-weaving-loom-s-reed-comb-bent-out-of-shape-before-th-83876428": {
         "facebook": {
           "human": 0,
           "bot": 0,
@@ -4460,7 +4494,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 21,
+      "humanUniqueVisitors": 23,
       "botUniqueVisitors": 0
     }
   }
