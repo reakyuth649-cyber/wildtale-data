@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T06:56:02.142Z",
+  "updatedAt": "2026-12-10T07:00:57.903Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4072,10 +4072,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 3,
+          "preview": 4,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 3
+            "facebook.com": 4
           }
         }
       },
@@ -4577,10 +4577,30 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 24
+          }
+        }
+      },
+      "the-night-train-s-signal-crank-roller-seized-before-the-dawn-tim-85447183": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 17
+          }
+        },
+        "telegram": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "t.me": 1
           }
         }
       }
@@ -4604,7 +4624,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 26,
+      "humanUniqueVisitors": 27,
       "botUniqueVisitors": 0
     }
   }
