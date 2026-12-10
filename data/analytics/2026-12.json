@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T14:36:01.741Z",
+  "updatedAt": "2026-12-10T14:41:02.342Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4808,10 +4808,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -4819,10 +4819,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 22
           }
         }
       },
@@ -4830,10 +4830,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-floating-village-s-rainwater-cistern-ball-valve-stuck-open-b-113302605": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-village-coconut-oil-press-s-wooden-screw-wedge-cracked-befor-113453541": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 18
           }
         }
       }
@@ -4857,7 +4879,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 36,
+      "humanUniqueVisitors": 37,
       "botUniqueVisitors": 1
     }
   }
