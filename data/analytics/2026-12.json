@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T04:41:01.042Z",
+  "updatedAt": "2026-12-10T05:01:00.842Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4127,10 +4127,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -4180,12 +4180,12 @@
       },
       "the-judge-looked-at-the-disputed-mobile-pet-grooming-van-fine-th-69006918": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 20,
-          "uniqueVisitors": 1,
+          "preview": 21,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 23
           }
         }
       },
@@ -4286,7 +4286,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 10,
+      "humanUniqueVisitors": 11,
       "botUniqueVisitors": 0
     }
   }
