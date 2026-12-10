@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T14:16:01.641Z",
+  "updatedAt": "2026-12-10T14:20:59.318Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4730,10 +4730,10 @@
         "facebook": {
           "human": 0,
           "bot": 1,
-          "preview": 14,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 22
           },
           "botUniqueVisitors": 1
         }
@@ -4742,10 +4742,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 21
           }
         }
       },
@@ -4753,10 +4753,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
+          "preview": 19,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 19
+          }
+        }
+      },
+      "the-community-shadow-puppet-troupe-s-lantern-pivot-stiffened-bef-112110942": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 14
+          }
+        }
+      },
+      "the-irrigation-canal-s-wooden-sluice-gate-jammed-before-the-dry-112264856": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 19
           }
         }
       }
@@ -4780,7 +4802,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 34,
+      "humanUniqueVisitors": 35,
       "botUniqueVisitors": 1
     }
   }
