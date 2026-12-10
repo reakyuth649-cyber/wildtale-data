@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T15:00:59.642Z",
+  "updatedAt": "2026-12-10T15:05:59.997Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4927,6 +4927,28 @@
       },
       "the-village-salt-pan-windmill-s-wooden-brake-shoe-wore-smooth-be-114587005": {
         "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-village-silk-moth-cocoon-reeling-basin-s-wooden-thread-guide-114973658": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-village-palm-sugar-boiling-hearth-s-clay-flue-arch-cracked-b-115066890": {
+        "facebook": {
           "human": 0,
           "bot": 0,
           "preview": 12,
@@ -4956,7 +4978,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 40,
+      "humanUniqueVisitors": 41,
       "botUniqueVisitors": 1
     }
   }
