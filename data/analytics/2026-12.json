@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T14:46:03.742Z",
+  "updatedAt": "2026-12-10T14:51:01.442Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4863,10 +4863,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -4874,10 +4874,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-village-bamboo-basket-steamer-s-rim-hoop-snapped-before-the-113989416": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 17,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 18
+          }
+        }
+      },
+      "the-village-cashew-nut-roaster-s-drum-latch-snapped-before-the-c-114158897": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
@@ -4901,7 +4923,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 39,
+      "humanUniqueVisitors": 40,
       "botUniqueVisitors": 1
     }
   }
