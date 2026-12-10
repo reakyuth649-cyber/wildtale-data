@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T15:21:00.657Z",
+  "updatedAt": "2026-12-10T15:26:04.542Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4984,10 +4984,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         },
         "direct": {
@@ -4997,6 +4997,39 @@
           "uniqueVisitors": 2,
           "referrers": {
             "(direct)": 2
+          }
+        }
+      },
+      "the-mountain-ginger-washer-s-wooden-drum-slat-split-before-the-m-115860276": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-village-pottery-clay-pugger-s-wooden-auger-blade-loosened-be-116101202": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 17,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 17
+          }
+        }
+      },
+      "the-village-coffee-roaster-s-cooling-tray-stirrer-arm-broke-befo-116260135": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
