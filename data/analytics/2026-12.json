@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T16:25:59.142Z",
+  "updatedAt": "2026-12-10T16:31:01.542Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4795,12 +4795,12 @@
       },
       "the-community-silk-weaving-loom-s-warp-beam-ratchet-slipped-befo-112521610": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 19,
-          "uniqueVisitors": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 21
           }
         }
       },
@@ -4819,10 +4819,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23
           }
         }
       },
@@ -5026,10 +5026,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 19,
+          "preview": 23,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 24
           }
         }
       },
@@ -5196,7 +5196,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 51,
+      "humanUniqueVisitors": 52,
       "botUniqueVisitors": 1
     }
   }
