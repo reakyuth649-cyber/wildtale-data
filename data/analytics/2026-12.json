@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T15:05:59.997Z",
+  "updatedAt": "2026-12-10T15:11:01.942Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4929,14 +4929,25 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
       "the-village-silk-moth-cocoon-reeling-basin-s-wooden-thread-guide-114973658": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-village-palm-sugar-boiling-hearth-s-clay-flue-arch-cracked-b-115066890": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -4947,14 +4958,14 @@
           }
         }
       },
-      "the-village-palm-sugar-boiling-hearth-s-clay-flue-arch-cracked-b-115066890": {
+      "the-village-soy-sauce-cask-s-wooden-spigot-valve-seized-before-t-115134294": {
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 13,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 13
           }
         }
       }
@@ -4978,7 +4989,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 41,
+      "humanUniqueVisitors": 42,
       "botUniqueVisitors": 1
     }
   }
