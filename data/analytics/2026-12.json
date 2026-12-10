@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T06:36:00.542Z",
+  "updatedAt": "2026-12-10T06:40:55.866Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4500,14 +4500,47 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 19
           }
         }
       },
       "the-night-ferry-s-rudder-pin-sheared-before-the-dawn-market-cros-84300808": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 21,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-night-train-s-signal-semaphore-stiffened-before-the-rice-mil-84516712": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 18
+          }
+        }
+      },
+      "she-couldn-t-read-or-write-and-she-failed-the-citizenship-test-t-3590796": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-village-weaving-loom-s-back-beam-tension-peg-slipped-before-84699045": {
         "facebook": {
           "human": 0,
           "bot": 0,
