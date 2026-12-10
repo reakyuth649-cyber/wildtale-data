@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T02:36:00.343Z",
+  "updatedAt": "2026-12-10T02:41:00.542Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4171,10 +4171,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 17,
+          "preview": 18,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19
           }
         }
       },
@@ -4182,10 +4182,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 18,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 20
           }
         }
       },
@@ -4212,6 +4212,17 @@
         }
       },
       "the-judge-looked-at-the-disputed-seed-bank-deposit-claim-then-at-69798433": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 17,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 18
+          }
+        }
+      },
+      "the-judge-looked-at-the-disputed-choir-robe-cleaning-bill-then-a-70069946": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -4242,7 +4253,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 8,
+      "humanUniqueVisitors": 9,
       "botUniqueVisitors": 0
     }
   }
