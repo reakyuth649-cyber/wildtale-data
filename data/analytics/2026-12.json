@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T08:10:59.142Z",
+  "updatedAt": "2026-12-10T08:21:02.142Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4072,10 +4072,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 6,
+          "preview": 7,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 6
+            "facebook.com": 7
           }
         }
       },
@@ -4422,10 +4422,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -4634,6 +4634,17 @@
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 20
+          }
+        }
+      },
+      "the-judge-looked-at-the-disputed-property-boundary-then-at-the-t-33407114": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
