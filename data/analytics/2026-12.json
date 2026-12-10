@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T06:00:59.342Z",
+  "updatedAt": "2026-12-10T06:05:58.541Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -4281,10 +4281,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 18
           }
         }
       },
@@ -4292,14 +4292,25 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19
           }
         }
       },
       "the-floating-school-boat-took-on-water-before-morning-class-and-82279941": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-hilltop-radio-tower-lost-signal-before-a-flash-flood-warning-82399912": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -4310,14 +4321,25 @@
           }
         }
       },
-      "the-hilltop-radio-tower-lost-signal-before-a-flash-flood-warning-82399912": {
+      "the-mountain-post-office-van-broke-an-axle-on-a-snowbound-pass-a-82502156": {
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 1,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 1
+            "facebook.com": 18
+          }
+        }
+      },
+      "the-community-soup-kitchen-s-rice-steamer-quit-before-noon-and-w-82593090": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
           }
         }
       }
@@ -4341,7 +4363,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-10": {
-      "humanUniqueVisitors": 14,
+      "humanUniqueVisitors": 16,
       "botUniqueVisitors": 0
     }
   }
