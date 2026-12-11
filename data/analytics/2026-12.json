@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T02:49:44.062Z",
+  "updatedAt": "2026-12-11T02:54:42.763Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5575,10 +5575,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 14
+          }
+        }
+      },
+      "they-blamed-the-quarry-hoist-smith-for-frayed-haul-cables-and-a-157399441": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -5606,7 +5617,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 6,
+      "humanUniqueVisitors": 7,
       "botUniqueVisitors": 0
     }
   }
