@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T02:24:37.484Z",
+  "updatedAt": "2026-12-11T02:29:39.448Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5520,10 +5520,21 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
+          }
+        }
+      },
+      "they-accused-the-orchard-grafting-knife-smith-of-ruining-the-win-155886080": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
