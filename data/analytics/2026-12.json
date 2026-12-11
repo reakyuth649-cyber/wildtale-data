@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T14:59:39.962Z",
+  "updatedAt": "2026-12-11T15:04:39.171Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5689,6 +5689,28 @@
             "facebook.com": 9
           }
         }
+      },
+      "they-blamed-the-ice-house-insulation-wright-for-melting-block-ic-201119267": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "they-blamed-the-silk-loom-reed-maker-for-snapped-warp-threads-an-201303403": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
       }
     }
   },
@@ -5714,7 +5736,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 13,
+      "humanUniqueVisitors": 14,
       "botUniqueVisitors": 0
     }
   }
