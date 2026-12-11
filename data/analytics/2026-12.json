@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-10T22:49:35.557Z",
+  "updatedAt": "2026-12-11T01:39:32.359Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5333,6 +5333,28 @@
           }
         }
       }
+    },
+    "2026-12-11": {
+      "i-came-home-to-sell-my-late-grandfather-s-apple-orchard-in-one-w-152955972": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
+          }
+        },
+        "direct": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "(direct)": 1
+          }
+        }
+      }
     }
   },
   "dayTotals": {
@@ -5355,6 +5377,10 @@
     "2026-12-10": {
       "humanUniqueVisitors": 62,
       "botUniqueVisitors": 1
+    },
+    "2026-12-11": {
+      "humanUniqueVisitors": 1,
+      "botUniqueVisitors": 0
     }
   }
 }
