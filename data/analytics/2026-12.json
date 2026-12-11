@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T14:44:40.462Z",
+  "updatedAt": "2026-12-11T14:49:41.862Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5656,6 +5656,17 @@
             "facebook.com": 1
           }
         }
+      },
+      "they-blamed-the-clocktower-bell-founder-for-cracked-bronze-chime-200441088": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
       }
     }
   },
@@ -5681,7 +5692,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 10,
+      "humanUniqueVisitors": 11,
       "botUniqueVisitors": 0
     }
   }
