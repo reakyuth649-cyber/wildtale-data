@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T20:49:41.634Z",
+  "updatedAt": "2026-12-11T20:54:43.862Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6150,12 +6150,12 @@
       },
       "my-son-expected-my-beach-house-so-i-handed-him-the-offer-214129849": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 20,
-          "uniqueVisitors": 1,
+          "preview": 22,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 24
           }
         }
       },
@@ -6206,7 +6206,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 39,
+      "humanUniqueVisitors": 40,
       "botUniqueVisitors": 0
     }
   }
