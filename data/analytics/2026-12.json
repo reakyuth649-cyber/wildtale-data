@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T06:59:40.862Z",
+  "updatedAt": "2026-12-11T14:44:40.462Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5635,6 +5635,15 @@
           "referrers": {
             "facebook.com": 20
           }
+        },
+        "direct": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "(direct)": 1
+          }
         }
       },
       "for-eight-years-my-parents-ordered-me-out-of-the-house-every-sat-484195616": {
@@ -5672,7 +5681,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 9,
+      "humanUniqueVisitors": 10,
       "botUniqueVisitors": 0
     }
   }
