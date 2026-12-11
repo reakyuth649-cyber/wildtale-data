@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T02:39:39.762Z",
+  "updatedAt": "2026-12-11T02:44:38.716Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5531,10 +5531,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 20
           }
         }
       },
@@ -5542,10 +5542,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
@@ -5553,10 +5553,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 15
+          }
+        }
+      },
+      "they-blamed-the-lighthouse-lens-polisher-for-missing-brass-gear-156809847": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -5584,7 +5595,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 5,
+      "humanUniqueVisitors": 6,
       "botUniqueVisitors": 0
     }
   }
