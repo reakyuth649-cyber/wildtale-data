@@ -1,7 +1,8 @@
 {
-  "updatedAt": "2026-12-06T17:34:47.276Z",
+  "updatedAt": "2026-12-11T14:43:38.414Z",
   "siteContent": {
     "adsEnabled": true,
+    "readMoreEnabled": false,
     "globalAdsKeeperSiteId": "1121737",
     "tagline": "Real Stories About Real Lives",
     "announcementText": "",
