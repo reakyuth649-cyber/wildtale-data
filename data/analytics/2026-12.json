@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T14:49:41.862Z",
+  "updatedAt": "2026-12-11T14:54:39.863Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5661,10 +5661,21 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 13,
+          "preview": 15,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 16
+          }
+        }
+      },
+      "they-blamed-the-river-lock-gatewright-for-jammed-spillway-winche-200629585": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 21
           }
         }
       }
@@ -5692,7 +5703,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 11,
+      "humanUniqueVisitors": 12,
       "botUniqueVisitors": 0
     }
   }
