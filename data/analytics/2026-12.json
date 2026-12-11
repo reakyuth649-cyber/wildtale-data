@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T02:04:35.058Z",
+  "updatedAt": "2026-12-11T02:09:32.449Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5434,14 +5434,36 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
       "they-blamed-the-tea-kiln-stoker-for-missing-cardamom-chests-and-154582832": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "they-blamed-the-glassworks-master-for-missing-optical-prisms-and-154758868": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "they-accused-the-clocktower-bell-winder-of-misrouting-the-mill-t-154845059": {
         "facebook": {
           "human": 0,
           "bot": 0,
