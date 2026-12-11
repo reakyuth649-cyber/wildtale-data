@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T15:09:42.462Z",
+  "updatedAt": "2026-12-11T15:14:40.362Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5406,6 +5406,15 @@
           "referrers": {
             "aistudio.google.com": 1
           }
+        },
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 6,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 7
+          }
         }
       },
       "they-blamed-the-seed-vault-archivist-for-missing-heirloom-rice-l-153810059": {
@@ -5716,10 +5725,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 15
+          }
+        }
+      },
+      "they-blamed-the-dairy-copper-boiler-smith-for-scorched-milk-chur-201673234": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "__page__:/admi": {
+        "facebook": {
+          "human": 2,
+          "bot": 0,
+          "preview": 6,
+          "uniqueVisitors": 2,
+          "referrers": {
+            "facebook.com": 8
           }
         }
       }
@@ -5747,7 +5778,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 14,
+      "humanUniqueVisitors": 17,
       "botUniqueVisitors": 0
     }
   }
