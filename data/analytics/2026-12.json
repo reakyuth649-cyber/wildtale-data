@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T01:44:31.665Z",
+  "updatedAt": "2026-12-11T01:49:33.011Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5339,10 +5339,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 16
           }
         },
         "direct": {
@@ -5359,10 +5359,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "they-charged-the-beloved-food-pantry-director-with-stealing-212-153386290": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
             "facebook.com": 15
+          }
+        }
+      },
+      "for-seven-months-a-stranger-wrote-notes-in-the-margins-of-my-lib-153649616": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
@@ -5390,7 +5412,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 1,
+      "humanUniqueVisitors": 2,
       "botUniqueVisitors": 0
     }
   }
