@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T16:14:43.162Z",
+  "updatedAt": "2026-12-11T16:19:40.258Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5901,10 +5901,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
@@ -5912,10 +5912,43 @@
         "facebook": {
           "human": 0,
           "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 20
+          }
+        }
+      },
+      "the-day-the-millstone-dresser-was-blamed-for-chipped-mill-furrow-205652025": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 19
+          }
+        }
+      },
+      "the-day-the-glass-furnace-gatherer-was-blamed-for-bubbled-greenh-205778459": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 14
+          }
+        }
+      },
+      "they-blamed-the-brickworks-kiln-setter-for-crumbling-chimney-bri-205901776": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
@@ -5943,7 +5976,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 25,
+      "humanUniqueVisitors": 26,
       "botUniqueVisitors": 0
     }
   }
