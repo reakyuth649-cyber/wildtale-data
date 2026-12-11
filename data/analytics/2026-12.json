@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T16:39:43.862Z",
+  "updatedAt": "2026-12-11T16:44:44.762Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6011,10 +6011,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
+          }
+        }
+      },
+      "the-candle-dipping-vat-and-the-missing-wicks-207158567": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -6042,7 +6053,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 30,
+      "humanUniqueVisitors": 31,
       "botUniqueVisitors": 0
     }
   }
