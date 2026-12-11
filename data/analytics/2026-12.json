@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T02:29:39.448Z",
+  "updatedAt": "2026-12-11T02:34:39.062Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5531,10 +5531,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 19
+          }
+        }
+      },
+      "they-accused-the-sawmill-band-saw-smith-of-warping-the-cedar-pla-156205253": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
