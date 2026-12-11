@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T16:09:42.350Z",
+  "updatedAt": "2026-12-11T16:14:43.162Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5890,10 +5890,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 22
+          }
+        }
+      },
+      "the-evening-the-bookbindery-pressman-was-blamed-for-split-ledger-205368753": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-night-the-tallow-chandler-was-blamed-for-gutter-smoking-beac-205467415": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
