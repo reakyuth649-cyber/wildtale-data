@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T18:34:43.062Z",
+  "updatedAt": "2026-12-11T18:39:43.833Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6103,10 +6103,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 18
           }
         }
       },
@@ -6125,10 +6125,43 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 15
+          }
+        }
+      },
+      "i-thought-frank-s-lake-house-was-family-property-until-i-read-hi-214019531": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "my-son-expected-my-beach-house-so-i-handed-him-the-offer-214129849": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "i-filed-for-divorce-then-my-father-s-name-showed-up-on-her-accou-214255445": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
@@ -6156,7 +6189,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 34,
+      "humanUniqueVisitors": 36,
       "botUniqueVisitors": 0
     }
   }
