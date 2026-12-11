@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T16:29:41.956Z",
+  "updatedAt": "2026-12-11T16:34:43.862Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5758,10 +5758,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -5967,14 +5967,25 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 16
           }
         }
       },
       "the-night-the-foundry-pattern-maker-was-blamed-for-flawed-turbin-206329557": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-disappearing-brass-weights-at-the-old-post-office-scales-and-206478510": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -5985,14 +5996,14 @@
           }
         }
       },
-      "the-disappearing-brass-weights-at-the-old-post-office-scales-and-206478510": {
+      "the-night-the-botanical-conservatory-glass-grafter-was-accused-o-206722890": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 11,
-          "uniqueVisitors": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 11
+            "facebook.com": 15
           }
         }
       }
@@ -6020,7 +6031,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 29,
+      "humanUniqueVisitors": 30,
       "botUniqueVisitors": 0
     }
   }
