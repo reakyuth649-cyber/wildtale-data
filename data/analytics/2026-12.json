@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T16:54:43.962Z",
+  "updatedAt": "2026-12-11T16:59:42.063Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5681,10 +5681,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 23,
+          "preview": 24,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 25
           }
         }
       },
@@ -6044,10 +6044,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 17
+          }
+        }
+      },
+      "the-foundry-blast-gate-and-the-cold-iron-cast-208056172": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -6075,7 +6086,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 31,
+      "humanUniqueVisitors": 32,
       "botUniqueVisitors": 0
     }
   }
