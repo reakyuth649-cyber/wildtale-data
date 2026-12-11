@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T15:34:43.227Z",
+  "updatedAt": "2026-12-11T15:39:42.362Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5813,10 +5813,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "they-blamed-the-windmill-sail-maker-for-torn-canvas-sweep-sails-203036210": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 15
+          }
+        }
+      },
+      "they-blamed-the-brickyard-pug-mill-smith-for-crumbling-kiln-bric-203437413": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
           }
         }
       }
@@ -5844,7 +5866,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 20,
+      "humanUniqueVisitors": 22,
       "botUniqueVisitors": 0
     }
   }
