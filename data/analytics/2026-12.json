@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T16:19:40.258Z",
+  "updatedAt": "2026-12-11T16:24:44.362Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5923,10 +5923,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 18,
+          "preview": 24,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 25
           }
         }
       },
@@ -5934,14 +5934,36 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 16
           }
         }
       },
       "they-blamed-the-brickworks-kiln-setter-for-crumbling-chimney-bri-205901776": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-day-the-cooper-was-blamed-for-leaking-herring-firkins-and-a-205993322": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-day-the-saltworks-pan-smith-was-blamed-for-bitter-evaporator-206107364": {
         "facebook": {
           "human": 0,
           "bot": 0,
@@ -5976,7 +5998,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 26,
+      "humanUniqueVisitors": 28,
       "botUniqueVisitors": 0
     }
   }
