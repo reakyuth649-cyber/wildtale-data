@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T16:24:44.362Z",
+  "updatedAt": "2026-12-11T16:29:41.956Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5945,14 +5945,36 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
           }
         }
       },
       "the-day-the-cooper-was-blamed-for-leaking-herring-firkins-and-a-205993322": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-day-the-saltworks-pan-smith-was-blamed-for-bitter-evaporator-206107364": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-night-the-foundry-pattern-maker-was-blamed-for-flawed-turbin-206329557": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -5963,14 +5985,14 @@
           }
         }
       },
-      "the-day-the-saltworks-pan-smith-was-blamed-for-bitter-evaporator-206107364": {
+      "the-disappearing-brass-weights-at-the-old-post-office-scales-and-206478510": {
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 11,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 11
           }
         }
       }
@@ -5998,7 +6020,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 28,
+      "humanUniqueVisitors": 29,
       "botUniqueVisitors": 0
     }
   }
