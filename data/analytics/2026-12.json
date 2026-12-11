@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T15:24:42.266Z",
+  "updatedAt": "2026-12-11T15:29:40.462Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5736,10 +5736,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 115,
+          "preview": 117,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 116
+            "facebook.com": 118
           }
         }
       },
@@ -5769,14 +5769,47 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
       "they-blamed-the-coal-mine-lamp-smith-for-leaking-safety-lamp-gau-202530132": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "they-blamed-the-lighthouse-brass-founder-for-cracked-fresnel-len-202627173": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "they-blamed-the-quarry-hoist-wright-for-frustrated-slate-cables-202747861": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "they-blamed-the-tannery-bark-mill-cooper-for-leaking-oak-tanning-202894107": {
         "facebook": {
           "human": 0,
           "bot": 0,
