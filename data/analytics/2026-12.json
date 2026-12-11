@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T02:19:37.665Z",
+  "updatedAt": "2026-12-11T02:24:37.484Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5487,10 +5487,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 11,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 11
+            "facebook.com": 17
           }
         }
       },
@@ -5506,6 +5506,17 @@
         }
       },
       "they-accused-the-observatory-astrolabe-maker-of-misplacing-the-t-155012880": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "they-blamed-the-reservoir-lock-turner-for-missing-gauge-weights-155302362": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -5540,7 +5551,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 4,
+      "humanUniqueVisitors": 5,
       "botUniqueVisitors": 0
     }
   }
