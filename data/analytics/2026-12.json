@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T02:09:32.449Z",
+  "updatedAt": "2026-12-11T02:14:33.458Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5445,10 +5445,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
           }
         }
       },
@@ -5456,10 +5456,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 18
           }
         }
       },
@@ -5467,10 +5467,43 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 15
+          }
+        }
+      },
+      "they-accused-the-rail-bridge-blacksmith-of-swapping-signal-lamp-154928064": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "they-accused-the-observatory-astrolabe-maker-of-misplacing-the-t-155012880": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "they-accused-the-cannery-scale-maker-of-rigging-the-sardine-catc-155167625": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 11,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 11
           }
         }
       }
@@ -5498,7 +5531,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 2,
+      "humanUniqueVisitors": 4,
       "botUniqueVisitors": 0
     }
   }
