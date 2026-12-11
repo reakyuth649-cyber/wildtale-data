@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T15:19:42.263Z",
+  "updatedAt": "2026-12-11T15:24:42.266Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5410,10 +5410,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 13,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 18
           }
         }
       },
@@ -5736,10 +5736,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 75,
+          "preview": 115,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 76
+            "facebook.com": 116
           }
         }
       },
@@ -5758,10 +5758,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "they-blamed-the-ferry-dock-chain-wright-for-snapped-stern-hawser-202365317": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
             "facebook.com": 15
+          }
+        }
+      },
+      "they-blamed-the-coal-mine-lamp-smith-for-leaking-safety-lamp-gau-202530132": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
@@ -5789,7 +5811,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 18,
+      "humanUniqueVisitors": 19,
       "botUniqueVisitors": 0
     }
   }
