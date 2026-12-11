@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T22:44:43.362Z",
+  "updatedAt": "2026-12-11T22:59:44.663Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6172,12 +6172,12 @@
       },
       "my-husband-collapsed-at-his-coworker-s-apartment-so-i-refused-su-750206463": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
           "preview": 4,
-          "uniqueVisitors": 1,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 4,
+            "facebook.com": 5,
             "lm.facebook.com": 1
           }
         }
@@ -6206,7 +6206,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 45,
+      "humanUniqueVisitors": 46,
       "botUniqueVisitors": 0
     }
   }
