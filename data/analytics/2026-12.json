@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T15:49:42.062Z",
+  "updatedAt": "2026-12-11T15:59:39.662Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5863,6 +5863,17 @@
             "facebook.com": 19
           }
         }
+      },
+      "they-blamed-the-wire-mill-die-sinker-for-split-copper-cable-dies-204579362": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
       }
     }
   },
@@ -5888,7 +5899,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 22,
+      "humanUniqueVisitors": 23,
       "botUniqueVisitors": 0
     }
   }
