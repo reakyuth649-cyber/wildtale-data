@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T15:59:39.662Z",
+  "updatedAt": "2026-12-11T16:04:43.963Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5868,10 +5868,21 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 16
+          }
+        }
+      },
+      "they-blamed-the-canal-lock-gate-wright-for-warped-timber-mitre-p-204890060": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 11,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 11
           }
         }
       }
