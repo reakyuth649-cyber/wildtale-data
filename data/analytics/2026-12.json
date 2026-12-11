@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T18:19:44.463Z",
+  "updatedAt": "2026-12-11T18:29:42.663Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5880,10 +5880,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -5913,10 +5913,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -6039,6 +6039,15 @@
           "referrers": {
             "facebook.com": 21
           }
+        },
+        "other": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "t.co": 1
+          }
         }
       },
       "the-aqueduct-sluice-gate-and-the-phantom-flood-207845916": {
@@ -6050,6 +6059,15 @@
           "referrers": {
             "facebook.com": 17
           }
+        },
+        "other": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "t.co": 1
+          }
         }
       },
       "the-foundry-blast-gate-and-the-cold-iron-cast-208056172": {
@@ -6060,6 +6078,37 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 18
+          }
+        },
+        "other": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "t.co": 1
+          }
+        }
+      },
+      "my-aunt-married-my-father-but-his-letter-named-my-mother-212821822": {
+        "other": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "t.co": 1
+          }
+        }
+      },
+      "the-brass-wheel-governor-and-the-missing-oil-cup-207719046": {
+        "other": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "t.co": 1
           }
         }
       }
