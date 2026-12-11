@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T01:39:32.359Z",
+  "updatedAt": "2026-12-11T01:44:31.665Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5339,10 +5339,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 14
           }
         },
         "direct": {
@@ -5352,6 +5352,17 @@
           "uniqueVisitors": 1,
           "referrers": {
             "(direct)": 1
+          }
+        }
+      },
+      "at-sixty-two-i-left-my-old-life-behind-and-walked-2-000-miles-al-153218203": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
