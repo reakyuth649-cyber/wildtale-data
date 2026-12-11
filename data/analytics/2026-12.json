@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T02:59:39.362Z",
+  "updatedAt": "2026-12-11T03:04:40.862Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5592,6 +5592,28 @@
             "facebook.com": 21
           }
         }
+      },
+      "they-blamed-the-tannery-drum-cooper-for-leaking-oak-tanning-vats-157572985": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "they-blamed-the-windmill-sail-maker-for-torn-canvas-sails-and-a-158080272": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
       }
     }
   },
@@ -5617,7 +5639,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 7,
+      "humanUniqueVisitors": 8,
       "botUniqueVisitors": 0
     }
   }
