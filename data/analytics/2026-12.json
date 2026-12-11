@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T18:29:42.663Z",
+  "updatedAt": "2026-12-11T18:34:43.062Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5869,10 +5869,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -5979,10 +5979,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -6099,6 +6099,15 @@
           "referrers": {
             "t.co": 1
           }
+        },
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
         }
       },
       "the-brass-wheel-governor-and-the-missing-oil-cup-207719046": {
@@ -6109,6 +6118,17 @@
           "uniqueVisitors": 0,
           "referrers": {
             "t.co": 1
+          }
+        }
+      },
+      "i-told-mom-dad-left-nothing-then-she-heard-my-voice-213845184": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
@@ -6136,7 +6156,7 @@
       "botUniqueVisitors": 1
     },
     "2026-12-11": {
-      "humanUniqueVisitors": 33,
+      "humanUniqueVisitors": 34,
       "botUniqueVisitors": 0
     }
   }
