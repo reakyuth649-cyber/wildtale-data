@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-11T02:16:16.373Z",
+  "updatedAt": "2026-12-11T02:19:37.665Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -5370,10 +5370,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 17,
+          "preview": 18,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19
           }
         }
       },
@@ -5483,6 +5483,17 @@
           }
         }
       },
+      "they-accused-the-cannery-scale-maker-of-rigging-the-sardine-catc-155167625": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 11,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 11
+          }
+        }
+      },
       "they-accused-the-rail-bridge-blacksmith-of-swapping-signal-lamp-154928064": {
         "facebook": {
           "human": 1,
@@ -5502,17 +5513,6 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 15
-          }
-        }
-      },
-      "they-accused-the-cannery-scale-maker-of-rigging-the-sardine-catc-155167625": {
-        "facebook": {
-          "human": 0,
-          "bot": 0,
-          "preview": 11,
-          "uniqueVisitors": 0,
-          "referrers": {
-            "facebook.com": 11
           }
         }
       }
