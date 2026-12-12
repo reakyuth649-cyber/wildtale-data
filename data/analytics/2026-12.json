@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T22:19:49.362Z",
+  "updatedAt": "2026-12-12T22:24:49.863Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6519,12 +6519,12 @@
       },
       "my-mom-accidentally-sent-a-4-minute-voice-message-about-me-to-th-247325706": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
           "preview": 25,
-          "uniqueVisitors": 0,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 26
           }
         }
       },
@@ -6891,10 +6891,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -7148,7 +7148,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 83,
+      "humanUniqueVisitors": 84,
       "botUniqueVisitors": 0
     }
   }
