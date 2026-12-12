@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T13:44:45.162Z",
+  "updatedAt": "2026-12-12T13:49:47.562Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6186,16 +6186,16 @@
     "2026-12-12": {
       "they-blamed-the-dairy-copper-boiler-smith-for-scorched-milk-chur-201673234": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 60,
-          "uniqueVisitors": 1,
+          "preview": 61,
+          "uniqueVisitors": 2,
           "referrers": {
-            "m.facebook.com": 1,
-            "facebook.com": 60
+            "m.facebook.com": 2,
+            "facebook.com": 61
           },
           "utms": {
-            "fb/paid/120253600175440394": 1
+            "fb/paid/120253600175440394": 2
           }
         }
       },
@@ -6644,10 +6644,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 21,
+            "facebook.com": 22,
             "m.facebook.com": 1
           }
         }
@@ -6660,6 +6660,18 @@
           "uniqueVisitors": 1,
           "referrers": {
             "lm.facebook.com": 1
+          }
+        }
+      },
+      "my-daughter-was-being-bullied-at-school-when-i-walked-into-the-c-283139963": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 13,
+            "m.facebook.com": 1
           }
         }
       }
@@ -6691,7 +6703,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 43,
+      "humanUniqueVisitors": 45,
       "botUniqueVisitors": 0
     }
   }
