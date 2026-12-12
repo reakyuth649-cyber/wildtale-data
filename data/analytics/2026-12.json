@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T22:49:49.585Z",
+  "updatedAt": "2026-12-12T22:54:51.263Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6947,10 +6947,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 25,
+          "preview": 26,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 27
+            "facebook.com": 28
           }
         }
       },
@@ -6969,10 +6969,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -7022,12 +7022,12 @@
       },
       "i-called-my-cleaner-sister-worthless-what-did-aunt-know-9-308030046": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 16,
-          "uniqueVisitors": 0,
+          "preview": 17,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 18
           }
         }
       },
@@ -7046,10 +7046,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
@@ -7148,7 +7148,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 87,
+      "humanUniqueVisitors": 88,
       "botUniqueVisitors": 0
     }
   }
