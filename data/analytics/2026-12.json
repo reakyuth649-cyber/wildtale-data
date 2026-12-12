@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T21:39:49.862Z",
+  "updatedAt": "2026-12-12T21:44:50.462Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6947,10 +6947,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -6980,10 +6980,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19
           }
         }
       },
@@ -7099,12 +7099,12 @@
       },
       "my-husband-planned-a-50-million-funeral-he-never-checked-the-led-309312784": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 15,
-          "uniqueVisitors": 1,
+          "preview": 17,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 19
           }
         }
       },
@@ -7148,7 +7148,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 80,
+      "humanUniqueVisitors": 81,
       "botUniqueVisitors": 0
     }
   }
