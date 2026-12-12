@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T14:04:46.562Z",
+  "updatedAt": "2026-12-12T14:09:48.262Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6630,13 +6630,13 @@
       },
       "my-ex-wife-and-i-pretend-to-get-along-for-our-daughter-s-birthda-273953852": {
         "facebook": {
-          "human": 3,
+          "human": 4,
           "bot": 0,
-          "preview": 20,
-          "uniqueVisitors": 3,
+          "preview": 21,
+          "uniqueVisitors": 4,
           "referrers": {
-            "facebook.com": 22,
-            "lm.facebook.com": 1
+            "facebook.com": 23,
+            "lm.facebook.com": 2
           }
         }
       },
@@ -6703,7 +6703,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 46,
+      "humanUniqueVisitors": 47,
       "botUniqueVisitors": 0
     }
   }
