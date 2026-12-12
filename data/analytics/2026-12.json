@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T03:04:45.663Z",
+  "updatedAt": "2026-12-12T03:09:42.837Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6380,10 +6380,43 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 19,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 21
+          }
+        }
+      },
+      "my-brother-asked-to-borrow-5-000-and-wouldn-t-say-why-i-said-no-244557443": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 17,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 17
+          }
+        }
+      },
+      "the-candle-dipping-vat-and-the-missing-wicks-207158567": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "i-bought-my-late-father-s-old-truck-back-from-a-stranger-under-t-244902344": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
