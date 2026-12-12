@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T22:09:50.463Z",
+  "updatedAt": "2026-12-12T22:19:49.362Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6835,10 +6835,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -6879,10 +6879,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 23,
+            "facebook.com": 24,
             "lm.facebook.com": 1
           }
         }
@@ -6945,12 +6945,12 @@
       },
       "i-told-my-son-to-leave-then-learned-where-his-4-200-went-307142327": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 21,
-          "uniqueVisitors": 1,
+          "preview": 23,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 25
           }
         }
       },
@@ -7057,10 +7057,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23
           }
         }
       },
@@ -7148,7 +7148,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 82,
+      "humanUniqueVisitors": 83,
       "botUniqueVisitors": 0
     }
   }
