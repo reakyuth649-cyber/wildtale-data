@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T03:44:43.134Z",
+  "updatedAt": "2026-12-12T03:49:46.463Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6246,24 +6246,26 @@
       },
       "a-stranger-handed-me-an-envelope-at-my-father-s-funeral-my-mothe-239617344": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 17,
-          "uniqueVisitors": 0,
+          "preview": 18,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18,
+            "l.facebook.com": 1
           }
         }
       },
       "my-sister-told-me-not-to-come-to-her-wedding-because-i-d-ruin-th-239764941": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 17,
-          "uniqueVisitors": 2,
+          "preview": 19,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 18,
-            "m.facebook.com": 1
+            "facebook.com": 20,
+            "m.facebook.com": 1,
+            "l.facebook.com": 1
           }
         }
       },
@@ -6489,10 +6491,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 17,
+          "preview": 19,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 19
+          }
+        }
+      },
+      "my-husband-s-parents-refused-to-come-to-our-wedding-because-i-m-247102045": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 18
           }
         }
       }
@@ -6524,7 +6537,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 12,
+      "humanUniqueVisitors": 14,
       "botUniqueVisitors": 0
     }
   }
