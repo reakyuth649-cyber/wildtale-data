@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T01:59:43.256Z",
+  "updatedAt": "2026-12-12T02:19:43.362Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6256,12 +6256,13 @@
       },
       "my-sister-told-me-not-to-come-to-her-wedding-because-i-d-ruin-th-239764941": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 16,
-          "uniqueVisitors": 1,
+          "preview": 17,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18,
+            "m.facebook.com": 1
           }
         }
       }
@@ -6293,7 +6294,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 2,
+      "humanUniqueVisitors": 3,
       "botUniqueVisitors": 0
     }
   }
