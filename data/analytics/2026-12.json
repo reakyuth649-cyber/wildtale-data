@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T22:59:51.563Z",
+  "updatedAt": "2026-12-12T23:04:50.962Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6925,10 +6925,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -6990,12 +6990,12 @@
       },
       "my-parents-demanded-480-000-but-one-military-document-changed-ev-307618769": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 19,
-          "uniqueVisitors": 1,
+          "preview": 20,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 22
           }
         }
       },
@@ -7012,12 +7012,12 @@
       },
       "my-aunt-left-me-120-000-and-one-strange-condition-what-was-she-h-307870466": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 19,
-          "uniqueVisitors": 2,
+          "preview": 21,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 24
           }
         }
       },
@@ -7036,10 +7036,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -7069,10 +7069,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -7149,7 +7149,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 90,
+      "humanUniqueVisitors": 92,
       "botUniqueVisitors": 0
     }
   }
