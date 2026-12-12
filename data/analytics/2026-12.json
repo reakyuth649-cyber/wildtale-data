@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T08:44:46.862Z",
+  "updatedAt": "2026-12-12T08:49:46.662Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6386,10 +6386,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 25,
+          "preview": 26,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 26
           }
         }
       },
@@ -6554,8 +6554,19 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 17,
           "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 18
+          }
+        }
+      },
+      "i-skipped-my-son-s-cello-recital-for-a-work-dinner-six-weeks-lat-265233094": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 15
           }
