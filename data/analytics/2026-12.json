@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T13:29:46.262Z",
+  "updatedAt": "2026-12-12T13:39:48.262Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6630,23 +6630,24 @@
       },
       "my-ex-wife-and-i-pretend-to-get-along-for-our-daughter-s-birthda-273953852": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 18,
-          "uniqueVisitors": 0,
+          "preview": 19,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19,
+            "lm.facebook.com": 1
           }
         }
       },
       "my-husband-made-a-spreadsheet-to-prove-he-does-47-of-the-housewo-274361311": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 18,
-          "uniqueVisitors": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 21
           }
         }
       },
@@ -6689,7 +6690,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 39,
+      "humanUniqueVisitors": 41,
       "botUniqueVisitors": 0
     }
   }
