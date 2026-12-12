@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T03:34:43.198Z",
+  "updatedAt": "2026-12-12T03:39:47.262Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6425,10 +6425,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 24,
+          "preview": 25,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 25
           }
         }
       },
@@ -6447,10 +6447,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 25,
+          "preview": 27,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 27
           }
         },
         "direct": {
@@ -6467,10 +6467,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 23,
+          "preview": 25,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 25
+          }
+        }
+      },
+      "my-husband-told-our-17-year-old-daughter-to-leave-home-i-packed-246498219": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -6502,7 +6513,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 11,
+      "humanUniqueVisitors": 12,
       "botUniqueVisitors": 0
     }
   }
