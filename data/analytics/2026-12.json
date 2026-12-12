@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T22:24:49.863Z",
+  "updatedAt": "2026-12-12T22:29:47.514Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6519,12 +6519,12 @@
       },
       "my-mom-accidentally-sent-a-4-minute-voice-message-about-me-to-th-247325706": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
           "preview": 25,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 26
+            "facebook.com": 27
           }
         }
       },
@@ -6891,22 +6891,22 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 17,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
       "my-husband-quit-his-job-for-my-inheritance-before-hearing-one-qu-306554779": {
         "facebook": {
-          "human": 4,
+          "human": 5,
           "bot": 0,
-          "preview": 26,
-          "uniqueVisitors": 3,
+          "preview": 27,
+          "uniqueVisitors": 4,
           "referrers": {
-            "facebook.com": 27,
-            "lm.facebook.com": 3
+            "facebook.com": 28,
+            "lm.facebook.com": 4
           }
         }
       },
@@ -6947,10 +6947,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 23,
+          "preview": 24,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 25
+            "facebook.com": 26
           }
         }
       },
@@ -7148,7 +7148,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 84,
+      "humanUniqueVisitors": 85,
       "botUniqueVisitors": 0
     }
   }
