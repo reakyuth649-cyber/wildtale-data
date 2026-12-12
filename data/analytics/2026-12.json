@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T03:49:46.463Z",
+  "updatedAt": "2026-12-12T03:54:44.862Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6234,13 +6234,13 @@
       },
       "my-parents-told-me-to-sell-my-house-so-my-brother-could-have-a-f-239474835": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 25,
-          "uniqueVisitors": 1,
+          "preview": 26,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 25,
-            "lm.facebook.com": 1
+            "facebook.com": 26,
+            "lm.facebook.com": 2
           }
         }
       },
@@ -6502,10 +6502,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 24,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 24
+          }
+        }
+      },
+      "my-mom-accidentally-sent-a-4-minute-voice-message-about-me-to-th-247325706": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 19,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 19
           }
         }
       }
@@ -6537,7 +6548,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 14,
+      "humanUniqueVisitors": 15,
       "botUniqueVisitors": 0
     }
   }
