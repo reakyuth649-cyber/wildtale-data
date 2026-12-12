@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T22:39:50.662Z",
+  "updatedAt": "2026-12-12T22:44:50.462Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6857,10 +6857,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -6889,12 +6889,12 @@
       },
       "i-kept-a-freezing-boy-warm-on-my-bus-in-1986-and-he-returned-for-306380411": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 18,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 21
           }
         }
       },
