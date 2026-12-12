@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T03:24:45.362Z",
+  "updatedAt": "2026-12-12T03:29:43.195Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6447,10 +6447,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 22
           }
         },
         "direct": {
@@ -6460,6 +6460,17 @@
           "uniqueVisitors": 1,
           "referrers": {
             "(direct)": 1
+          }
+        }
+      },
+      "my-mother-in-law-knitted-christmas-sweaters-for-every-single-per-246097618": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
