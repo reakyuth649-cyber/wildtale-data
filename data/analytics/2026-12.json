@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T14:39:45.108Z",
+  "updatedAt": "2026-12-12T14:44:45.203Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6701,10 +6701,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
           }
         }
       },
@@ -6712,21 +6712,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
       "my-mom-became-the-lunch-lady-at-my-high-school-and-i-was-mortifi-286299648": {
         "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "my-sister-named-me-guardian-of-her-4-year-old-son-in-her-will-i-286407655": {
+        "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 1,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 1
+            "facebook.com": 18
           }
         }
       }
@@ -6758,7 +6769,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 48,
+      "humanUniqueVisitors": 49,
       "botUniqueVisitors": 0
     }
   }
