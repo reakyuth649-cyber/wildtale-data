@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T20:04:49.364Z",
+  "updatedAt": "2026-12-12T20:09:51.562Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6846,10 +6846,32 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 17,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 18
+          }
+        }
+      },
+      "i-gave-up-my-newborn-daughter-after-my-wife-died-then-saw-her-se-305721949": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 15
+          }
+        }
+      },
+      "my-father-said-he-was-broke-after-matching-my-sister-then-handed-306003447": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
@@ -6881,7 +6903,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 62,
+      "humanUniqueVisitors": 64,
       "botUniqueVisitors": 0
     }
   }
