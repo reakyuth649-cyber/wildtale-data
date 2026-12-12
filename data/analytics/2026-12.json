@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T19:19:50.362Z",
+  "updatedAt": "2026-12-12T19:49:49.562Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6819,6 +6819,17 @@
             "facebook.com": 15
           }
         }
+      },
+      "my-husband-locked-me-out-of-our-bank-accounts-then-i-checked-the-302326136": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
       }
     }
   },
@@ -6848,7 +6859,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 59,
+      "humanUniqueVisitors": 60,
       "botUniqueVisitors": 0
     }
   }
