@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T01:29:42.462Z",
+  "updatedAt": "2026-12-12T01:34:43.262Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6188,11 +6188,11 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 32,
+          "preview": 36,
           "uniqueVisitors": 1,
           "referrers": {
             "m.facebook.com": 1,
-            "facebook.com": 32
+            "facebook.com": 36
           },
           "utms": {
             "fb/paid/120253600175440394": 1
@@ -6218,6 +6218,17 @@
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 1
+          }
+        }
+      },
+      "__page__:/": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 6,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 6
           }
         }
       }
