@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T03:54:44.862Z",
+  "updatedAt": "2026-12-12T03:59:45.863Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6317,10 +6317,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
@@ -6513,10 +6513,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 19,
+          "preview": 24,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 24
+          }
+        }
+      },
+      "the-mapmaker-s-daughter-and-the-map-that-drew-itself-247784975": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
