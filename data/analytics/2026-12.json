@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T11:29:45.563Z",
+  "updatedAt": "2026-12-12T12:39:48.662Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6607,12 +6607,13 @@
       },
       "my-mother-never-spoke-english-so-i-translated-everything-for-her-273227206": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 20,
-          "uniqueVisitors": 1,
+          "preview": 21,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22,
+            "l.facebook.com": 1
           }
         }
       },
@@ -6677,7 +6678,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 35,
+      "humanUniqueVisitors": 36,
       "botUniqueVisitors": 0
     }
   }
