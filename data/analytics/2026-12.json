@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T08:54:44.619Z",
+  "updatedAt": "2026-12-12T08:59:47.362Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6571,6 +6571,28 @@
             "facebook.com": 19
           }
         }
+      },
+      "i-brought-my-best-friend-as-my-fake-husband-to-my-family-reunion-265595555": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-son-was-suspended-for-punching-a-classmate-then-a-boy-i-d-nev-265721956": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
       }
     }
   },
@@ -6600,7 +6622,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 30,
+      "humanUniqueVisitors": 32,
       "botUniqueVisitors": 0
     }
   }
