@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T20:39:51.162Z",
+  "updatedAt": "2026-12-12T20:44:47.162Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6877,12 +6877,13 @@
       },
       "my-parents-threw-me-out-at-sixteen-then-claimed-my-uncle-s-fortu-306130260": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 20,
-          "uniqueVisitors": 1,
+          "preview": 22,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 23,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -6989,10 +6990,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 18,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 20
           }
         }
       },
@@ -7000,10 +7001,43 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
+          }
+        }
+      },
+      "my-aunt-left-me-120-000-and-one-strange-condition-what-was-she-h-307870466": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "i-called-my-cleaner-sister-worthless-what-did-aunt-know-9-308030046": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "my-mother-called-me-worthless-after-spending-1-million-then-her-308173082": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
@@ -7035,7 +7069,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 70,
+      "humanUniqueVisitors": 72,
       "botUniqueVisitors": 0
     }
   }
