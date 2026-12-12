@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T22:54:51.263Z",
+  "updatedAt": "2026-12-12T22:59:51.563Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6945,12 +6945,13 @@
       },
       "i-told-my-son-to-leave-then-learned-where-his-4-200-went-307142327": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 26,
-          "uniqueVisitors": 2,
+          "preview": 28,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 28
+            "facebook.com": 30,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -6969,10 +6970,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -7022,12 +7023,12 @@
       },
       "i-called-my-cleaner-sister-worthless-what-did-aunt-know-9-308030046": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 17,
-          "uniqueVisitors": 1,
+          "preview": 18,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 20
           }
         }
       },
@@ -7148,7 +7149,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 88,
+      "humanUniqueVisitors": 90,
       "botUniqueVisitors": 0
     }
   }
