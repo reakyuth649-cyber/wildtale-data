@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T20:59:50.962Z",
+  "updatedAt": "2026-12-12T21:04:50.763Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7068,21 +7068,43 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
       "my-son-s-dna-test-exposed-a-42-000-secret-but-not-the-one-i-expe-308983705": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 13,
-          "uniqueVisitors": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 16
+          }
+        }
+      },
+      "grandma-left-me-a-4-5-million-plant-why-did-my-parents-sue-9-309083623": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-husband-planned-a-50-million-funeral-he-never-checked-the-led-309312784": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -7114,7 +7136,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 75,
+      "humanUniqueVisitors": 77,
       "botUniqueVisitors": 0
     }
   }
