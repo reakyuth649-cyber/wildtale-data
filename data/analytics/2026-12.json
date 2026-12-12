@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T15:34:46.862Z",
+  "updatedAt": "2026-12-12T15:39:46.462Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6745,10 +6745,21 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 29,
+          "preview": 30,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 30
+            "facebook.com": 31
+          }
+        }
+      },
+      "the-porch-on-maple-street-how-my-husband-s-simple-habit-saved-my-748328767": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "lm.facebook.com": 1
           }
         }
       }
@@ -6780,7 +6791,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 51,
+      "humanUniqueVisitors": 52,
       "botUniqueVisitors": 0
     }
   }
