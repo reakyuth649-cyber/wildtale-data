@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T20:44:47.162Z",
+  "updatedAt": "2026-12-12T20:49:49.362Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6900,12 +6900,13 @@
       },
       "my-husband-quit-his-job-for-my-inheritance-before-hearing-one-qu-306554779": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 19,
-          "uniqueVisitors": 1,
+          "preview": 21,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 22,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -7012,10 +7013,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 13,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
@@ -7023,10 +7024,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 16
           }
         }
       },
@@ -7034,10 +7035,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 16
+          }
+        }
+      },
+      "she-died-at-82-with-no-family-but-left-me-her-biggest-secret-9-308255766": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "mia-took-the-840-000-house-but-she-couldn-t-take-what-was-buried-308384963": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -7069,7 +7092,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 72,
+      "humanUniqueVisitors": 75,
       "botUniqueVisitors": 0
     }
   }
