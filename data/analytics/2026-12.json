@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T08:39:44.262Z",
+  "updatedAt": "2026-12-12T08:44:46.862Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6188,11 +6188,11 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 36,
+          "preview": 60,
           "uniqueVisitors": 1,
           "referrers": {
             "m.facebook.com": 1,
-            "facebook.com": 36
+            "facebook.com": 60
           },
           "utms": {
             "fb/paid/120253600175440394": 1
@@ -6549,6 +6549,17 @@
             "facebook.com": 1
           }
         }
+      },
+      "my-cousin-won-a-baking-championship-with-our-grandmother-s-secre-264858449": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
       }
     }
   },
@@ -6578,7 +6589,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 29,
+      "humanUniqueVisitors": 30,
       "botUniqueVisitors": 0
     }
   }
