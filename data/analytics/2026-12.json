@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T21:34:48.662Z",
+  "updatedAt": "2026-12-12T21:39:49.862Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6902,10 +6902,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 23,
+            "facebook.com": 24,
             "lm.facebook.com": 1
           }
         }
@@ -6978,12 +6978,12 @@
       },
       "she-called-my-kitchen-unsafe-but-i-found-a-42-000-secret-12-307523841": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
           "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
