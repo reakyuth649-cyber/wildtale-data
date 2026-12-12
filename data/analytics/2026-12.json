@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T15:49:49.162Z",
+  "updatedAt": "2026-12-12T15:59:48.936Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6642,13 +6642,14 @@
       },
       "my-husband-made-a-spreadsheet-to-prove-he-does-47-of-the-housewo-274361311": {
         "facebook": {
-          "human": 2,
+          "human": 4,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 2,
+          "preview": 23,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 23,
-            "m.facebook.com": 1
+            "facebook.com": 24,
+            "m.facebook.com": 1,
+            "l.facebook.com": 2
           }
         }
       },
@@ -6791,7 +6792,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 52,
+      "humanUniqueVisitors": 53,
       "botUniqueVisitors": 0
     }
   }
