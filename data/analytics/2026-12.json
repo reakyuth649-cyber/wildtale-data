@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T02:19:43.362Z",
+  "updatedAt": "2026-12-12T02:29:43.219Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6265,6 +6265,17 @@
             "m.facebook.com": 1
           }
         }
+      },
+      "my-grandmother-left-her-restaurant-to-me-not-to-my-aunt-who-ran-242375063": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
       }
     }
   },
@@ -6294,7 +6305,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 3,
+      "humanUniqueVisitors": 4,
       "botUniqueVisitors": 0
     }
   }
