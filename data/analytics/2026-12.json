@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T16:44:47.163Z",
+  "updatedAt": "2026-12-12T16:49:47.965Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6700,12 +6700,12 @@
       },
       "my-brother-in-law-accused-me-of-stealing-48-000-from-our-family-286057083": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 18,
-          "uniqueVisitors": 0,
+          "preview": 19,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 20
           }
         }
       },
@@ -6713,10 +6713,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -6724,10 +6724,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 19,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -6746,10 +6746,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 49,
+          "preview": 50,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 50
+            "facebook.com": 51
           }
         }
       },
@@ -6768,10 +6768,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 20
           }
         }
       }
@@ -6803,7 +6803,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 53,
+      "humanUniqueVisitors": 54,
       "botUniqueVisitors": 0
     }
   }
