@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T03:14:43.232Z",
+  "updatedAt": "2026-12-12T03:19:44.562Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6413,10 +6413,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 17,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 22
           }
         }
       },
@@ -6424,10 +6424,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 18
+          }
+        }
+      },
+      "my-aunt-demanded-i-pay-60-000-for-my-cousin-s-wedding-because-i-245433659": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
           }
         }
       }
@@ -6459,7 +6470,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 8,
+      "humanUniqueVisitors": 9,
       "botUniqueVisitors": 0
     }
   }
