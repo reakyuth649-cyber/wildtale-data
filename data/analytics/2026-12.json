@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T23:04:50.962Z",
+  "updatedAt": "2026-12-12T23:09:49.362Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6866,12 +6866,12 @@
       },
       "my-father-said-he-was-broke-after-matching-my-sister-then-handed-306003447": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 15,
-          "uniqueVisitors": 1,
+          "preview": 16,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 18
           }
         }
       },
@@ -6970,10 +6970,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 23
           }
         }
       },
@@ -7047,10 +7047,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 17,
+          "preview": 18,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19
           }
         }
       },
@@ -7058,10 +7058,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 24
           }
         }
       },
@@ -7069,10 +7069,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -7089,12 +7089,12 @@
       },
       "grandma-left-me-a-4-5-million-plant-why-did-my-parents-sue-9-309083623": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 16,
-          "uniqueVisitors": 1,
+          "preview": 17,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 19
           }
         }
       },
@@ -7149,7 +7149,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 92,
+      "humanUniqueVisitors": 94,
       "botUniqueVisitors": 0
     }
   }
