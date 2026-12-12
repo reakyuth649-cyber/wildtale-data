@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T20:54:51.662Z",
+  "updatedAt": "2026-12-12T20:59:50.962Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6902,10 +6902,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 22,
+            "facebook.com": 23,
             "lm.facebook.com": 1
           }
         }
@@ -7061,6 +7061,28 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 21
+          }
+        }
+      },
+      "my-husband-inherited-9-million-and-kicked-me-out-what-did-his-un-308484399": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "my-son-s-dna-test-exposed-a-42-000-secret-but-not-the-one-i-expe-308983705": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
