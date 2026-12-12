@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T05:59:48.762Z",
+  "updatedAt": "2026-12-12T06:04:46.262Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6316,13 +6316,14 @@
       },
       "my-father-skipped-my-wedding-with-a-one-line-text-at-the-recepti-243021188": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 24,
-          "uniqueVisitors": 2,
+          "preview": 25,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 25,
-            "lm.facebook.com": 1
+            "facebook.com": 26,
+            "lm.facebook.com": 1,
+            "l.facebook.com": 1
           }
         }
       },
@@ -6564,7 +6565,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 24,
+      "humanUniqueVisitors": 25,
       "botUniqueVisitors": 0
     }
   }
