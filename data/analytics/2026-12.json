@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T21:44:50.462Z",
+  "updatedAt": "2026-12-12T21:49:50.344Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6900,13 +6900,13 @@
       },
       "my-husband-quit-his-job-for-my-inheritance-before-hearing-one-qu-306554779": {
         "facebook": {
-          "human": 2,
+          "human": 4,
           "bot": 0,
-          "preview": 23,
-          "uniqueVisitors": 2,
+          "preview": 25,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 24,
-            "lm.facebook.com": 1
+            "facebook.com": 26,
+            "lm.facebook.com": 3
           }
         }
       },
@@ -7057,10 +7057,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -7148,7 +7148,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 81,
+      "humanUniqueVisitors": 82,
       "botUniqueVisitors": 0
     }
   }
