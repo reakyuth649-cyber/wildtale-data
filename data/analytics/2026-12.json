@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T19:59:48.762Z",
+  "updatedAt": "2026-12-12T20:04:49.364Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6841,6 +6841,17 @@
             "facebook.com": 21
           }
         }
+      },
+      "i-stopped-sending-my-mother-in-law-65-000-a-month-after-signing-305342271": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
       }
     }
   },
@@ -6870,7 +6881,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 61,
+      "humanUniqueVisitors": 62,
       "botUniqueVisitors": 0
     }
   }
