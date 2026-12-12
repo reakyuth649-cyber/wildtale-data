@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T22:44:50.462Z",
+  "updatedAt": "2026-12-12T22:49:49.585Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6980,10 +6980,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 18,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -7033,12 +7033,12 @@
       },
       "my-mother-called-me-worthless-after-spending-1-million-then-her-308173082": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 18,
-          "uniqueVisitors": 0,
+          "preview": 19,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 20
           }
         }
       },
@@ -7148,7 +7148,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 86,
+      "humanUniqueVisitors": 87,
       "botUniqueVisitors": 0
     }
   }
