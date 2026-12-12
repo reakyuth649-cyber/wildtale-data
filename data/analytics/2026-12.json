@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T03:19:44.562Z",
+  "updatedAt": "2026-12-12T03:24:45.362Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6234,12 +6234,13 @@
       },
       "my-parents-told-me-to-sell-my-house-so-my-brother-could-have-a-f-239474835": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 0,
+          "preview": 24,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 24,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -6369,10 +6370,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 17
           }
         }
       },
@@ -6424,10 +6425,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 18,
+          "preview": 24,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 24
           }
         }
       },
@@ -6435,10 +6436,30 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 22
+          }
+        }
+      },
+      "my-daughter-s-teacher-called-me-in-over-a-drawing-the-man-standi-245661377": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        },
+        "direct": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "(direct)": 1
           }
         }
       }
@@ -6470,7 +6491,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 9,
+      "humanUniqueVisitors": 11,
       "botUniqueVisitors": 0
     }
   }
