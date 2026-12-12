@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T19:04:48.015Z",
+  "updatedAt": "2026-12-12T19:09:45.837Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6766,12 +6766,13 @@
       },
       "my-neighbor-sent-me-14-angry-notes-about-my-son-s-drumming-when-293762718": {
         "facebook": {
-          "human": 0,
+          "human": 2,
           "bot": 0,
-          "preview": 29,
-          "uniqueVisitors": 0,
+          "preview": 30,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 29
+            "facebook.com": 31,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -6807,6 +6808,17 @@
             "facebook.com": 21
           }
         }
+      },
+      "my-son-in-law-locked-my-daughter-and-baby-in-a-hot-car-forgettin-301993804": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
       }
     }
   },
@@ -6836,7 +6848,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 56,
+      "humanUniqueVisitors": 58,
       "botUniqueVisitors": 0
     }
   }
