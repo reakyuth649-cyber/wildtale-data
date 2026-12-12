@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T01:39:45.363Z",
+  "updatedAt": "2026-12-12T01:44:43.301Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6236,10 +6236,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 14
+          }
+        }
+      },
+      "a-stranger-handed-me-an-envelope-at-my-father-s-funeral-my-mothe-239617344": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
