@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T06:24:44.662Z",
+  "updatedAt": "2026-12-12T06:29:45.762Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6429,12 +6429,13 @@
       },
       "my-parents-turned-my-childhood-bedroom-into-a-nursery-without-te-245190925": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 33,
-          "uniqueVisitors": 0,
+          "preview": 35,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 33
+            "facebook.com": 35,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -6474,10 +6475,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 30,
+          "preview": 31,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 31,
+            "facebook.com": 32,
             "l.facebook.com": 1
           }
         }
@@ -6565,7 +6566,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 25,
+      "humanUniqueVisitors": 26,
       "botUniqueVisitors": 0
     }
   }
