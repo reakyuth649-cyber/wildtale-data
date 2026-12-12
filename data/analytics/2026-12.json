@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T16:39:46.162Z",
+  "updatedAt": "2026-12-12T16:44:47.163Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6746,10 +6746,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 43,
+          "preview": 49,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 44
+            "facebook.com": 50
           }
         }
       },
@@ -6761,6 +6761,17 @@
           "uniqueVisitors": 1,
           "referrers": {
             "lm.facebook.com": 1
+          }
+        }
+      },
+      "my-neighbor-sent-me-14-angry-notes-about-my-son-s-drumming-when-293762718": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
