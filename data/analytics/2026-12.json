@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T02:44:43.205Z",
+  "updatedAt": "2026-12-12T02:49:45.101Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6303,10 +6303,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 22
           }
         }
       },
@@ -6314,10 +6314,43 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 16
+          }
+        }
+      },
+      "my-teenage-son-started-selling-all-his-things-when-i-followed-hi-243419762": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "my-stepdaughter-hasn-t-called-me-anything-but-jess-for-3-years-w-243513882": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 20
+          }
+        }
+      },
+      "my-78-year-old-grandfather-said-he-was-going-fishing-every-thurs-243673013": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
@@ -6349,7 +6382,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 6,
+      "humanUniqueVisitors": 8,
       "botUniqueVisitors": 0
     }
   }
