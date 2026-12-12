@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T02:39:43.662Z",
+  "updatedAt": "2026-12-12T02:44:43.205Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6292,8 +6292,30 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 16,
           "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "my-twin-sister-hadn-t-spoken-to-me-in-9-years-then-my-12-year-ol-243203149": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "my-father-skipped-my-wedding-with-a-one-line-text-at-the-recepti-243021188": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 15
           }
@@ -6327,7 +6349,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 4,
+      "humanUniqueVisitors": 6,
       "botUniqueVisitors": 0
     }
   }
