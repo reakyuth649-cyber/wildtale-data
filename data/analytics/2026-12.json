@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T20:34:47.163Z",
+  "updatedAt": "2026-12-12T20:39:51.162Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6967,10 +6967,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
@@ -6978,10 +6978,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-parents-demanded-480-000-but-one-military-document-changed-ev-307618769": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 19
+          }
+        }
+      },
+      "my-daughter-died-at-18-why-did-noah-s-father-wait-a-decade-3-307757353": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -7013,7 +7035,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 68,
+      "humanUniqueVisitors": 70,
       "botUniqueVisitors": 0
     }
   }
