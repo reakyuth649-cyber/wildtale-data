@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T23:09:49.362Z",
+  "updatedAt": "2026-12-12T23:14:50.296Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -6925,10 +6925,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 17,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 18
           }
         }
       },
@@ -7036,10 +7036,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22
           }
         }
       },
@@ -7058,10 +7058,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 23,
+          "preview": 24,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 25
           }
         }
       },
@@ -7089,12 +7089,13 @@
       },
       "grandma-left-me-a-4-5-million-plant-why-did-my-parents-sue-9-309083623": {
         "facebook": {
-          "human": 2,
+          "human": 4,
           "bot": 0,
           "preview": 17,
-          "uniqueVisitors": 2,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 19
+            "facebook.com": 20,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -7149,7 +7150,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-12": {
-      "humanUniqueVisitors": 94,
+      "humanUniqueVisitors": 95,
       "botUniqueVisitors": 0
     }
   }
