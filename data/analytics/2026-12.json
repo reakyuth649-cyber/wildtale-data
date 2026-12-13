@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T01:29:50.762Z",
+  "updatedAt": "2026-12-13T01:59:48.163Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7158,6 +7158,17 @@
         }
       },
       "my-dad-bought-his-first-home-for-3-200-then-he-saw-my-410-000-re-307408631": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "my-wife-claimed-our-newborn-son-until-i-checked-the-dna-paper-306944414": {
         "facebook": {
           "human": 0,
           "bot": 0,
