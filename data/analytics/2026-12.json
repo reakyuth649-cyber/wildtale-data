@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T16:31:20.264Z",
+  "updatedAt": "2026-12-13T16:36:21.064Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7592,10 +7592,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -7603,10 +7603,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
@@ -7614,10 +7614,22 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 22
+          }
+        }
+      },
+      "the-indigo-dye-vat-rake-and-the-streaked-linen-bolts-379572032": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14,
+            "m.facebook.com": 1
           }
         }
       }
@@ -7653,7 +7665,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 23,
+      "humanUniqueVisitors": 24,
       "botUniqueVisitors": 0
     }
   }
