@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T13:11:24.063Z",
+  "updatedAt": "2026-12-13T14:26:21.066Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7244,6 +7244,39 @@
             "facebook.com": 23
           }
         }
+      },
+      "my-husband-told-me-his-parents-died-when-he-was-19-then-a-letter-371637399": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-identical-twin-and-i-swapped-jobs-for-a-day-to-settle-a-bet-b-371752210": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-dad-learned-to-use-facebook-and-accidentally-told-412-people-246837547": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "lm.facebook.com": 1
+          }
+        }
       }
     }
   },
@@ -7277,7 +7310,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 3,
+      "humanUniqueVisitors": 6,
       "botUniqueVisitors": 0
     }
   }
