@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T14:26:21.066Z",
+  "updatedAt": "2026-12-13T14:31:21.464Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7249,10 +7249,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 17
           }
         }
       },
@@ -7260,10 +7260,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 17,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 18
           }
         }
       },
@@ -7275,6 +7275,18 @@
           "uniqueVisitors": 1,
           "referrers": {
             "lm.facebook.com": 1
+          }
+        }
+      },
+      "i-auditioned-for-community-theater-at-67-and-got-the-lead-then-t-371853601": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15,
+            "m.facebook.com": 1
           }
         }
       }
@@ -7310,7 +7322,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 6,
+      "humanUniqueVisitors": 7,
       "botUniqueVisitors": 0
     }
   }
