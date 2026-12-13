@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T14:56:20.166Z",
+  "updatedAt": "2026-12-13T15:01:20.364Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7372,21 +7372,21 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
       "my-15-year-old-daughter-and-i-swapped-phones-for-a-week-to-settl-373603370": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 14,
-          "uniqueVisitors": 1,
+          "preview": 21,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 23
           }
         }
       }
@@ -7422,7 +7422,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 11,
+      "humanUniqueVisitors": 12,
       "botUniqueVisitors": 0
     }
   }
