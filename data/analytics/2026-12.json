@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T18:16:21.064Z",
+  "updatedAt": "2026-12-13T18:21:19.863Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7326,13 +7326,14 @@
       },
       "my-mother-with-dementia-started-calling-me-by-my-late-sister-s-n-372762747": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 1,
+          "preview": 24,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 22,
-            "m.facebook.com": 1
+            "facebook.com": 24,
+            "m.facebook.com": 1,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -7853,7 +7854,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 33,
+      "humanUniqueVisitors": 34,
       "botUniqueVisitors": 0
     }
   }
