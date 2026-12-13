@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T00:54:52.462Z",
+  "updatedAt": "2026-12-13T01:04:51.063Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7145,6 +7145,17 @@
             "facebook.com": 3
           }
         }
+      },
+      "she-died-at-82-with-no-family-but-left-me-her-biggest-secret-9-308255766": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 2,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 3
+          }
+        }
       }
     }
   },
@@ -7178,7 +7189,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 1,
+      "humanUniqueVisitors": 2,
       "botUniqueVisitors": 0
     }
   }
