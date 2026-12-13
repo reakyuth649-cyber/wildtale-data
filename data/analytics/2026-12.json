@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T15:01:20.364Z",
+  "updatedAt": "2026-12-13T15:06:23.064Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7280,12 +7280,12 @@
       },
       "i-auditioned-for-community-theater-at-67-and-got-the-lead-then-t-371853601": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 17,
-          "uniqueVisitors": 1,
+          "preview": 18,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 17,
+            "facebook.com": 19,
             "m.facebook.com": 1
           }
         }
@@ -7422,7 +7422,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 12,
+      "humanUniqueVisitors": 13,
       "botUniqueVisitors": 0
     }
   }
