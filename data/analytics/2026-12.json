@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T17:26:22.164Z",
+  "updatedAt": "2026-12-13T17:31:21.063Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7349,13 +7349,14 @@
       },
       "my-great-uncle-gave-us-a-wedding-gift-and-told-us-not-to-open-it-373194771": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
           "preview": 26,
-          "uniqueVisitors": 1,
+          "uniqueVisitors": 2,
           "referrers": {
             "facebook.com": 26,
-            "lm.facebook.com": 1
+            "lm.facebook.com": 1,
+            "l.facebook.com": 1
           }
         }
       },
@@ -7852,7 +7853,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 32,
+      "humanUniqueVisitors": 33,
       "botUniqueVisitors": 0
     }
   }
