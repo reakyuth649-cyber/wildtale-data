@@ -1,0 +1,72 @@
+{
+  "id": "story_377372636",
+  "numericId": 377372636,
+  "slug": "the-copper-boiler-sight-glass-and-the-missing-steam-pressure-377372636",
+  "title": "The Copper-Boiler Sight-Glass and the Missing Steam Pressure",
+  "excerpt": "When the river-packet steam engine at Pier Two lost head-pressure before morning cast-off, blame fell on veteran stoker-chief Vannak Touch—until a junior gauge-tally clerk checked the safety-valve seat and coal-bunker logs.",
+  "summary": "When the river-packet steam engine at Pier Two lost head-pressure before morning cast-off, blame fell on veteran stoker-chief Vannak Touch—until a junior gauge-tally clerk checked the safety-valve seat and coal-bunker logs.",
+  "author": "admin",
+  "category": "Full Story",
+  "image": "/assets/uploads/9842c86f8358a3f378caf67dc6d50c8d-1796633556453.jpg",
+  "thumbnail": "/assets/uploads/9842c86f8358a3f378caf67dc6d50c8d-1796633556453.jpg",
+  "readTime": "2 min read",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Act I: Low Gauge at Morning Whistle"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cool river mist curled around the iron hull when the main boiler needle at Pier Two hung twelve pounds short of sailing mark. By seven-thirty, the harbor clerk had penciled Vannak Touch's name beside the delay slip."
+    },
+    {
+      "type": "paragraph",
+      "text": "For thirty-three years Vannak had balanced grate drafts, cleaned water-tubes, and held steady steam across the river-packet fleet, often standing watch through heavy monsoon squalls so mail-boats cleared the bar on time. Yet with two morning runs stalled at the quay, quick doubts spread among the deckhands."
+    },
+    {
+      "type": "heading",
+      "text": "Act II: Valve Seats and Bunker Logs"
+    },
+    {
+      "type": "paragraph",
+      "text": "Junior gauge-tally clerk Sreyneath stayed behind after the morning blow-down to compare the coal-scoop entries against the pressure-log slips. The steam hadn't faded slowly from wet fuel; it dropped sharply right after the three-o'clock lantern round."
+    },
+    {
+      "type": "paragraph",
+      "text": "At the brass manifold beside Boiler Two, Sreyneath inspected the spring-loaded relief-valve cap and the upper drain-cock. A thin ring of hardened graphite paste mixed with fine brass-turnings had been pressed into the valve seat—holding the disc cracked open a fraction so live steam bled silently into the exhaust pipe."
+    },
+    {
+      "type": "heading",
+      "text": "Act III: The Carbon Slip by the Bunkers"
+    },
+    {
+      "type": "paragraph",
+      "text": "Later that morning, Sreyneath checked the bunker-office dispatch box where Narith—an agent pushing private charter-launch contracts—had logged emergency fuel quotes earlier in the week. Tucked beneath a damp coal manifest lay a carbon copy showing Narith had drawn 'fine brass-turnings' under a lathe-shop code, paired with a note urging the clerk to 'pin it on the old chief's rush before Friday.'"
+    },
+    {
+      "type": "paragraph",
+      "text": "A night watchman from the coal lighter confirmed seeing Narith crouch beside the Boiler Two manifold just after three that morning."
+    },
+    {
+      "type": "heading",
+      "text": "Act IV: Clearing the Name"
+    },
+    {
+      "type": "paragraph",
+      "text": "When the harbor inspectors gathered before noon, Sreyneath laid out the graphite-and-brass ring from the valve seat, the gauge-log comparison, and the carbon copy."
+    },
+    {
+      "type": "paragraph",
+      "text": "Within twenty minutes the relief-valve seat was wiped clean, a fresh firing on Boiler Two brought the needle right to the red mark, and Vannak Touch's spotless thirty-three-year record stood clear as packets cast off downriver."
+    }
+  ],
+  "status": "published",
+  "publishedDateLabel": "December 13, 2026",
+  "isoDate": "2026-12-13T15:56:01",
+  "publishedAt": "2026-12-13T15:56:01",
+  "createdBy": "admin",
+  "createdAt": "2026-12-13T15:56:01.788Z",
+  "updatedAt": "2026-12-13T15:56:03.751Z",
+  "createdAtMs": 1797177363751,
+  "updatedAtMs": 1797177363751
+}
