@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T00:19:51.462Z",
+  "updatedAt": "2026-12-13T00:54:52.462Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7134,6 +7134,17 @@
             "facebook.com": 1
           }
         }
+      },
+      "my-son-s-dna-test-exposed-a-42-000-secret-but-not-the-one-i-expe-308983705": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 2,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 3
+          }
+        }
       }
     }
   },
@@ -7167,7 +7178,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 0,
+      "humanUniqueVisitors": 1,
       "botUniqueVisitors": 0
     }
   }
