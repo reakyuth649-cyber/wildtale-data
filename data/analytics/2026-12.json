@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T15:16:19.655Z",
+  "updatedAt": "2026-12-13T15:56:20.150Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7383,10 +7383,32 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 21,
+          "preview": 22,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 24
+          }
+        }
+      },
+      "the-copper-dye-vat-and-the-faded-indigo-bolts-377090070": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-glassblower-s-annealing-kiln-and-the-cracked-lantern-globes-377259832": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
