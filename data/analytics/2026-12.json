@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-12T23:59:50.462Z",
+  "updatedAt": "2026-12-13T00:19:51.462Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7122,6 +7122,19 @@
           }
         }
       }
+    },
+    "2026-12-13": {
+      "my-husband-planned-a-50-million-funeral-he-never-checked-the-led-309312784": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      }
     }
   },
   "dayTotals": {
@@ -7151,6 +7164,10 @@
     },
     "2026-12-12": {
       "humanUniqueVisitors": 96,
+      "botUniqueVisitors": 0
+    },
+    "2026-12-13": {
+      "humanUniqueVisitors": 0,
       "botUniqueVisitors": 0
     }
   }
