@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T16:51:21.402Z",
+  "updatedAt": "2026-12-13T16:56:23.365Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7682,14 +7682,36 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 15
           }
         }
       },
       "the-salt-works-evaporator-scraper-and-the-caked-coarse-sea-salt-380401897": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 18
+          }
+        }
+      },
+      "the-candle-works-dipping-rack-and-the-sweating-tallow-tapers-380516229": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-soap-works-crutcher-paddle-and-the-streaked-castile-bars-380652488": {
         "facebook": {
           "human": 0,
           "bot": 0,
@@ -7700,7 +7722,18 @@
           }
         }
       },
-      "the-candle-works-dipping-rack-and-the-sweating-tallow-tapers-380516229": {
+      "the-glassworks-glory-hole-and-the-seed-bubbled-crown-glass-380754667": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-sawmill-sash-gang-and-the-wavy-teak-deck-planks-380866135": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -7743,7 +7776,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 27,
+      "humanUniqueVisitors": 29,
       "botUniqueVisitors": 0
     }
   }
