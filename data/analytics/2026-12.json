@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T15:56:20.150Z",
+  "updatedAt": "2026-12-13T16:01:20.364Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7394,21 +7394,54 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 16
           }
         }
       },
       "the-glassblower-s-annealing-kiln-and-the-cracked-lantern-globes-377259832": {
         "facebook": {
-          "human": 0,
+          "human": 1,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 17
+          }
+        }
+      },
+      "the-copper-boiler-sight-glass-and-the-missing-steam-pressure-377372636": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-copper-still-condenser-and-the-missing-camphor-yield-377454886": {
+        "facebook": {
+          "human": 1,
           "bot": 0,
           "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-observatory-transit-circle-and-the-drifting-meridian-mark-377546277": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 13,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 13
           }
         }
       }
@@ -7444,7 +7477,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 13,
+      "humanUniqueVisitors": 16,
       "botUniqueVisitors": 0
     }
   }
