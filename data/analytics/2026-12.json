@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T16:26:19.451Z",
+  "updatedAt": "2026-12-13T16:31:20.264Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7559,14 +7559,36 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 16,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 16
           }
         }
       },
       "the-candle-works-dipping-wheel-and-the-brittle-tallow-tapers-378941760": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 20,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 21
+          }
+        }
+      },
+      "the-tannery-drum-paddle-and-the-stiff-sole-leather-hides-379022155": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 16
+          }
+        }
+      },
+      "the-soap-boiler-crutcher-and-the-streaked-olive-oil-bars-379101148": {
         "facebook": {
           "human": 1,
           "bot": 0,
@@ -7577,25 +7599,25 @@
           }
         }
       },
-      "the-tannery-drum-paddle-and-the-stiff-sole-leather-hides-379022155": {
+      "the-glassworks-blowpipe-reglet-and-the-rippled-crown-panes-379235224": {
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 14
           }
         }
       },
-      "the-soap-boiler-crutcher-and-the-streaked-olive-oil-bars-379101148": {
+      "the-timber-sawmill-band-wheel-and-the-wavy-teak-planks-379315541": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 9,
-          "uniqueVisitors": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 9
+            "facebook.com": 16
           }
         }
       }
@@ -7631,7 +7653,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 22,
+      "humanUniqueVisitors": 23,
       "botUniqueVisitors": 0
     }
   }
