@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T06:36:21.989Z",
+  "updatedAt": "2026-12-13T06:41:21.864Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7213,6 +7213,17 @@
         }
       },
       "my-brother-in-law-accused-me-of-stealing-48-000-from-our-family-286057083": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "i-gave-up-my-newborn-daughter-after-my-wife-died-then-saw-her-se-305721949": {
         "facebook": {
           "human": 0,
           "bot": 0,
