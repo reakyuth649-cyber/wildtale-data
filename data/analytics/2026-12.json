@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T14:46:19.151Z",
+  "updatedAt": "2026-12-13T14:51:19.095Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7327,10 +7327,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 15,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15,
+            "facebook.com": 20,
             "m.facebook.com": 1
           }
         }
@@ -7339,10 +7339,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 18
+          }
+        }
+      },
+      "my-great-uncle-gave-us-a-wedding-gift-and-told-us-not-to-open-it-373194771": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "my-seven-year-old-was-cast-as-tree-number-three-in-the-school-pl-373319469": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
