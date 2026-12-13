@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T16:36:21.064Z",
+  "updatedAt": "2026-12-13T16:41:18.500Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7625,11 +7625,33 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 17,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 17,
+            "m.facebook.com": 1
+          }
+        }
+      },
+      "the-sugar-refinery-vacuum-pan-and-the-clumped-white-loaf-sugar-379819248": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14,
-            "m.facebook.com": 1
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-vinegar-works-generator-vats-and-the-cloudy-cider-vinegar-379926990": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 13
           }
         }
       }
@@ -7665,7 +7687,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 24,
+      "humanUniqueVisitors": 25,
       "botUniqueVisitors": 0
     }
   }
