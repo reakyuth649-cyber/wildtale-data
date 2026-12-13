@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T14:36:22.264Z",
+  "updatedAt": "2026-12-13T14:41:20.537Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7294,10 +7294,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 16,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 16
+            "facebook.com": 18
           }
         }
       },
@@ -7305,10 +7305,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 15,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-brother-and-i-hadn-t-spoken-in-19-years-then-a-snowstorm-canc-372615356": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-mother-with-dementia-started-calling-me-by-my-late-sister-s-n-372762747": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 12,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 12
           }
         }
       }
@@ -7344,7 +7366,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 7,
+      "humanUniqueVisitors": 8,
       "botUniqueVisitors": 0
     }
   }
