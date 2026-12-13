@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T16:16:18.094Z",
+  "updatedAt": "2026-12-13T16:21:22.565Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7493,10 +7493,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 13,
+          "preview": 19,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
@@ -7504,10 +7504,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -7515,10 +7515,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 22
           }
         }
       },
@@ -7526,10 +7526,32 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 2,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 2
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-cooperage-truss-hoop-and-the-leaking-spirit-casks-378588167": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-brick-kiln-pug-mill-and-the-crumbled-paving-tiles-378676150": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -7565,7 +7587,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 20,
+      "humanUniqueVisitors": 21,
       "botUniqueVisitors": 0
     }
   }
