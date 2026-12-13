@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T16:41:18.500Z",
+  "updatedAt": "2026-12-13T16:46:18.943Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7260,10 +7260,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 17,
+          "preview": 18,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 19
           }
         }
       },
@@ -7637,10 +7637,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -7648,10 +7648,43 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 13,
+          "preview": 18,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 13
+            "facebook.com": 18
+          }
+        }
+      },
+      "the-foundry-cupola-tuyere-and-the-slag-pitted-cast-anchors-380084993": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-rope-walk-laying-top-and-the-frayed-hemp-hawser-380206433": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-pottery-wheel-jigger-arm-and-the-warped-stoneware-bowls-380315756": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
           }
         }
       }
