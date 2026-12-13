@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T14:41:20.537Z",
+  "updatedAt": "2026-12-13T14:46:19.151Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7305,10 +7305,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -7316,14 +7316,26 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 15,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 16
           }
         }
       },
       "my-mother-with-dementia-started-calling-me-by-my-late-sister-s-n-372762747": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15,
+            "m.facebook.com": 1
+          }
+        }
+      },
+      "my-brother-came-home-from-the-army-and-barely-spoke-for-months-t-372985683": {
         "facebook": {
           "human": 0,
           "bot": 0,
@@ -7366,7 +7378,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 8,
+      "humanUniqueVisitors": 9,
       "botUniqueVisitors": 0
     }
   }
