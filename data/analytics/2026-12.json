@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T16:06:21.963Z",
+  "updatedAt": "2026-12-13T16:11:20.209Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7327,10 +7327,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 20,
+            "facebook.com": 21,
             "m.facebook.com": 1
           }
         }
@@ -7350,10 +7350,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 20,
+          "preview": 21,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 21
           }
         }
       },
@@ -7438,17 +7438,6 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 15,
-          "uniqueVisitors": 0,
-          "referrers": {
-            "facebook.com": 15
-          }
-        }
-      },
-      "the-silk-loom-prism-and-the-broken-brocade-pattern-377662521": {
-        "facebook": {
-          "human": 0,
-          "bot": 0,
           "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
@@ -7456,14 +7445,58 @@
           }
         }
       },
+      "the-silk-loom-prism-and-the-broken-brocade-pattern-377662521": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 23,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 23
+          }
+        }
+      },
       "the-telegraph-relay-key-and-the-garbled-harbor-dispatches-377838670": {
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-printing-press-cylinder-and-the-slurred-broadsheet-columns-378005062": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-copper-still-minting-coiner-and-the-light-silver-ticals-378102533": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 13,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14
+          }
+        }
+      },
+      "the-brass-foundry-bell-mold-and-the-cracked-pagoda-gong-378199280": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 11,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 11
           }
         }
       }
@@ -7499,7 +7532,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 16,
+      "humanUniqueVisitors": 17,
       "botUniqueVisitors": 0
     }
   }
