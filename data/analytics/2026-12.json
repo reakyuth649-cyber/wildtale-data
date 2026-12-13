@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T17:11:22.664Z",
+  "updatedAt": "2026-12-13T17:16:20.863Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7349,12 +7349,13 @@
       },
       "my-great-uncle-gave-us-a-wedding-gift-and-told-us-not-to-open-it-373194771": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 0,
+          "preview": 24,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 22
+            "facebook.com": 24,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -7384,10 +7385,10 @@
         "facebook": {
           "human": 2,
           "bot": 0,
-          "preview": 22,
+          "preview": 23,
           "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 25
           }
         }
       },
@@ -7807,6 +7808,17 @@
             "facebook.com": 15
           }
         }
+      },
+      "the-foundry-cupola-trough-and-the-pinholed-bronze-ship-bells-381921319": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
       }
     }
   },
@@ -7840,7 +7852,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-13": {
-      "humanUniqueVisitors": 31,
+      "humanUniqueVisitors": 32,
       "botUniqueVisitors": 0
     }
   }
