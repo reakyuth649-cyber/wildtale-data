@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T12:28:03.399Z",
+  "updatedAt": "2026-12-14T12:33:01.600Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8121,13 +8121,13 @@
       },
       "two-men-walked-out-on-a-huge-cafe-tab-so-i-chased-them-into-the-435446532": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
           "preview": 26,
           "uniqueVisitors": 2,
           "referrers": {
             "facebook.com": 27,
-            "lm.facebook.com": 1
+            "lm.facebook.com": 2
           }
         }
       },
