@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T08:06:24.365Z",
+  "updatedAt": "2026-12-14T08:11:19.256Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8092,10 +8092,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       },
@@ -8103,10 +8103,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 17,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 17
+          }
+        }
+      },
+      "two-men-walked-out-on-a-huge-cafe-tab-so-i-chased-them-into-the-435446532": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 16
           }
         }
       }
