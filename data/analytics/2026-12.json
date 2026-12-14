@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T03:56:22.063Z",
+  "updatedAt": "2026-12-14T04:01:19.248Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7949,6 +7949,28 @@
         "facebook": {
           "human": 1,
           "bot": 0,
+          "preview": 19,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 20
+          }
+        }
+      },
+      "the-rosebush-deed-and-the-threshold-420597268": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 15,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "the-table-underneath-and-the-3-8-million-trust-420723102": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
           "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
@@ -7992,7 +8014,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-14": {
-      "humanUniqueVisitors": 1,
+      "humanUniqueVisitors": 2,
       "botUniqueVisitors": 0
     }
   }
