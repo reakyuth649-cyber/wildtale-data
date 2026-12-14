@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T15:08:00.294Z",
+  "updatedAt": "2026-12-14T15:12:58.459Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8189,12 +8189,13 @@
       },
       "the-box-my-grandmother-left-behind-my-family-demanded-my-inherit-458296210": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 23,
-          "uniqueVisitors": 1,
+          "preview": 25,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 24
+            "facebook.com": 26,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -8224,10 +8225,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 15
+            "facebook.com": 21
           }
         }
       }
