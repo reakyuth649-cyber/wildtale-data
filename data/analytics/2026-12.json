@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T14:33:01.796Z",
+  "updatedAt": "2026-12-14T14:38:03.300Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8195,6 +8195,17 @@
           "uniqueVisitors": 1,
           "referrers": {
             "facebook.com": 24
+          }
+        }
+      },
+      "my-husband-died-after-42-years-of-marriage-then-a-hospice-nurse-458729924": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
