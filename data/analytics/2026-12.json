@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T00:46:22.363Z",
+  "updatedAt": "2026-12-14T01:56:21.264Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7902,6 +7902,17 @@
         }
       },
       "the-telegraph-relay-key-and-the-garbled-harbor-dispatches-377838670": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-soap-works-crutcher-paddle-and-the-streaked-castile-bars-380652488": {
         "facebook": {
           "human": 0,
           "bot": 0,
