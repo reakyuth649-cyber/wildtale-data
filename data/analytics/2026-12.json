@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T00:26:21.763Z",
+  "updatedAt": "2026-12-14T00:41:20.866Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7869,6 +7869,28 @@
         }
       },
       "my-rich-great-uncle-offered-10-000-to-anyone-in-the-family-who-c-373444667": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-copper-boiler-sight-glass-and-the-missing-steam-pressure-377372636": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "the-printing-press-cylinder-and-the-slurred-broadsheet-columns-378005062": {
         "facebook": {
           "human": 0,
           "bot": 0,
