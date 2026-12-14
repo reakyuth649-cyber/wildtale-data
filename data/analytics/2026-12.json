@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T08:16:22.966Z",
+  "updatedAt": "2026-12-14T08:21:24.164Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8103,10 +8103,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 17,
+          "preview": 23,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 17
+            "facebook.com": 23
           }
         }
       },
@@ -8136,10 +8136,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 1,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 1
+            "facebook.com": 14
+          }
+        }
+      },
+      "i-watched-a-dying-camel-in-the-dunes-when-father-thomas-spoke-436211916": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 16
           }
         }
       }
