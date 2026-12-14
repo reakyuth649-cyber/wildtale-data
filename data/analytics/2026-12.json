@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T08:11:19.256Z",
+  "updatedAt": "2026-12-14T08:16:22.966Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8120,6 +8120,28 @@
             "facebook.com": 16
           }
         }
+      },
+      "my-sister-hijacked-my-baby-shower-then-uncovered-our-mother-s-me-435882413": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "my-sister-claimed-she-nursed-our-dying-mother-until-a-voice-reco-436080024": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
       }
     }
   },
@@ -8157,7 +8179,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-14": {
-      "humanUniqueVisitors": 11,
+      "humanUniqueVisitors": 12,
       "botUniqueVisitors": 0
     }
   }
