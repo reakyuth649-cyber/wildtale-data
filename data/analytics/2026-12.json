@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T02:16:22.042Z",
+  "updatedAt": "2026-12-14T02:36:23.265Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7916,6 +7916,17 @@
         "facebook": {
           "human": 0,
           "bot": 0,
+          "preview": 2,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 2
+          }
+        }
+      },
+      "the-sugar-refinery-vacuum-pan-and-the-sticky-treacle-clotted-loa-381245877": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
           "preview": 1,
           "uniqueVisitors": 0,
           "referrers": {
@@ -7923,7 +7934,7 @@
           }
         }
       },
-      "the-sugar-refinery-vacuum-pan-and-the-sticky-treacle-clotted-loa-381245877": {
+      "the-salt-pan-sluice-gate-and-the-bitter-brine-crystallizers-378804003": {
         "facebook": {
           "human": 0,
           "bot": 0,
