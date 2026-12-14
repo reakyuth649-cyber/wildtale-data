@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T07:56:23.777Z",
+  "updatedAt": "2026-12-14T08:01:21.764Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8047,10 +8047,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14,
+            "facebook.com": 20,
             "m.facebook.com": 1
           }
         }
@@ -8059,10 +8059,10 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 14,
+          "preview": 20,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 20
           }
         }
       },
@@ -8074,6 +8074,28 @@
           "uniqueVisitors": 0,
           "referrers": {
             "facebook.com": 14
+          }
+        }
+      },
+      "my-neighbor-tore-down-my-disabled-daughter-s-wheelchair-ramp-the-434898840": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
+          }
+        }
+      },
+      "i-cleaned-out-my-sister-s-flower-shop-and-found-why-she-truly-ra-435045481": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 15
           }
         }
       }
@@ -8113,7 +8135,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-14": {
-      "humanUniqueVisitors": 9,
+      "humanUniqueVisitors": 11,
       "botUniqueVisitors": 0
     }
   }
