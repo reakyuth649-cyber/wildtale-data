@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T08:36:22.364Z",
+  "updatedAt": "2026-12-14T08:41:22.564Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8003,10 +8003,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 19,
+          "preview": 25,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 20
+            "facebook.com": 26
           }
         }
       },
@@ -8092,10 +8092,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 20,
+          "preview": 23,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 24
           }
         }
       },
@@ -8147,10 +8147,21 @@
         "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 21,
+          "preview": 23,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 23
+          }
+        }
+      },
+      "i-tried-to-buy-three-hungry-kids-a-cookie-until-the-cashier-stop-436384054": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 16,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 17
           }
         }
       }
@@ -8190,7 +8201,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-14": {
-      "humanUniqueVisitors": 12,
+      "humanUniqueVisitors": 13,
       "botUniqueVisitors": 0
     }
   }
