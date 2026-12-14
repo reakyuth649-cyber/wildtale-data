@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T07:01:22.165Z",
+  "updatedAt": "2026-12-14T07:21:22.663Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7947,12 +7947,13 @@
       },
       "the-velvet-seam-and-the-ledger-420370297": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 22,
-          "uniqueVisitors": 1,
+          "preview": 24,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 23
+            "facebook.com": 25,
+            "lm.facebook.com": 1
           }
         },
         "direct": {
@@ -8034,7 +8035,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-14": {
-      "humanUniqueVisitors": 4,
+      "humanUniqueVisitors": 5,
       "botUniqueVisitors": 0
     }
   }
