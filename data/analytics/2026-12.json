@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T10:13:03.099Z",
+  "updatedAt": "2026-12-14T10:23:02.900Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8143,12 +8143,13 @@
       },
       "my-sister-claimed-she-nursed-our-dying-mother-until-a-voice-reco-436080024": {
         "facebook": {
-          "human": 0,
+          "human": 1,
           "bot": 0,
-          "preview": 21,
-          "uniqueVisitors": 0,
+          "preview": 22,
+          "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 21
+            "facebook.com": 22,
+            "lm.facebook.com": 1
           }
         }
       },
@@ -8221,7 +8222,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-14": {
-      "humanUniqueVisitors": 13,
+      "humanUniqueVisitors": 14,
       "botUniqueVisitors": 0
     }
   }
