@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T06:41:23.463Z",
+  "updatedAt": "2026-12-14T06:46:24.565Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7954,6 +7954,15 @@
           "referrers": {
             "facebook.com": 21
           }
+        },
+        "direct": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "(direct)": 1
+          }
         }
       },
       "the-rosebush-deed-and-the-threshold-420597268": {
@@ -8025,7 +8034,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-14": {
-      "humanUniqueVisitors": 3,
+      "humanUniqueVisitors": 4,
       "botUniqueVisitors": 0
     }
   }
