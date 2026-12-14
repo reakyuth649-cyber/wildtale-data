@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T17:58:03.001Z",
+  "updatedAt": "2026-12-14T19:12:58.623Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8221,13 +8221,14 @@
       },
       "my-brother-called-me-selfish-during-our-father-s-retirement-part-459206846": {
         "facebook": {
-          "human": 2,
+          "human": 3,
           "bot": 0,
-          "preview": 43,
-          "uniqueVisitors": 2,
+          "preview": 44,
+          "uniqueVisitors": 3,
           "referrers": {
-            "facebook.com": 44,
-            "mobile.facebook.com": 1
+            "facebook.com": 45,
+            "mobile.facebook.com": 1,
+            "l.facebook.com": 1
           }
         }
       },
@@ -8278,7 +8279,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-14": {
-      "humanUniqueVisitors": 25,
+      "humanUniqueVisitors": 26,
       "botUniqueVisitors": 0
     }
   }
