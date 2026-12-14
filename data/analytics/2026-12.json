@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T10:38:01.300Z",
+  "updatedAt": "2026-12-14T10:43:02.901Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8132,12 +8132,12 @@
       },
       "my-sister-hijacked-my-baby-shower-then-uncovered-our-mother-s-me-435882413": {
         "facebook": {
-          "human": 1,
+          "human": 2,
           "bot": 0,
-          "preview": 17,
-          "uniqueVisitors": 1,
+          "preview": 18,
+          "uniqueVisitors": 2,
           "referrers": {
-            "facebook.com": 18
+            "facebook.com": 20
           }
         }
       },
@@ -8222,7 +8222,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-14": {
-      "humanUniqueVisitors": 14,
+      "humanUniqueVisitors": 15,
       "botUniqueVisitors": 0
     }
   }
