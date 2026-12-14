@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-13T23:51:20.865Z",
+  "updatedAt": "2026-12-14T00:11:22.163Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -7855,6 +7855,19 @@
           }
         }
       }
+    },
+    "2026-12-14": {
+      "the-tannery-drum-paddle-and-the-stiff-sole-leather-hides-379022155": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      }
     }
   },
   "dayTotals": {
@@ -7888,6 +7901,10 @@
     },
     "2026-12-13": {
       "humanUniqueVisitors": 35,
+      "botUniqueVisitors": 0
+    },
+    "2026-12-14": {
+      "humanUniqueVisitors": 0,
       "botUniqueVisitors": 0
     }
   }
