@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-14T07:51:20.052Z",
+  "updatedAt": "2026-12-14T07:56:23.777Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8025,10 +8025,10 @@
         "facebook": {
           "human": 1,
           "bot": 0,
-          "preview": 13,
+          "preview": 14,
           "uniqueVisitors": 1,
           "referrers": {
-            "facebook.com": 14
+            "facebook.com": 15
           }
         }
       },
@@ -8045,12 +8045,35 @@
       },
       "my-cat-kept-bringing-home-stolen-items-from-the-neighbors-for-th-434603345": {
         "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 14,
+            "m.facebook.com": 1
+          }
+        }
+      },
+      "my-manager-fired-me-and-kept-my-bonus-then-begged-for-emergency-434712901": {
+        "facebook": {
           "human": 0,
           "bot": 0,
-          "preview": 12,
+          "preview": 14,
           "uniqueVisitors": 0,
           "referrers": {
-            "facebook.com": 12
+            "facebook.com": 14
+          }
+        }
+      },
+      "my-husband-threw-scalding-coffee-at-me-so-i-returned-with-the-po-434812620": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 14,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 14
           }
         }
       }
@@ -8090,7 +8113,7 @@
       "botUniqueVisitors": 0
     },
     "2026-12-14": {
-      "humanUniqueVisitors": 8,
+      "humanUniqueVisitors": 9,
       "botUniqueVisitors": 0
     }
   }
