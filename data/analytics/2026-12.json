@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-19T23:40:53.076Z",
+  "updatedAt": "2026-12-19T23:45:51.376Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8342,6 +8342,17 @@
         }
       },
       "my-husband-died-after-42-years-of-marriage-then-a-hospice-nurse-458729924": {
+        "direct": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "(direct)": 1
+          }
+        }
+      },
+      "the-box-my-grandmother-left-behind-my-family-demanded-my-inherit-458296210": {
         "direct": {
           "human": 1,
           "bot": 0,
