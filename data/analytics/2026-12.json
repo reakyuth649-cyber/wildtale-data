@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-17T19:39:13.325Z",
+  "updatedAt": "2026-12-19T15:25:56.916Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8324,6 +8324,22 @@
           }
         }
       }
+    },
+    "2026-12-19": {
+      "i-told-my-daughter-nursing-s-for-people-who-can-t-do-better-then-709966295": {
+        "other": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "pinterest.com": 1
+          },
+          "utms": {
+            "pinterest/organic": 1
+          }
+        }
+      }
     }
   },
   "dayTotals": {
@@ -8369,6 +8385,10 @@
     },
     "2026-12-17": {
       "humanUniqueVisitors": 0,
+      "botUniqueVisitors": 0
+    },
+    "2026-12-19": {
+      "humanUniqueVisitors": 1,
       "botUniqueVisitors": 0
     }
   }
