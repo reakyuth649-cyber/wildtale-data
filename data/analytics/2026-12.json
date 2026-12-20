@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-19T23:50:54.377Z",
+  "updatedAt": "2026-12-20T16:30:01.121Z",
   "days": {
     "2026-12-06": {
       "__page__:/": {
@@ -8363,6 +8363,19 @@
           }
         }
       }
+    },
+    "2026-12-20": {
+      "the-31-missed-calls-and-why-my-husband-s-maui-double-life-cost-h-660491050": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 2,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 3
+          }
+        }
+      }
     }
   },
   "dayTotals": {
@@ -8412,6 +8425,10 @@
     },
     "2026-12-19": {
       "humanUniqueVisitors": 2,
+      "botUniqueVisitors": 0
+    },
+    "2026-12-20": {
+      "humanUniqueVisitors": 1,
       "botUniqueVisitors": 0
     }
   }
