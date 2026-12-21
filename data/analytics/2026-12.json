@@ -1,7 +1,31 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-20T16:30:01.121Z",
+  "updatedAt": "2026-12-21T22:08:26.281Z",
   "days": {
+    "2026-12-21": {
+      "__page__:/.well-known/ucp": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 1,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 1
+          }
+        }
+      },
+      "__page__:/": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 2,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 2
+          }
+        }
+      }
+    },
     "2026-12-06": {
       "__page__:/": {
         "google": {
@@ -8379,6 +8403,10 @@
     }
   },
   "dayTotals": {
+    "2026-12-21": {
+      "humanUniqueVisitors": 0,
+      "botUniqueVisitors": 0
+    },
     "2026-12-06": {
       "humanUniqueVisitors": 93,
       "botUniqueVisitors": 0
