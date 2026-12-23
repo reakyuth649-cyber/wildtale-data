@@ -1,7 +1,20 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-21T22:08:26.281Z",
+  "updatedAt": "2026-12-23T20:42:15.639Z",
   "days": {
+    "2026-12-23": {
+      "they-blamed-the-dairy-copper-boiler-smith-for-scorched-milk-chur-201673234": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 18,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 18
+          }
+        }
+      }
+    },
     "2026-12-21": {
       "__page__:/.well-known/ucp": {
         "facebook": {
@@ -8403,6 +8416,10 @@
     }
   },
   "dayTotals": {
+    "2026-12-23": {
+      "humanUniqueVisitors": 0,
+      "botUniqueVisitors": 0
+    },
     "2026-12-21": {
       "humanUniqueVisitors": 0,
       "botUniqueVisitors": 0
