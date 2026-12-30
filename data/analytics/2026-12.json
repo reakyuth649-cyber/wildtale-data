@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-29T11:51:03.297Z",
+  "updatedAt": "2026-12-30T13:28:01.378Z",
   "days": {
     "2026-12-23": {
       "they-blamed-the-dairy-copper-boiler-smith-for-scorched-milk-chur-201673234": {
@@ -8476,6 +8476,19 @@
           }
         }
       }
+    },
+    "2026-12-30": {
+      "a-new-player-joined-my-gaming-guild-and-became-its-most-feared-h-288977933": {
+        "facebook": {
+          "human": 0,
+          "bot": 0,
+          "preview": 2,
+          "uniqueVisitors": 0,
+          "referrers": {
+            "facebook.com": 2
+          }
+        }
+      }
     }
   },
   "dayTotals": {
@@ -8549,6 +8562,10 @@
     },
     "2026-12-29": {
       "humanUniqueVisitors": 1,
+      "botUniqueVisitors": 0
+    },
+    "2026-12-30": {
+      "humanUniqueVisitors": 0,
       "botUniqueVisitors": 0
     }
   }
