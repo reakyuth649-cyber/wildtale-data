@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updatedAt": "2026-12-30T13:28:01.378Z",
+  "updatedAt": "2026-12-31T14:01:22.106Z",
   "days": {
     "2026-12-23": {
       "they-blamed-the-dairy-copper-boiler-smith-for-scorched-milk-chur-201673234": {
@@ -8489,6 +8489,19 @@
           }
         }
       }
+    },
+    "2026-12-31": {
+      "fifty-years-after-he-left-me-at-the-altar-i-finally-learned-the-617405283": {
+        "other": {
+          "human": 1,
+          "bot": 0,
+          "preview": 0,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "pinterest.com": 1
+          }
+        }
+      }
     }
   },
   "dayTotals": {
@@ -8566,6 +8579,10 @@
     },
     "2026-12-30": {
       "humanUniqueVisitors": 0,
+      "botUniqueVisitors": 0
+    },
+    "2026-12-31": {
+      "humanUniqueVisitors": 1,
       "botUniqueVisitors": 0
     }
   }
