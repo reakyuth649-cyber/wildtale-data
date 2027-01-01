@@ -1,0 +1,26 @@
+{
+  "month": "2027-01",
+  "updatedAt": "2027-01-01T04:01:06.011Z",
+  "days": {
+    "2027-01-01": {
+      "my-husband-took-everything-in-the-divorce-but-the-one-thing-he-l-484706832": {
+        "facebook": {
+          "human": 1,
+          "bot": 0,
+          "preview": 4,
+          "uniqueVisitors": 1,
+          "referrers": {
+            "facebook.com": 4,
+            "lm.facebook.com": 1
+          }
+        }
+      }
+    }
+  },
+  "dayTotals": {
+    "2027-01-01": {
+      "humanUniqueVisitors": 1,
+      "botUniqueVisitors": 0
+    }
+  }
+}
